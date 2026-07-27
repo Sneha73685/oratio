@@ -1,0 +1,39 @@
+[
+  {
+    "id": "science-easy-001",
+    "mode": "Science",
+    "difficulty": "Easy",
+    "title": "Describe a scientific discovery that fascinates you.",
+    "points": [
+      "Say what the discovery is and when it was made.",
+      "Explain why it caught your attention.",
+      "Describe how it has affected everyday life, if at all.",
+      "Say what questions it leaves unanswered for you."
+    ]
+  },
+  {
+    "id": "science-medium-001",
+    "mode": "Science",
+    "difficulty": "Medium",
+    "title": "Discuss the ethics of genetic engineering in humans.",
+    "points": [
+      "Describe what genetic engineering can currently do.",
+      "Consider the potential benefits, such as preventing disease.",
+      "Think about the risks of inequality or misuse.",
+      "Discuss where you would personally draw the line."
+    ]
+  },
+  {
+    "id": "science-hard-001",
+    "mode": "Science",
+    "difficulty": "Hard",
+    "title": "Is scientific knowledge an objective truth about reality or a socially constructed model?",
+    "points": [
+      "Explain the case for scientific realism.",
+      "Explain the case for scientific knowledge as a useful but constructed model.",
+      "Consider how paradigm shifts in the history of science bear on this question.",
+      "Think about whether this distinction matters for how science should be practiced.",
+      "Give your own working position."
+    ]
+  }
+]

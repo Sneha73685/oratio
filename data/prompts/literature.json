@@ -1,0 +1,39 @@
+[
+  {
+    "id": "literature-easy-001",
+    "mode": "Literature",
+    "difficulty": "Easy",
+    "title": "Describe your favorite book and why you like it.",
+    "points": [
+      "Say what the book is about in a sentence or two.",
+      "Explain what drew you to it.",
+      "Describe a character or scene that stayed with you.",
+      "Say who else you might recommend it to."
+    ]
+  },
+  {
+    "id": "literature-medium-001",
+    "mode": "Literature",
+    "difficulty": "Medium",
+    "title": "Discuss a story you know that uses an unreliable narrator.",
+    "points": [
+      "Explain what makes the narrator unreliable.",
+      "Describe how the author signals this to the reader.",
+      "Consider what effect this has on the reading experience.",
+      "Think about why a writer might choose this technique over a reliable narrator."
+    ]
+  },
+  {
+    "id": "literature-hard-001",
+    "mode": "Literature",
+    "difficulty": "Hard",
+    "title": "Does the meaning of a text belong to the author's intent or the reader's interpretation?",
+    "points": [
+      "Consider arguments for authorial intent as the true meaning.",
+      "Consider arguments that meaning is created anew by each reader.",
+      "Discuss whether historical and cultural context changes the answer.",
+      "Think about how this debate applies to translated works.",
+      "Give your own position and its practical implications for criticism."
+    ]
+  }
+]

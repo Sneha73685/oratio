@@ -1,0 +1,39 @@
+[
+  {
+    "id": "interview-easy-001",
+    "mode": "Interview",
+    "difficulty": "Easy",
+    "title": "Tell me about yourself.",
+    "points": [
+      "Give a brief summary of your background.",
+      "Highlight one or two accomplishments you're proud of.",
+      "Explain what you're looking for next.",
+      "Keep it relevant to the role you're discussing."
+    ]
+  },
+  {
+    "id": "interview-medium-001",
+    "mode": "Interview",
+    "difficulty": "Medium",
+    "title": "Describe a conflict you had with a coworker and how you resolved it.",
+    "points": [
+      "Set up the situation and what caused the disagreement.",
+      "Explain the actions you personally took to address it.",
+      "Describe the outcome and how the relationship was afterward.",
+      "Reflect on what you learned about handling conflict."
+    ]
+  },
+  {
+    "id": "interview-hard-001",
+    "mode": "Interview",
+    "difficulty": "Hard",
+    "title": "Describe a significant failure and walk through everything you would do differently.",
+    "points": [
+      "Explain the decision that led to the failure and your reasoning at the time.",
+      "Describe the impact it had on the team, project, or business.",
+      "Walk through the specific changes you made afterward.",
+      "Discuss how you now try to catch similar mistakes earlier.",
+      "Explain how this experience changed your judgment going forward."
+    ]
+  }
+]

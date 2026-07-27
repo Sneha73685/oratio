@@ -1,0 +1,39 @@
+[
+  {
+    "id": "philosophy-easy-001",
+    "mode": "Philosophy",
+    "difficulty": "Easy",
+    "title": "What does happiness mean to you?",
+    "points": [
+      "Describe a moment when you felt genuinely happy.",
+      "Consider whether happiness is a feeling or a state of being.",
+      "Think about whether happiness can be pursued directly.",
+      "Say whether you think happiness is the same for everyone."
+    ]
+  },
+  {
+    "id": "philosophy-medium-001",
+    "mode": "Philosophy",
+    "difficulty": "Medium",
+    "title": "Is it possible to be truly objective about your own life?",
+    "points": [
+      "Consider whether self-knowledge is fundamentally limited by bias.",
+      "Think about how others might see you differently than you see yourself.",
+      "Explore whether distance or time changes objectivity.",
+      "Consider if complete objectivity is even a desirable goal."
+    ]
+  },
+  {
+    "id": "philosophy-hard-001",
+    "mode": "Philosophy",
+    "difficulty": "Hard",
+    "title": "Can free will exist in a fully deterministic universe?",
+    "points": [
+      "Explain what determinism claims about cause and effect.",
+      "Consider whether free will requires the ability to have done otherwise.",
+      "Discuss compatibilist views that try to reconcile the two.",
+      "Think about what would change in daily life if free will were an illusion.",
+      "Give your own tentative position and its weakest point."
+    ]
+  }
+]

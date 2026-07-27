@@ -1,0 +1,39 @@
+[
+  {
+    "id": "ielts-easy-001",
+    "mode": "IELTS",
+    "difficulty": "Easy",
+    "title": "Describe your hometown.",
+    "points": [
+      "Say where it is and what it is known for.",
+      "Describe what the town or city looks like.",
+      "Explain what you like most about living there.",
+      "Say whether it has changed since you were a child."
+    ]
+  },
+  {
+    "id": "ielts-medium-001",
+    "mode": "IELTS",
+    "difficulty": "Medium",
+    "title": "Describe a skill you would like to learn.",
+    "points": [
+      "Say what the skill is and why it interests you.",
+      "Explain how you would go about learning it.",
+      "Describe how much time and effort it would take.",
+      "Say how this skill might change your daily life."
+    ]
+  },
+  {
+    "id": "ielts-hard-001",
+    "mode": "IELTS",
+    "difficulty": "Hard",
+    "title": "Describe a global issue that concerns you and explain its wider impact.",
+    "points": [
+      "Identify the issue and explain why it matters to you personally.",
+      "Describe who is most affected by this issue and how.",
+      "Discuss what individuals versus governments can realistically do about it.",
+      "Consider how this issue might look in twenty years if nothing changes.",
+      "Reflect on any trade-offs involved in the solutions you propose."
+    ]
+  }
+]

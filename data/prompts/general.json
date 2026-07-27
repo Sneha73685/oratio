@@ -1,0 +1,39 @@
+[
+  {
+    "id": "general-easy-001",
+    "mode": "General",
+    "difficulty": "Easy",
+    "title": "What is your favorite season of the year?",
+    "points": [
+      "Say which season you prefer and why.",
+      "Describe the weather and activities you associate with it.",
+      "Explain how it compares to the other seasons.",
+      "Say if your feelings about it have changed over time."
+    ]
+  },
+  {
+    "id": "general-medium-001",
+    "mode": "General",
+    "difficulty": "Medium",
+    "title": "Is social media good or bad for friendships?",
+    "points": [
+      "Consider how social media helps people stay in touch.",
+      "Think about ways it might make relationships feel shallower.",
+      "Discuss whether the effect differs by age group.",
+      "Give your own view, supported by an example."
+    ]
+  },
+  {
+    "id": "general-hard-001",
+    "mode": "General",
+    "difficulty": "Hard",
+    "title": "Should governments actively regulate the development of artificial intelligence?",
+    "points": [
+      "Consider the risks that motivate calls for regulation.",
+      "Think about how regulation might slow beneficial innovation.",
+      "Discuss whether national regulation can work in a global industry.",
+      "Consider who should be responsible for enforcement.",
+      "Give your own position and acknowledge its weaknesses."
+    ]
+  }
+]

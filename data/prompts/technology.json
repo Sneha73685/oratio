@@ -1,0 +1,39 @@
+[
+  {
+    "id": "technology-easy-001",
+    "mode": "Technology",
+    "difficulty": "Easy",
+    "title": "Describe an app or gadget you use every day.",
+    "points": [
+      "Say what it is and what you use it for.",
+      "Explain how it fits into your daily routine.",
+      "Describe what life would be like without it.",
+      "Say what you would improve about it."
+    ]
+  },
+  {
+    "id": "technology-medium-001",
+    "mode": "Technology",
+    "difficulty": "Medium",
+    "title": "Discuss how remote work technology has changed society.",
+    "points": [
+      "Describe the tools that have made remote work possible.",
+      "Consider the effects on cities, offices, and commuting.",
+      "Think about the impact on work-life balance, for better or worse.",
+      "Discuss whether this shift is likely to continue or reverse."
+    ]
+  },
+  {
+    "id": "technology-hard-001",
+    "mode": "Technology",
+    "difficulty": "Hard",
+    "title": "Should advanced AI systems ever be granted a form of legal personhood?",
+    "points": [
+      "Explain what legal personhood would practically entail.",
+      "Consider arguments in favor, drawing on precedents like corporate personhood.",
+      "Consider arguments against, including concerns about accountability.",
+      "Discuss how this question relates to debates about AI consciousness.",
+      "Give your own position and identify its strongest counterargument."
+    ]
+  }
+]
