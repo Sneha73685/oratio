@@ -6,7 +6,8 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "validate:prompts": "node scripts/validate-prompts.mjs"
   },
   "dependencies": {
     "@radix-ui/react-select": "^2.3.7",

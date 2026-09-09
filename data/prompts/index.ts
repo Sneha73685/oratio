@@ -1,11 +1,15 @@
-import ielts from "./ielts.json";
-import interview from "./interview.json";
 import general from "./general.json";
-import literature from "./literature.json";
 import philosophy from "./philosophy.json";
-import history from "./history.json";
-import science from "./science.json";
-import technology from "./technology.json";
+import scienceTech from "./science-tech-dataset.json";
+import ethicsMorality from "./ethics-morality-dataset.json";
+import psychologyBehavior from "./psychology-behavior-dataset.json";
+import societyCulture from "./society-culture-dataset.json";
+import economicsBusiness from "./economics-business-dataset.json";
+import relationshipsPersonal from "./relationships-personal-dataset.json";
+import artsMediaCreativity from "./arts-media-creativity-dataset.json";
+import history from "./history-dataset.json";
+import environmentNature from "./environment-nature-dataset.json";
+import futureSpeculation from "./future-speculation-dataset.json";
 
 export type Mode =
   | "IELTS"
@@ -15,7 +19,16 @@ export type Mode =
   | "Philosophy"
   | "History"
   | "Science"
-  | "Technology";
+  | "Technology"
+  | "Science & Technology"
+  | "Ethics & Morality"
+  | "Psychology & Human Behavior"
+  | "Society & Culture"
+  | "Economics & Business"
+  | "Relationships & Personal Life"
+  | "Arts, Media & Creativity"
+  | "Environment & Nature"
+  | "Future & Speculation";
 
 export type Difficulty = "Easy" | "Medium" | "Hard";
 
@@ -28,12 +41,16 @@ export interface Prompt {
 }
 
 export const ALL_PROMPTS: Prompt[] = [
-  ...(ielts as Prompt[]),
-  ...(interview as Prompt[]),
   ...(general as Prompt[]),
-  ...(literature as Prompt[]),
   ...(philosophy as Prompt[]),
   ...(history as Prompt[]),
-  ...(science as Prompt[]),
-  ...(technology as Prompt[]),
+  ...(scienceTech as Prompt[]),
+  ...(ethicsMorality as Prompt[]),
+  ...(psychologyBehavior as Prompt[]),
+  ...(societyCulture as Prompt[]),
+  ...(economicsBusiness as Prompt[]),
+  ...(relationshipsPersonal as Prompt[]),
+  ...(artsMediaCreativity as Prompt[]),
+  ...(environmentNature as Prompt[]),
+  ...(futureSpeculation as Prompt[]),
 ];

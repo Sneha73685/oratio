@@ -1,14 +1,18 @@
 import type { Mode, Difficulty } from "@/data/prompts";
 
 export const MODES: (Mode | "Random")[] = [
-  "IELTS",
-  "Interview",
   "General",
-  "Literature",
   "Philosophy",
   "History",
-  "Science",
-  "Technology",
+  "Science & Technology",
+  "Ethics & Morality",
+  "Psychology & Human Behavior",
+  "Society & Culture",
+  "Economics & Business",
+  "Relationships & Personal Life",
+  "Arts, Media & Creativity",
+  "Environment & Nature",
+  "Future & Speculation",
   "Random",
 ];
 

@@ -3,37 +3,1440 @@
     "id": "philosophy-easy-001",
     "mode": "Philosophy",
     "difficulty": "Easy",
-    "title": "What does happiness mean to you?",
+    "title": "Is it ever right to break a promise for a good reason?",
     "points": [
-      "Describe a moment when you felt genuinely happy.",
-      "Consider whether happiness is a feeling or a state of being.",
-      "Think about whether happiness can be pursued directly.",
-      "Say whether you think happiness is the same for everyone."
+      "Think of a situation where circumstances changed after the promise was made",
+      "Consider what promises are meant to protect",
+      "Weigh the reason for breaking it against the harm it causes",
+      "Consider whether trust can survive a broken promise"
+    ]
+  },
+  {
+    "id": "philosophy-easy-002",
+    "mode": "Philosophy",
+    "difficulty": "Easy",
+    "title": "Should you always tell the truth even when it isn't asked for?",
+    "points": [
+      "Consider a case where silence itself feels dishonest",
+      "Think about the difference between lying and simply not sharing",
+      "Weigh full disclosure against unnecessary hurt",
+      "Consider who benefits from the truth being told"
+    ]
+  },
+  {
+    "id": "philosophy-easy-003",
+    "mode": "Philosophy",
+    "difficulty": "Easy",
+    "title": "Is fairness the same thing as treating everyone equally?",
+    "points": [
+      "Think of a situation where equal treatment feels unfair",
+      "Consider what people might need differently",
+      "Weigh equal shares against equal outcomes",
+      "Consider examples where fairness requires unequal treatment"
+    ]
+  },
+  {
+    "id": "philosophy-easy-004",
+    "mode": "Philosophy",
+    "difficulty": "Easy",
+    "title": "Should the punishment for a crime depend on the harm caused or the intent behind it?",
+    "points": [
+      "Think of two similar acts with different outcomes",
+      "Consider how intent is usually judged in daily life",
+      "Weigh outcome-based judgement against motive-based judgement",
+      "Consider what each approach assumes about responsibility"
+    ]
+  },
+  {
+    "id": "philosophy-easy-005",
+    "mode": "Philosophy",
+    "difficulty": "Easy",
+    "title": "Is it just to reward people differently for the same amount of effort?",
+    "points": [
+      "Think of a case where effort and result don't match",
+      "Consider what reward is actually meant to recognise",
+      "Weigh effort against outcome as a basis for fairness",
+      "Consider how luck complicates this comparison"
+    ]
+  },
+  {
+    "id": "philosophy-easy-006",
+    "mode": "Philosophy",
+    "difficulty": "Easy",
+    "title": "Does the community you grow up in shape who you become?",
+    "points": [
+      "Think of a value you hold that traces back to your upbringing",
+      "Consider what might have been different in another setting",
+      "Weigh inherited influence against personal choice",
+      "Consider how much of this shaping is visible to you"
+    ]
+  },
+  {
+    "id": "philosophy-easy-007",
+    "mode": "Philosophy",
+    "difficulty": "Easy",
+    "title": "Can someone belong to more than one identity group at once?",
+    "points": [
+      "Think of an identity that combines several influences",
+      "Consider whether these influences ever conflict",
+      "Weigh a single defining identity against several overlapping ones",
+      "Consider how others perceive combined identities"
+    ]
+  },
+  {
+    "id": "philosophy-easy-008",
+    "mode": "Philosophy",
+    "difficulty": "Easy",
+    "title": "Is being aware of your own thoughts different from simply having them?",
+    "points": [
+      "Think about noticing a thought versus just experiencing it",
+      "Consider what awareness adds to the thought itself",
+      "Weigh automatic mental activity against reflective attention",
+      "Consider whether all thinking requires this kind of awareness"
+    ]
+  },
+  {
+    "id": "philosophy-easy-009",
+    "mode": "Philosophy",
+    "difficulty": "Easy",
+    "title": "Could you ever be certain that your own perception of colour matches someone else's?",
+    "points": [
+      "Think about how colour experience might be compared between people",
+      "Consider what evidence could settle this question",
+      "Weigh shared language against shared experience",
+      "Consider why this uncertainty rarely disrupts daily life"
+    ]
+  },
+  {
+    "id": "philosophy-easy-010",
+    "mode": "Philosophy",
+    "difficulty": "Easy",
+    "title": "Do we choose our own personality, or is it simply given to us?",
+    "points": [
+      "Think about traits that feel unchosen",
+      "Consider habits or attitudes you've deliberately changed",
+      "Weigh nature against active self-shaping",
+      "Consider how much personality feels fixed versus flexible"
+    ]
+  },
+  {
+    "id": "philosophy-easy-011",
+    "mode": "Philosophy",
+    "difficulty": "Easy",
+    "title": "Is a decision still free if you knew exactly what you were going to choose beforehand?",
+    "points": [
+      "Think of a decision you predicted correctly in advance",
+      "Consider whether predictability removes the sense of choosing",
+      "Weigh certainty of outcome against freedom in the process",
+      "Consider what would make a decision feel unfree instead"
+    ]
+  },
+  {
+    "id": "philosophy-easy-012",
+    "mode": "Philosophy",
+    "difficulty": "Easy",
+    "title": "Can a small, ordinary life still be a meaningful one?",
+    "points": [
+      "Think of an ordinary moment that felt significant",
+      "Consider what scale has to do with meaning",
+      "Weigh public achievement against private significance",
+      "Consider who gets to judge whether a life is meaningful"
+    ]
+  },
+  {
+    "id": "philosophy-easy-013",
+    "mode": "Philosophy",
+    "difficulty": "Easy",
+    "title": "Does having too many choices make decisions harder rather than easier?",
+    "points": [
+      "Think of a time abundant options slowed you down",
+      "Consider what limited choice offers instead",
+      "Weigh freedom to choose against the burden of choosing",
+      "Consider how this affects satisfaction with a final decision"
+    ]
+  },
+  {
+    "id": "philosophy-easy-014",
+    "mode": "Philosophy",
+    "difficulty": "Easy",
+    "title": "Should citizens obey laws they personally disagree with?",
+    "points": [
+      "Think of a law you've disagreed with but still followed",
+      "Consider what happens if everyone ignores laws they dislike",
+      "Weigh individual conscience against social order",
+      "Consider legitimate ways to challenge an unjust law"
+    ]
+  },
+  {
+    "id": "philosophy-easy-015",
+    "mode": "Philosophy",
+    "difficulty": "Easy",
+    "title": "Is it fair for people to have more political influence because they have more money?",
+    "points": [
+      "Think about how money can shape political attention",
+      "Consider what equal political voice would require",
+      "Weigh free use of resources against equal representation",
+      "Consider where this influence becomes most visible"
+    ]
+  },
+  {
+    "id": "philosophy-easy-016",
+    "mode": "Philosophy",
+    "difficulty": "Easy",
+    "title": "Should a government ever act against the majority's wishes to protect a minority?",
+    "points": [
+      "Think of a case where majority opinion could cause harm",
+      "Consider what majority rule is meant to achieve",
+      "Weigh popular will against protection of the vulnerable",
+      "Consider who decides when intervention is justified"
+    ]
+  },
+  {
+    "id": "philosophy-easy-017",
+    "mode": "Philosophy",
+    "difficulty": "Easy",
+    "title": "Should a scientific theory be trusted just because it has worked so far?",
+    "points": [
+      "Think of a theory once trusted that was later revised",
+      "Consider what past success actually proves about the future",
+      "Weigh reliability against the possibility of being wrong",
+      "Consider what would justify replacing a working theory"
+    ]
+  },
+  {
+    "id": "philosophy-easy-018",
+    "mode": "Philosophy",
+    "difficulty": "Easy",
+    "title": "Can an experiment ever prove a theory true, or only fail to disprove it?",
+    "points": [
+      "Think about what a single confirming result actually shows",
+      "Consider the difference between proof and repeated support",
+      "Weigh confidence built over time against absolute certainty",
+      "Consider how new evidence could still overturn it"
+    ]
+  },
+  {
+    "id": "philosophy-easy-019",
+    "mode": "Philosophy",
+    "difficulty": "Easy",
+    "title": "Should a self-driving car be programmed to make moral choices in an emergency?",
+    "points": [
+      "Think about what options the car would have to weigh",
+      "Consider who is responsible for the choice it makes",
+      "Weigh built-in rules against split-second calculation",
+      "Consider whether any option would satisfy everyone"
+    ]
+  },
+  {
+    "id": "philosophy-easy-020",
+    "mode": "Philosophy",
+    "difficulty": "Easy",
+    "title": "Is it wrong to feel emotionally attached to an AI that seems to care about you?",
+    "points": [
+      "Think about what the attachment is actually responding to",
+      "Consider the difference between simulated and genuine care",
+      "Weigh the comfort gained against the risk of misunderstanding",
+      "Consider whether the source of comfort matters if it helps"
+    ]
+  },
+  {
+    "id": "philosophy-easy-021",
+    "mode": "Philosophy",
+    "difficulty": "Easy",
+    "title": "Should there be some tasks AI should never be trusted to perform alone?",
+    "points": [
+      "Think of a task where a mistake would be hard to reverse",
+      "Consider what human judgement adds beyond accuracy",
+      "Weigh efficiency against the value of human oversight",
+      "Consider who decides where this line should sit"
+    ]
+  },
+  {
+    "id": "philosophy-easy-022",
+    "mode": "Philosophy",
+    "difficulty": "Easy",
+    "title": "Can you know something is true without being able to explain why?",
+    "points": [
+      "Think of something you're confident about but can't fully justify",
+      "Consider the difference between knowing and being able to prove",
+      "Weigh intuition against reasoned explanation",
+      "Consider whether unexplained knowledge still counts as knowledge"
+    ]
+  },
+  {
+    "id": "philosophy-easy-023",
+    "mode": "Philosophy",
+    "difficulty": "Easy",
+    "title": "Is trusting an expert the same as knowing something yourself?",
+    "points": [
+      "Think of something you believe mainly because an expert said so",
+      "Consider what you'd need to verify it independently",
+      "Weigh borrowed knowledge against firsthand understanding",
+      "Consider how much of daily knowledge relies on trust"
+    ]
+  },
+  {
+    "id": "philosophy-easy-024",
+    "mode": "Philosophy",
+    "difficulty": "Easy",
+    "title": "Does having more information always lead to better understanding?",
+    "points": [
+      "Think of a time extra information caused confusion instead of clarity",
+      "Consider what turns information into genuine understanding",
+      "Weigh quantity of facts against quality of interpretation",
+      "Consider what might be missing even with abundant information"
+    ]
+  },
+  {
+    "id": "philosophy-easy-025",
+    "mode": "Philosophy",
+    "difficulty": "Easy",
+    "title": "Can something be true for one person and false for another?",
+    "points": [
+      "Think of a claim that seems to depend on perspective",
+      "Consider the difference between opinion and fact in this case",
+      "Weigh subjective experience against objective reality",
+      "Consider what kind of claims resist this kind of relativity"
+    ]
+  },
+  {
+    "id": "philosophy-easy-026",
+    "mode": "Philosophy",
+    "difficulty": "Easy",
+    "title": "Does saying something with confidence make it more likely to be believed?",
+    "points": [
+      "Think of a time confidence swayed you more than evidence",
+      "Consider why confidence can be mistaken for accuracy",
+      "Weigh persuasive delivery against the strength of an argument",
+      "Consider how you might guard against this influence"
+    ]
+  },
+  {
+    "id": "philosophy-easy-027",
+    "mode": "Philosophy",
+    "difficulty": "Easy",
+    "title": "Do the words available in a language limit what people can think?",
+    "points": [
+      "Think of a concept that's hard to express in your own language",
+      "Consider how you might think about something without a word for it",
+      "Weigh language as a tool against language as a boundary",
+      "Consider what this means for translation between languages"
+    ]
+  },
+  {
+    "id": "philosophy-easy-028",
+    "mode": "Philosophy",
+    "difficulty": "Easy",
+    "title": "Can two people use the same word and mean completely different things?",
+    "points": [
+      "Think of a word that means different things in different contexts",
+      "Consider how shared vocabulary can still lead to misunderstanding",
+      "Weigh precise definition against contextual meaning",
+      "Consider what helps two people align on meaning"
+    ]
+  },
+  {
+    "id": "philosophy-easy-029",
+    "mode": "Philosophy",
+    "difficulty": "Easy",
+    "title": "Can someone live a moral life without following any religious teaching?",
+    "points": [
+      "Think about where moral guidance might come from instead",
+      "Consider examples of secular moral reasoning",
+      "Weigh religious motivation against other sources of ethical behaviour",
+      "Consider what religion adds beyond moral instruction"
+    ]
+  },
+  {
+    "id": "philosophy-easy-030",
+    "mode": "Philosophy",
+    "difficulty": "Easy",
+    "title": "Should personal faith be a private matter or something shared publicly?",
+    "points": [
+      "Think of a context where faith is expressed publicly",
+      "Consider what privacy protects in matters of belief",
+      "Weigh open expression against respect for differing views",
+      "Consider how this balance shifts across different settings"
+    ]
+  },
+  {
+    "id": "philosophy-easy-031",
+    "mode": "Philosophy",
+    "difficulty": "Easy",
+    "title": "Does believing in something beyond proof require a different kind of reasoning?",
+    "points": [
+      "Think about how faith-based belief differs from evidence-based belief",
+      "Consider whether all belief ultimately rests on some assumption",
+      "Weigh certainty against trust as grounds for belief",
+      "Consider where the two might actually overlap"
+    ]
+  },
+  {
+    "id": "philosophy-easy-032",
+    "mode": "Philosophy",
+    "difficulty": "Easy",
+    "title": "Are you the same person you were ten years ago?",
+    "points": [
+      "Think of a belief or habit that has changed since then",
+      "Consider what has stayed constant despite the changes",
+      "Weigh continuity of memory against continuity of character",
+      "Consider what would count as becoming a different person"
+    ]
+  },
+  {
+    "id": "philosophy-easy-033",
+    "mode": "Philosophy",
+    "difficulty": "Easy",
+    "title": "Would you still be you if you lost all your memories?",
+    "points": [
+      "Think about what memories currently contribute to your sense of self",
+      "Consider what might remain without them",
+      "Weigh psychological continuity against bodily continuity",
+      "Consider how others might answer this differently than you"
+    ]
+  },
+  {
+    "id": "philosophy-easy-034",
+    "mode": "Philosophy",
+    "difficulty": "Easy",
+    "title": "Is imagination a kind of thinking, or something separate from it?",
+    "points": [
+      "Think of a time imagining something helped you understand it",
+      "Consider what imagination adds beyond memory or logic",
+      "Weigh creative thought against structured reasoning",
+      "Consider whether imagination can be entirely controlled"
+    ]
+  },
+  {
+    "id": "philosophy-easy-035",
+    "mode": "Philosophy",
+    "difficulty": "Easy",
+    "title": "Can you fully trust your own first impressions of a person?",
+    "points": [
+      "Think of a first impression that later proved wrong",
+      "Consider what shapes an impression before real evidence arrives",
+      "Weigh quick judgement against considered evaluation",
+      "Consider why first impressions still feel convincing"
+    ]
+  },
+  {
+    "id": "philosophy-easy-036",
+    "mode": "Philosophy",
+    "difficulty": "Easy",
+    "title": "Can a conclusion be logically valid but still be wrong?",
+    "points": [
+      "Think about what makes an argument valid versus true",
+      "Consider an argument with false starting assumptions",
+      "Weigh the structure of reasoning against the accuracy of its premises",
+      "Consider why validity alone isn't enough to trust a conclusion"
+    ]
+  },
+  {
+    "id": "philosophy-easy-037",
+    "mode": "Philosophy",
+    "difficulty": "Easy",
+    "title": "Is it possible to win an argument without actually being right?",
+    "points": [
+      "Think of a debate won through persuasion rather than accuracy",
+      "Consider what separates winning from being correct",
+      "Weigh rhetorical skill against sound reasoning",
+      "Consider how an audience might be misled by either"
+    ]
+  },
+  {
+    "id": "philosophy-easy-038",
+    "mode": "Philosophy",
+    "difficulty": "Easy",
+    "title": "Should tradition be followed simply because it has lasted a long time?",
+    "points": [
+      "Think of a tradition you've never questioned before",
+      "Consider what long survival actually proves about a practice",
+      "Weigh continuity against the value of changing with the times",
+      "Consider how traditions might be reconsidered without discarding them entirely"
+    ]
+  },
+  {
+    "id": "philosophy-easy-039",
+    "mode": "Philosophy",
+    "difficulty": "Easy",
+    "title": "Does a community owe more to its newest members or its longest-standing ones?",
+    "points": [
+      "Think about what each group might reasonably expect",
+      "Consider how belonging is usually earned or granted",
+      "Weigh established contribution against openness to newcomers",
+      "Consider what a community risks by favouring one group too strongly"
+    ]
+  },
+  {
+    "id": "philosophy-easy-040",
+    "mode": "Philosophy",
+    "difficulty": "Easy",
+    "title": "Should social customs change automatically as new generations grow up?",
+    "points": [
+      "Think of a custom that has already shifted across generations",
+      "Consider what drives such change versus what resists it",
+      "Weigh generational renewal against the value of continuity",
+      "Consider who ultimately decides which customs persist"
     ]
   },
   {
     "id": "philosophy-medium-001",
     "mode": "Philosophy",
     "difficulty": "Medium",
-    "title": "Is it possible to be truly objective about your own life?",
+    "title": "Does the moral weight of a lie depend on how much harm it prevents?",
     "points": [
-      "Consider whether self-knowledge is fundamentally limited by bias.",
-      "Think about how others might see you differently than you see yourself.",
-      "Explore whether distance or time changes objectivity.",
-      "Consider if complete objectivity is even a desirable goal."
+      "Compare a lie that prevents harm with one that only avoids discomfort",
+      "Consider how you would measure the harm prevented against the harm of dishonesty",
+      "Think about whether the habit of lying changes even when justified",
+      "Weigh consequences against the principle of truthfulness itself"
+    ]
+  },
+  {
+    "id": "philosophy-medium-002",
+    "mode": "Philosophy",
+    "difficulty": "Medium",
+    "title": "Should moral rules apply the same way regardless of the situation?",
+    "points": [
+      "Compare a strict rule with a case where it seems to fail",
+      "Consider what flexibility might cost in terms of consistency",
+      "Think about who decides when an exception is warranted",
+      "Weigh reliability of fixed rules against responsiveness to context"
+    ]
+  },
+  {
+    "id": "philosophy-medium-003",
+    "mode": "Philosophy",
+    "difficulty": "Medium",
+    "title": "How should a fair system weigh past disadvantage against present ability?",
+    "points": [
+      "Compare two people with equal current skill but different starting points",
+      "Consider what fairness requires when circumstances were unequal",
+      "Think about how this plays out in competitive selection processes",
+      "Weigh correcting for the past against rewarding the present"
+    ]
+  },
+  {
+    "id": "philosophy-medium-004",
+    "mode": "Philosophy",
+    "difficulty": "Medium",
+    "title": "Does justice require punishing all wrongdoing equally, or can context excuse it?",
+    "points": [
+      "Compare identical wrongs committed under very different pressures",
+      "Consider what excusing conduct might communicate to others",
+      "Think about where the line between explanation and excuse sits",
+      "Weigh consistency against compassion in judgement"
+    ]
+  },
+  {
+    "id": "philosophy-medium-005",
+    "mode": "Philosophy",
+    "difficulty": "Medium",
+    "title": "How much should other people's expectations shape who you become?",
+    "points": [
+      "Compare a role you took on willingly with one that felt imposed",
+      "Consider what resisting expectation might cost socially",
+      "Think about where influence ends and coercion begins",
+      "Weigh conformity against the risk of losing your own direction"
+    ]
+  },
+  {
+    "id": "philosophy-medium-006",
+    "mode": "Philosophy",
+    "difficulty": "Medium",
+    "title": "Can identity be understood without reference to the groups a person belongs to?",
+    "points": [
+      "Compare a purely individual account of identity with a social one",
+      "Consider what group membership adds to a sense of self",
+      "Think about someone who deliberately distances from every group",
+      "Weigh independence against the role groups play in shaping meaning"
+    ]
+  },
+  {
+    "id": "philosophy-medium-007",
+    "mode": "Philosophy",
+    "difficulty": "Medium",
+    "title": "Should the possibility of animal consciousness change how humans treat animals?",
+    "points": [
+      "Compare behavioural evidence with the uncertainty behind it",
+      "Consider what obligations would follow if consciousness were confirmed",
+      "Think about how current practices already assume an answer",
+      "Weigh caution against practical constraints on how animals are treated"
+    ]
+  },
+  {
+    "id": "philosophy-medium-008",
+    "mode": "Philosophy",
+    "difficulty": "Medium",
+    "title": "Is it possible to be conscious of something without being able to describe it?",
+    "points": [
+      "Compare a vivid experience with the words available to express it",
+      "Consider what description adds to or subtracts from experience",
+      "Think about experiences that resist verbal explanation entirely",
+      "Weigh raw awareness against articulated understanding"
+    ]
+  },
+  {
+    "id": "philosophy-medium-009",
+    "mode": "Philosophy",
+    "difficulty": "Medium",
+    "title": "Does moral responsibility require that people could have chosen differently?",
+    "points": [
+      "Compare a decision made freely with one made under strict constraint",
+      "Consider what 'could have done otherwise' actually requires to be true",
+      "Think about whether responsibility survives if this requirement is dropped",
+      "Weigh alternative accounts of what responsibility depends on"
+    ]
+  },
+  {
+    "id": "philosophy-medium-010",
+    "mode": "Philosophy",
+    "difficulty": "Medium",
+    "title": "How does knowing the reasons behind your choices affect how free they feel?",
+    "points": [
+      "Compare a choice you fully understand with one that feels spontaneous",
+      "Consider whether explanation reduces or clarifies the sense of freedom",
+      "Think about a decision that felt free until you understood its causes",
+      "Weigh self-knowledge against the experience of spontaneity"
+    ]
+  },
+  {
+    "id": "philosophy-medium-011",
+    "mode": "Philosophy",
+    "difficulty": "Medium",
+    "title": "Should the fear of wasting one's life be a guide for how to live?",
+    "points": [
+      "Compare decisions motivated by this fear with those made from genuine desire",
+      "Consider what this fear reveals about underlying values",
+      "Think about the risk of urgency leading to poor choices",
+      "Weigh motivation through fear against motivation through purpose"
+    ]
+  },
+  {
+    "id": "philosophy-medium-012",
+    "mode": "Philosophy",
+    "difficulty": "Medium",
+    "title": "Can someone be free even while living within a role they didn't choose?",
+    "points": [
+      "Compare an inherited role with one actively chosen and embraced",
+      "Consider what freedom might look like inside constraint rather than outside it",
+      "Think about a person who found meaning within a limited role",
+      "Weigh external limitation against internal attitude toward it"
+    ]
+  },
+  {
+    "id": "philosophy-medium-013",
+    "mode": "Philosophy",
+    "difficulty": "Medium",
+    "title": "Should political power be distributed based on knowledge or on equal representation?",
+    "points": [
+      "Compare expert-led governance with equally weighted popular voice",
+      "Consider what each model risks getting wrong",
+      "Think about historical examples where one clearly failed",
+      "Weigh competence against legitimacy as the basis for power"
+    ]
+  },
+  {
+    "id": "philosophy-medium-014",
+    "mode": "Philosophy",
+    "difficulty": "Medium",
+    "title": "How should a state balance protecting citizens with respecting their freedom?",
+    "points": [
+      "Compare a policy that increases safety at the cost of liberty",
+      "Consider who decides where this balance should sit",
+      "Think about how this shifts during moments of crisis",
+      "Weigh long-term freedom against short-term security"
+    ]
+  },
+  {
+    "id": "philosophy-medium-015",
+    "mode": "Philosophy",
+    "difficulty": "Medium",
+    "title": "Does true political neutrality exist, or does every position favour someone?",
+    "points": [
+      "Compare a policy claiming neutrality with its actual effects",
+      "Consider who benefits from maintaining the status quo",
+      "Think about whether inaction counts as a political position",
+      "Weigh the ideal of neutrality against its practical limits"
+    ]
+  },
+  {
+    "id": "philosophy-medium-016",
+    "mode": "Philosophy",
+    "difficulty": "Medium",
+    "title": "How should scientists respond when new evidence contradicts a widely accepted theory?",
+    "points": [
+      "Compare gradual revision with outright rejection of the old theory",
+      "Consider what makes a theory worth defending despite contrary evidence",
+      "Think about a historical case where this tension played out",
+      "Weigh scientific caution against openness to change"
+    ]
+  },
+  {
+    "id": "philosophy-medium-017",
+    "mode": "Philosophy",
+    "difficulty": "Medium",
+    "title": "Is scientific objectivity possible, or do scientists' assumptions always shape their findings?",
+    "points": [
+      "Compare a controlled experiment with the assumptions behind its design",
+      "Consider how a scientist's background might shape their questions",
+      "Think about mechanisms meant to reduce this influence",
+      "Weigh the ideal of objectivity against unavoidable human bias"
+    ]
+  },
+  {
+    "id": "philosophy-medium-018",
+    "mode": "Philosophy",
+    "difficulty": "Medium",
+    "title": "Should AI systems be designed to reflect a particular set of moral values?",
+    "points": [
+      "Compare a neutral system with one built around explicit values",
+      "Consider whose values would be chosen and how",
+      "Think about the risks of both neutrality and imposed values",
+      "Weigh consistency of design against respect for moral diversity"
+    ]
+  },
+  {
+    "id": "philosophy-medium-019",
+    "mode": "Philosophy",
+    "difficulty": "Medium",
+    "title": "How should responsibility be shared when an AI system causes unintended harm?",
+    "points": [
+      "Compare the roles of designers, users, and the system itself",
+      "Consider what fair distribution of blame would look like",
+      "Think about a case where no single party seems fully responsible",
+      "Weigh legal accountability against practical prevention"
+    ]
+  },
+  {
+    "id": "philosophy-medium-020",
+    "mode": "Philosophy",
+    "difficulty": "Medium",
+    "title": "Should people have a right to know when a decision about them was made by AI?",
+    "points": [
+      "Compare decisions with high and low stakes for the individual",
+      "Consider what disclosure would actually change for the person affected",
+      "Think about the cost to efficiency if disclosure is always required",
+      "Weigh transparency against practical limitations"
+    ]
+  },
+  {
+    "id": "philosophy-medium-021",
+    "mode": "Philosophy",
+    "difficulty": "Medium",
+    "title": "Can someone know something is true even if they arrived at it through a mistaken process?",
+    "points": [
+      "Compare a correct belief reached by luck with one reached by sound reasoning",
+      "Consider what role justification plays in counting something as knowledge",
+      "Think about a case where a lucky guess turned out right",
+      "Weigh the outcome against the process that produced it"
+    ]
+  },
+  {
+    "id": "philosophy-medium-022",
+    "mode": "Philosophy",
+    "difficulty": "Medium",
+    "title": "Should certainty be required before acting on a belief?",
+    "points": [
+      "Compare a decision made with full certainty and one made under doubt",
+      "Consider how often certainty is realistically available",
+      "Think about the cost of waiting for certainty that may never come",
+      "Weigh caution against the practical need to act"
+    ]
+  },
+  {
+    "id": "philosophy-medium-023",
+    "mode": "Philosophy",
+    "difficulty": "Medium",
+    "title": "Does widespread agreement make a claim more likely to be true?",
+    "points": [
+      "Compare a widely believed claim with one held by very few",
+      "Consider historical cases where consensus was later overturned",
+      "Think about what agreement actually indicates about accuracy",
+      "Weigh social consensus against independent verification"
+    ]
+  },
+  {
+    "id": "philosophy-medium-024",
+    "mode": "Philosophy",
+    "difficulty": "Medium",
+    "title": "Should uncomfortable truths be shared even when they cause distress?",
+    "points": [
+      "Compare withholding a truth with sharing it despite discomfort",
+      "Consider what obligations exist toward honesty in close relationships",
+      "Think about who is protected and who is harmed by silence",
+      "Weigh compassion against the value of transparency"
+    ]
+  },
+  {
+    "id": "philosophy-medium-025",
+    "mode": "Philosophy",
+    "difficulty": "Medium",
+    "title": "How does the framing of a question shape the kind of answer it receives?",
+    "points": [
+      "Compare two different phrasings of the same underlying question",
+      "Consider what assumptions are built into each phrasing",
+      "Think about how this might be used to mislead unintentionally or deliberately",
+      "Weigh neutral framing against the difficulty of achieving it"
+    ]
+  },
+  {
+    "id": "philosophy-medium-026",
+    "mode": "Philosophy",
+    "difficulty": "Medium",
+    "title": "Can meaning exist independently of the people who use a word?",
+    "points": [
+      "Compare a word's dictionary definition with its lived use in a community",
+      "Consider how meaning shifts across different speakers and contexts",
+      "Think about who or what ultimately fixes a word's meaning",
+      "Weigh shared convention against private understanding"
+    ]
+  },
+  {
+    "id": "philosophy-medium-027",
+    "mode": "Philosophy",
+    "difficulty": "Medium",
+    "title": "How should religious and secular reasoning engage with each other in public debate?",
+    "points": [
+      "Compare arguments grounded in faith with those grounded in secular reasoning",
+      "Consider what common ground might exist between them",
+      "Think about a public issue where both perspectives are voiced",
+      "Weigh mutual respect against the demand for shared reasoning standards"
+    ]
+  },
+  {
+    "id": "philosophy-medium-028",
+    "mode": "Philosophy",
+    "difficulty": "Medium",
+    "title": "Does religious ritual serve a purpose beyond the belief system behind it?",
+    "points": [
+      "Compare the belief content of a ritual with its social or emotional function",
+      "Consider whether ritual can hold value for someone who doesn't believe",
+      "Think about a ritual that persists even as belief changes",
+      "Weigh symbolic meaning against literal doctrine"
+    ]
+  },
+  {
+    "id": "philosophy-medium-029",
+    "mode": "Philosophy",
+    "difficulty": "Medium",
+    "title": "How should a major change in values affect claims about long-term commitments made earlier?",
+    "points": [
+      "Compare a promise made by an earlier version of yourself with your current values",
+      "Consider what obligation the present self owes to the past self's decision",
+      "Think about how others are affected by this kind of change",
+      "Weigh consistency over time against genuine personal growth"
+    ]
+  },
+  {
+    "id": "philosophy-medium-030",
+    "mode": "Philosophy",
+    "difficulty": "Medium",
+    "title": "Does personal identity depend more on the body or on continuity of the mind?",
+    "points": [
+      "Compare a thought experiment involving a body swap with one involving memory loss",
+      "Consider what would feel most essential to remaining yourself",
+      "Think about how this question applies to medical or technological cases",
+      "Weigh physical continuity against psychological continuity"
+    ]
+  },
+  {
+    "id": "philosophy-medium-031",
+    "mode": "Philosophy",
+    "difficulty": "Medium",
+    "title": "Can emotions be considered a form of reasoning rather than an obstacle to it?",
+    "points": [
+      "Compare a decision guided by emotion with one guided by pure calculation",
+      "Consider what emotions might reveal that calculation misses",
+      "Think about cases where suppressing emotion led to a worse decision",
+      "Weigh emotional insight against the risks of emotional bias"
+    ]
+  },
+  {
+    "id": "philosophy-medium-032",
+    "mode": "Philosophy",
+    "difficulty": "Medium",
+    "title": "Does understanding how the brain works change what it means to have a mind?",
+    "points": [
+      "Compare a purely mechanical description of thought with the experience of thinking",
+      "Consider what, if anything, remains unexplained by brain science",
+      "Think about whether understanding a process changes its value",
+      "Weigh scientific explanation against everyday self-understanding"
+    ]
+  },
+  {
+    "id": "philosophy-medium-033",
+    "mode": "Philosophy",
+    "difficulty": "Medium",
+    "title": "Should an argument be rejected if its conclusion feels wrong, even if the reasoning is sound?",
+    "points": [
+      "Compare a logically sound argument with an uncomfortable conclusion",
+      "Consider what this tension reveals about either the premises or your intuition",
+      "Think about a historical case where sound reasoning overturned intuition",
+      "Weigh trust in logic against trust in gut reaction"
+    ]
+  },
+  {
+    "id": "philosophy-medium-034",
+    "mode": "Philosophy",
+    "difficulty": "Medium",
+    "title": "How should someone respond when two well-reasoned arguments reach opposite conclusions?",
+    "points": [
+      "Compare the premises underlying each argument closely",
+      "Consider what further evidence might resolve the disagreement",
+      "Think about whether both could be partially right",
+      "Weigh suspending judgement against choosing the more persuasive case"
+    ]
+  },
+  {
+    "id": "philosophy-medium-035",
+    "mode": "Philosophy",
+    "difficulty": "Medium",
+    "title": "How should a society decide which shared values are worth protecting through law?",
+    "points": [
+      "Compare values enforced by law with those left to personal choice",
+      "Consider what happens when consensus around a value breaks down",
+      "Think about a value once legally enforced that no longer is",
+      "Weigh majority values against space for dissent"
+    ]
+  },
+  {
+    "id": "philosophy-medium-036",
+    "mode": "Philosophy",
+    "difficulty": "Medium",
+    "title": "Does rapid social change strengthen a society or destabilise it?",
+    "points": [
+      "Compare a period of fast change with one of gradual change",
+      "Consider who tends to benefit and who struggles with rapid change",
+      "Think about institutions built to manage this kind of transition",
+      "Weigh adaptability against the value of stability"
+    ]
+  },
+  {
+    "id": "philosophy-medium-037",
+    "mode": "Philosophy",
+    "difficulty": "Medium",
+    "title": "Should people be judged more by their best actions or their worst ones?",
+    "points": [
+      "Compare a person known mainly for one exceptional deed with one known for one serious failure",
+      "Consider how memory and reputation tend to weigh these differently",
+      "Think about what fairness would require in forming an overall judgement",
+      "Weigh isolated acts against a pattern of behaviour over time"
+    ]
+  },
+  {
+    "id": "philosophy-medium-038",
+    "mode": "Philosophy",
+    "difficulty": "Medium",
+    "title": "Should the source of information affect how much it's trusted, independent of its content?",
+    "points": [
+      "Compare identical claims from a trusted and an untrusted source",
+      "Consider what makes a source trustworthy in the first place",
+      "Think about how source reputation can mislead as well as guide",
+      "Weigh efficient trust in sources against independent verification"
+    ]
+  },
+  {
+    "id": "philosophy-medium-039",
+    "mode": "Philosophy",
+    "difficulty": "Medium",
+    "title": "Should loyalty to one's country ever be questioned on moral grounds?",
+    "points": [
+      "Compare a case where national interest and moral principle conflict",
+      "Consider what loyalty is meant to secure for a society",
+      "Think about historical examples where dissent was later vindicated",
+      "Weigh patriotism against independent ethical judgement"
+    ]
+  },
+  {
+    "id": "philosophy-medium-040",
+    "mode": "Philosophy",
+    "difficulty": "Medium",
+    "title": "Should the ability to suffer be the main criterion for extending moral concern?",
+    "points": [
+      "Compare beings capable of suffering with those that merely react",
+      "Consider what other criteria might also deserve consideration",
+      "Think about edge cases where suffering is difficult to detect",
+      "Weigh a single clear criterion against a more complex set of factors"
     ]
   },
   {
     "id": "philosophy-hard-001",
     "mode": "Philosophy",
     "difficulty": "Hard",
-    "title": "Can free will exist in a fully deterministic universe?",
+    "title": "Can an ethical framework be both universal and sensitive to cultural context?",
     "points": [
-      "Explain what determinism claims about cause and effect.",
-      "Consider whether free will requires the ability to have done otherwise.",
-      "Discuss compatibilist views that try to reconcile the two.",
-      "Think about what would change in daily life if free will were an illusion.",
-      "Give your own tentative position and its weakest point."
+      "Consider what universality would require across radically different cultures",
+      "Weigh moral principles against the practices that embody them locally",
+      "Think about a value that seems universal but is expressed very differently",
+      "Consider whether flexibility undermines the framework's claim to universality"
+    ]
+  },
+  {
+    "id": "philosophy-hard-002",
+    "mode": "Philosophy",
+    "difficulty": "Hard",
+    "title": "Does moral luck undermine the idea that we are only responsible for our choices?",
+    "points": [
+      "Consider two identical decisions with different outcomes due to chance",
+      "Weigh outcome-based judgement against judgement based on intention alone",
+      "Think about how legal systems already grapple with this tension",
+      "Consider whether responsibility can be fully separated from luck at all"
+    ]
+  },
+  {
+    "id": "philosophy-hard-003",
+    "mode": "Philosophy",
+    "difficulty": "Hard",
+    "title": "Can retributive justice be justified without appealing to concepts science cannot verify, like desert?",
+    "points": [
+      "Consider what 'deserving' punishment actually requires philosophically",
+      "Weigh empirical justifications like deterrence against desert-based ones",
+      "Think about whether desert can be defended without metaphysical assumptions",
+      "Consider what justice systems would look like without this concept"
+    ]
+  },
+  {
+    "id": "philosophy-hard-004",
+    "mode": "Philosophy",
+    "difficulty": "Hard",
+    "title": "Should justice prioritise correcting present inequality or preventing future inequality?",
+    "points": [
+      "Consider the different timeframes each priority implies",
+      "Weigh reparative measures against preventive structural reform",
+      "Think about resource limits that might force this trade-off",
+      "Consider whether the two goals are actually separable in practice"
+    ]
+  },
+  {
+    "id": "philosophy-hard-005",
+    "mode": "Philosophy",
+    "difficulty": "Hard",
+    "title": "Is there a stable self underlying change, or only a series of connected but distinct states?",
+    "points": [
+      "Consider the bundle theory of self as one possible answer",
+      "Weigh psychological continuity against the idea of an unchanging core",
+      "Think about what practical consequences follow from each view",
+      "Consider whether the question can be settled by evidence at all"
+    ]
+  },
+  {
+    "id": "philosophy-hard-006",
+    "mode": "Philosophy",
+    "difficulty": "Hard",
+    "title": "Should collective identities be treated as morally significant in their own right, beyond the individuals within them?",
+    "points": [
+      "Consider a case where group identity seems to carry weight beyond individual members",
+      "Weigh individualist ethics against a more collectivist framework",
+      "Think about how this affects group rights and responsibilities",
+      "Consider the risks of granting groups moral standing separate from persons"
+    ]
+  },
+  {
+    "id": "philosophy-hard-007",
+    "mode": "Philosophy",
+    "difficulty": "Hard",
+    "title": "Could consciousness be substrate-independent, arising equally from biological or artificial systems?",
+    "points": [
+      "Consider what substrate independence would actually require to be true",
+      "Weigh functionalist theories against those requiring biological processes",
+      "Think about what evidence could ever confirm this either way",
+      "Consider the ethical stakes of getting this question wrong"
+    ]
+  },
+  {
+    "id": "philosophy-hard-008",
+    "mode": "Philosophy",
+    "difficulty": "Hard",
+    "title": "Does the unity of conscious experience pose a problem for purely physical explanations of mind?",
+    "points": [
+      "Consider what unity actually means in the context of experience",
+      "Weigh distributed brain processes against a single unified experience",
+      "Think about split-brain cases as evidence for either side",
+      "Consider whether unity is illusory rather than a genuine feature"
+    ]
+  },
+  {
+    "id": "philosophy-hard-009",
+    "mode": "Philosophy",
+    "difficulty": "Hard",
+    "title": "If determinism is true, does the concept of moral desert become incoherent?",
+    "points": [
+      "Consider what desert requires that determinism might rule out",
+      "Weigh compatibilist redefinitions of desert against traditional ones",
+      "Think about whether practical judgement can survive without this concept",
+      "Consider what would replace desert in a fully deterministic account"
+    ]
+  },
+  {
+    "id": "philosophy-hard-010",
+    "mode": "Philosophy",
+    "difficulty": "Hard",
+    "title": "Can indeterminacy at the physical level actually ground meaningful human freedom?",
+    "points": [
+      "Consider what randomness would add to genuine free choice",
+      "Weigh uncaused events against the sense of deliberate control",
+      "Think about whether indeterminacy just replaces one problem with another",
+      "Consider what libertarian free will actually needs beyond mere randomness"
+    ]
+  },
+  {
+    "id": "philosophy-hard-011",
+    "mode": "Philosophy",
+    "difficulty": "Hard",
+    "title": "Is the demand to create your own meaning itself a kind of imposed value?",
+    "points": [
+      "Consider whether 'create your own meaning' is a genuinely neutral instruction",
+      "Weigh self-authored meaning against inherited frameworks for living",
+      "Think about who benefits from promoting this particular ideal",
+      "Consider whether total self-authorship is even achievable"
+    ]
+  },
+  {
+    "id": "philosophy-hard-012",
+    "mode": "Philosophy",
+    "difficulty": "Hard",
+    "title": "Can authenticity be pursued as a goal without undermining itself in the process?",
+    "points": [
+      "Consider what deliberately trying to be authentic might distort",
+      "Weigh spontaneous authenticity against consciously cultivated authenticity",
+      "Think about a case where self-conscious effort felt like performance instead",
+      "Consider whether authenticity can only be recognised in hindsight"
+    ]
+  },
+  {
+    "id": "philosophy-hard-013",
+    "mode": "Philosophy",
+    "difficulty": "Hard",
+    "title": "Can a legitimate state exist without the genuine consent of everyone it governs?",
+    "points": [
+      "Consider what genuine consent would actually require in practice",
+      "Weigh tacit consent against active agreement to be governed",
+      "Think about how legitimacy is usually established without full consent",
+      "Consider whether any state has ever met this standard"
+    ]
+  },
+  {
+    "id": "philosophy-hard-014",
+    "mode": "Philosophy",
+    "difficulty": "Hard",
+    "title": "Should political rights ever be conditioned on fulfilling civic responsibilities?",
+    "points": [
+      "Consider what responsibilities might reasonably justify conditioning rights",
+      "Weigh universal rights against reciprocal civic obligation",
+      "Think about who would be excluded under such a system",
+      "Consider the risks of using this as a tool for exclusion"
+    ]
+  },
+  {
+    "id": "philosophy-hard-015",
+    "mode": "Philosophy",
+    "difficulty": "Hard",
+    "title": "Does the underdetermination of theory by evidence mean scientific truth is always provisional?",
+    "points": [
+      "Consider what underdetermination means when multiple theories fit the same evidence",
+      "Weigh provisional acceptance against the pursuit of final truth",
+      "Think about how scientists choose between equally supported theories",
+      "Consider whether provisional truth is still meaningfully truth"
+    ]
+  },
+  {
+    "id": "philosophy-hard-016",
+    "mode": "Philosophy",
+    "difficulty": "Hard",
+    "title": "Can a paradigm shift in science be considered rational, or does it require a leap outside of reason?",
+    "points": [
+      "Consider what would count as rational justification for abandoning a paradigm",
+      "Weigh gradual evidence accumulation against sudden conceptual rupture",
+      "Think about a historical paradigm shift as a case study",
+      "Consider whether rationality itself is partly defined within a paradigm"
+    ]
+  },
+  {
+    "id": "philosophy-hard-017",
+    "mode": "Philosophy",
+    "difficulty": "Hard",
+    "title": "Should moral status be granted based on functional behaviour alone, without evidence of inner experience?",
+    "points": [
+      "Consider what functional behaviour can and cannot reveal about inner states",
+      "Weigh precaution against the risk of misplaced moral concern",
+      "Think about how this question already applies to animals",
+      "Consider what practical policy would follow from each answer"
+    ]
+  },
+  {
+    "id": "philosophy-hard-018",
+    "mode": "Philosophy",
+    "difficulty": "Hard",
+    "title": "Can meaningful human oversight persist once AI systems exceed human capacity to fully understand their reasoning?",
+    "points": [
+      "Consider what oversight actually requires beyond a final approval step",
+      "Weigh trust in outputs against understanding of process",
+      "Think about parallels with delegating judgement to trusted experts",
+      "Consider whether oversight without understanding is oversight at all"
+    ]
+  },
+  {
+    "id": "philosophy-hard-019",
+    "mode": "Philosophy",
+    "difficulty": "Hard",
+    "title": "Can knowledge be justified without ultimately relying on some unproven foundational belief?",
+    "points": [
+      "Consider the regress problem in justifying any belief",
+      "Weigh foundationalism against coherentist alternatives",
+      "Think about whether an infinite chain of justification is possible",
+      "Consider what practical difference this problem makes to everyday certainty"
+    ]
+  },
+  {
+    "id": "philosophy-hard-020",
+    "mode": "Philosophy",
+    "difficulty": "Hard",
+    "title": "Does testimony ever provide knowledge as strong as direct personal experience?",
+    "points": [
+      "Consider how much of what you know rests on others' testimony",
+      "Weigh the reliability of trusted sources against firsthand verification",
+      "Think about a case where testimony proved unreliable despite trust",
+      "Consider whether some knowledge is only ever available through testimony"
+    ]
+  },
+  {
+    "id": "philosophy-hard-021",
+    "mode": "Philosophy",
+    "difficulty": "Hard",
+    "title": "Is truth best understood as correspondence to reality, or as coherence within a system of belief?",
+    "points": [
+      "Consider a claim that fits a belief system but may not match reality",
+      "Weigh correspondence theory against coherence theory directly",
+      "Think about which theory better explains everyday judgements of truth",
+      "Consider whether the two theories are actually compatible"
+    ]
+  },
+  {
+    "id": "philosophy-hard-022",
+    "mode": "Philosophy",
+    "difficulty": "Hard",
+    "title": "Can objective truth exist about matters that are inherently shaped by human interpretation, like value or meaning?",
+    "points": [
+      "Consider a value-laden claim compared with a purely factual one",
+      "Weigh interpretation as distortion against interpretation as access to meaning",
+      "Think about whether interpretive claims can still be right or wrong",
+      "Consider what evidence could settle a disagreement about meaning"
+    ]
+  },
+  {
+    "id": "philosophy-hard-023",
+    "mode": "Philosophy",
+    "difficulty": "Hard",
+    "title": "Does the structure of language constrain the limits of what can be meaningfully thought?",
+    "points": [
+      "Consider a strong version of this claim against a weaker one",
+      "Weigh linguistic determinism against language as a flexible tool",
+      "Think about thought that seems to exist before language names it",
+      "Consider what evidence would be needed to settle this question"
+    ]
+  },
+  {
+    "id": "philosophy-hard-024",
+    "mode": "Philosophy",
+    "difficulty": "Hard",
+    "title": "Can private, ineffable experiences ever be captured accurately by public language?",
+    "points": [
+      "Consider what is lost when a private experience is put into words",
+      "Weigh the limits of shared vocabulary against the specificity of experience",
+      "Think about art or poetry as an alternative attempt at this task",
+      "Consider whether some experiences are permanently beyond language"
+    ]
+  },
+  {
+    "id": "philosophy-hard-025",
+    "mode": "Philosophy",
+    "difficulty": "Hard",
+    "title": "Can religious experience count as genuine evidence for belief, or only as a psychological event?",
+    "points": [
+      "Consider what would distinguish evidence from mere subjective feeling",
+      "Weigh the reliability of inner experience against external verification",
+      "Think about how this compares to trusting other forms of personal experience",
+      "Consider what would count as a fair standard for evaluating such claims"
+    ]
+  },
+  {
+    "id": "philosophy-hard-026",
+    "mode": "Philosophy",
+    "difficulty": "Hard",
+    "title": "Does the existence of widespread suffering pose a genuine philosophical problem for belief in a benevolent higher power?",
+    "points": [
+      "Consider the classic tension between benevolence, power, and suffering",
+      "Weigh theodicy-based responses against the force of the original problem",
+      "Think about whether this problem applies equally to all religious traditions",
+      "Consider what would count as a satisfying resolution, if any"
+    ]
+  },
+  {
+    "id": "philosophy-hard-027",
+    "mode": "Philosophy",
+    "difficulty": "Hard",
+    "title": "If a person's psychology could be fully duplicated, would both copies be equally the same original person?",
+    "points": [
+      "Consider what duplication would mean for claims about identity",
+      "Weigh continuity theories against the problem of multiple simultaneous claimants",
+      "Think about which, if either, would have a stronger claim",
+      "Consider what this thought experiment reveals about identity's true basis"
+    ]
+  },
+  {
+    "id": "philosophy-hard-028",
+    "mode": "Philosophy",
+    "difficulty": "Hard",
+    "title": "Does the concept of personal identity survive scrutiny, or is it a useful fiction?",
+    "points": [
+      "Consider what practical purposes the concept of identity serves",
+      "Weigh its usefulness against its philosophical coherence",
+      "Think about how life would function without assuming stable identity",
+      "Consider whether 'useful fiction' is a satisfying resolution"
+    ]
+  },
+  {
+    "id": "philosophy-hard-029",
+    "mode": "Philosophy",
+    "difficulty": "Hard",
+    "title": "Can mental states be fully reduced to physical states without losing something essential?",
+    "points": [
+      "Consider what reduction would require to be considered complete",
+      "Weigh physicalist explanation against the felt quality of experience",
+      "Think about what a complete physical account would still need to explain",
+      "Consider whether irreducibility implies something beyond the physical"
+    ]
+  },
+  {
+    "id": "philosophy-hard-030",
+    "mode": "Philosophy",
+    "difficulty": "Hard",
+    "title": "Is the concept of a unified 'self' compatible with a mind made of many competing processes?",
+    "points": [
+      "Consider evidence of conflicting mental processes within one person",
+      "Weigh a modular view of mind against a unified self",
+      "Think about what holds these processes together, if anything does",
+      "Consider whether unity is constructed rather than discovered"
+    ]
+  },
+  {
+    "id": "philosophy-hard-031",
+    "mode": "Philosophy",
+    "difficulty": "Hard",
+    "title": "Can contradictory statements ever both be considered true within a coherent system of thought?",
+    "points": [
+      "Consider paraconsistent logics as an attempt to allow this",
+      "Weigh classical logical consistency against these alternative systems",
+      "Think about what practical reasoning would look like under such a system",
+      "Consider whether this undermines or merely expands the idea of truth"
+    ]
+  },
+  {
+    "id": "philosophy-hard-032",
+    "mode": "Philosophy",
+    "difficulty": "Hard",
+    "title": "Does formal logic capture the full nature of human reasoning, or only an idealised version of it?",
+    "points": [
+      "Consider how everyday reasoning often departs from strict logical form",
+      "Weigh the usefulness of formal models against their limitations",
+      "Think about reasoning that seems valid but resists formalisation",
+      "Consider what would be lost by treating logic as the only standard"
+    ]
+  },
+  {
+    "id": "philosophy-hard-033",
+    "mode": "Philosophy",
+    "difficulty": "Hard",
+    "title": "Can a society achieve genuine social cohesion without imposing some form of shared belief?",
+    "points": [
+      "Consider what cohesion actually requires beyond mere coexistence",
+      "Weigh pluralism against the practical need for common ground",
+      "Think about a society that manages diversity without shared belief",
+      "Consider what risks come with either enforced unity or extreme fragmentation"
+    ]
+  },
+  {
+    "id": "philosophy-hard-034",
+    "mode": "Philosophy",
+    "difficulty": "Hard",
+    "title": "Does social progress necessarily involve the loss of certain traditional values?",
+    "points": [
+      "Consider a case where progress and tradition appeared to conflict directly",
+      "Weigh the gains of change against what is lost in the process",
+      "Think about whether progress and tradition can be reconciled instead",
+      "Consider who decides what counts as progress in the first place"
+    ]
+  },
+  {
+    "id": "philosophy-hard-035",
+    "mode": "Philosophy",
+    "difficulty": "Hard",
+    "title": "Can moral objectivity survive the observation that moral beliefs vary dramatically across history and culture?",
+    "points": [
+      "Consider what this variation actually proves about moral truth",
+      "Weigh moral objectivism against the challenge posed by disagreement",
+      "Think about scientific disagreement as a possible parallel case",
+      "Consider whether convergence over time would settle the question"
+    ]
+  },
+  {
+    "id": "philosophy-hard-036",
+    "mode": "Philosophy",
+    "difficulty": "Hard",
+    "title": "Is it possible to know something is unknowable, or is that claim self-defeating?",
+    "points": [
+      "Consider what asserting unknowability actually requires you to know",
+      "Weigh the coherence of this claim against its apparent contradiction",
+      "Think about examples where this tension arises in practice",
+      "Consider whether some form of limited knowledge escapes the paradox"
+    ]
+  },
+  {
+    "id": "philosophy-hard-037",
+    "mode": "Philosophy",
+    "difficulty": "Hard",
+    "title": "Should political legitimacy rest on the outcomes a government produces or the process by which it governs?",
+    "points": [
+      "Consider a government with good outcomes but flawed process, and the reverse",
+      "Weigh legitimacy grounded in results against legitimacy grounded in procedure",
+      "Think about how citizens actually tend to judge legitimacy in practice",
+      "Consider whether the two can be fully separated in real governance"
+    ]
+  },
+  {
+    "id": "philosophy-hard-038",
+    "mode": "Philosophy",
+    "difficulty": "Hard",
+    "title": "If an artificial system could convincingly claim to suffer, would humanity be obligated to believe it?",
+    "points": [
+      "Consider what convincing evidence of suffering would even look like",
+      "Weigh scepticism against the moral risk of dismissing a genuine claim",
+      "Think about how this compares to trusting claims of suffering from other humans",
+      "Consider what obligations might follow once such a claim is taken seriously"
+    ]
+  },
+  {
+    "id": "philosophy-hard-039",
+    "mode": "Philosophy",
+    "difficulty": "Hard",
+    "title": "Could there be forms of consciousness so different from human experience that we would fail to recognise them at all?",
+    "points": [
+      "Consider what assumptions shape current tests for consciousness",
+      "Weigh anthropocentric bias against the limits of imagining alien experience",
+      "Think about how this affects the search for consciousness in unfamiliar systems",
+      "Consider what would count as evidence for something we can't relate to"
+    ]
+  },
+  {
+    "id": "philosophy-hard-040",
+    "mode": "Philosophy",
+    "difficulty": "Hard",
+    "title": "Can a life lived entirely according to one's own values still be judged by external moral standards?",
+    "points": [
+      "Consider a case where personal values conflict with wider moral norms",
+      "Weigh individual authenticity against shared ethical accountability",
+      "Think about who has standing to judge in such a case",
+      "Consider whether total self-determination can coexist with moral community"
     ]
   }
 ]

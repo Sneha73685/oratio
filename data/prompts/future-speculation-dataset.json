@@ -1,0 +1,1442 @@
+[
+  {
+    "id": "future-speculation-easy-001",
+    "mode": "Future & Speculation",
+    "difficulty": "Easy",
+    "title": "What everyday technology do you think will feel as essential to daily life in fifty years as smartphones do now, even though it doesn't exist yet?",
+    "points": [
+      "What gap in daily life might that technology fill?",
+      "Would you say the need for it already exists, just waiting for the right invention?",
+      "How do you imagine people adapting to it once it arrives?",
+      "What current habit do you think it would replace?"
+    ]
+  },
+  {
+    "id": "future-speculation-easy-002",
+    "mode": "Future & Speculation",
+    "difficulty": "Easy",
+    "title": "Do you think future generations will look back at how we travel today the way we now look back at horse-drawn carriages?",
+    "points": [
+      "What do you imagine travel looking like a century from now?",
+      "Would speed, comfort, or something else matter most in that future?",
+      "Does today's transportation feel primitive to you already in any way?",
+      "What would surprise someone from today about future travel?"
+    ]
+  },
+  {
+    "id": "future-speculation-easy-003",
+    "mode": "Future & Speculation",
+    "difficulty": "Easy",
+    "title": "What ordinary task do you wish future technology would simply make disappear from daily life?",
+    "points": [
+      "Why does this task feel like a good candidate for elimination rather than improvement?",
+      "Would removing it entirely change daily life in ways you haven't considered?",
+      "What would you want to fill that freed-up time or effort with instead?",
+      "Do you think most people would agree with your choice?"
+    ]
+  },
+  {
+    "id": "future-speculation-easy-004",
+    "mode": "Future & Speculation",
+    "difficulty": "Easy",
+    "title": "Do you think future homes will look and function radically differently, or will most changes be small and gradual?",
+    "points": [
+      "What part of a home do you think is most likely to change first?",
+      "Would you want a home that adapts to you, or one that stays simple and familiar?",
+      "Does comfort or novelty matter more to you in imagining a future home?",
+      "What feature would you most want a future home to have?"
+    ]
+  },
+  {
+    "id": "future-speculation-easy-005",
+    "mode": "Future & Speculation",
+    "difficulty": "Easy",
+    "title": "Do you think future technology will make people more connected to each other, or more isolated?",
+    "points": [
+      "What kind of technology do you imagine driving that outcome?",
+      "Would you say current trends point clearly in one direction already?",
+      "Could the same technology create both effects for different people?",
+      "What would 'connection' even mean in a future you imagine?"
+    ]
+  },
+  {
+    "id": "future-speculation-easy-006",
+    "mode": "Future & Speculation",
+    "difficulty": "Easy",
+    "title": "What simple, low-tech pleasure do you think people will still enjoy exactly the same way a hundred years from now?",
+    "points": [
+      "What makes this particular pleasure feel resistant to change?",
+      "Would you want technology to leave it alone, or could improvement still help?",
+      "Can you think of an old pleasure that has already stayed remarkably unchanged?",
+      "Does the idea of some things staying the same reassure or disappoint you?"
+    ]
+  },
+  {
+    "id": "future-speculation-easy-007",
+    "mode": "Future & Speculation",
+    "difficulty": "Easy",
+    "title": "Do you think future materials, like new kinds of fabric or building substances, could change daily life as much as new devices have?",
+    "points": [
+      "What everyday object would you most want reinvented with a radically better material?",
+      "Would this kind of change be as visible to people as a new gadget would be?",
+      "What problem with materials today bothers you the most?",
+      "Do you think most people notice material innovation as much as device innovation?"
+    ]
+  },
+  {
+    "id": "future-speculation-easy-008",
+    "mode": "Future & Speculation",
+    "difficulty": "Easy",
+    "title": "Do you think future societies will be more or less formal than today's, in how people dress, speak, and interact?",
+    "points": [
+      "What would drive a shift toward more or less formality over time?",
+      "Would you personally prefer a more relaxed or more structured future society?",
+      "Does formality tend to fade or return in cycles throughout history?",
+      "What current social norm do you think is most likely to loosen in the future?"
+    ]
+  },
+  {
+    "id": "future-speculation-easy-009",
+    "mode": "Future & Speculation",
+    "difficulty": "Easy",
+    "title": "Do you think future generations will celebrate different holidays and traditions than we do today, or mostly keep the ones that already exist?",
+    "points": [
+      "What kind of event do you think could inspire a completely new tradition?",
+      "Would you say old traditions tend to fade away, or just quietly change meaning over time?",
+      "Can you think of a tradition today that feels newer than people assume?",
+      "What tradition would you be sad to see disappear?"
+    ]
+  },
+  {
+    "id": "future-speculation-easy-010",
+    "mode": "Future & Speculation",
+    "difficulty": "Easy",
+    "title": "Do you think future cities will be designed more around community life, or more around individual convenience?",
+    "points": [
+      "What would a city built primarily around community actually look like day to day?",
+      "Does convenience for individuals ever come at the cost of shared community spaces?",
+      "Would you personally prefer to live in one kind of city over the other?",
+      "Can you think of a city today that already leans strongly toward one or the other?"
+    ]
+  },
+  {
+    "id": "future-speculation-easy-011",
+    "mode": "Future & Speculation",
+    "difficulty": "Easy",
+    "title": "Do you think future societies will place more value on privacy, or will privacy become less important to people over time?",
+    "points": [
+      "What would explain a shift in how much privacy matters to people?",
+      "Do you think younger generations already value privacy differently than older ones?",
+      "Would you want more privacy in the future than you have now, or does it not matter much to you?",
+      "What kind of privacy do you think will be hardest to preserve in the future?"
+    ]
+  },
+  {
+    "id": "future-speculation-easy-012",
+    "mode": "Future & Speculation",
+    "difficulty": "Easy",
+    "title": "Do you think future generations will live in smaller, closer-knit communities, or in larger, more anonymous ones?",
+    "points": [
+      "What would push society in one direction or the other?",
+      "Would you personally prefer to live somewhere small and familiar, or somewhere vast and anonymous?",
+      "Does technology make large communities feel smaller, or small communities feel more isolated?",
+      "What do you think would be gained or lost in either kind of future?"
+    ]
+  },
+  {
+    "id": "future-speculation-easy-013",
+    "mode": "Future & Speculation",
+    "difficulty": "Easy",
+    "title": "Do you think language will change more or less dramatically over the next century than it has over the past one?",
+    "points": [
+      "What forces do you think shape how quickly a language changes?",
+      "Would global communication speed up or slow down language change, in your view?",
+      "Can you think of a word or phrase that feels distinctly modern to you already?",
+      "Would you want language to change quickly, or stay closer to how it is now?"
+    ]
+  },
+  {
+    "id": "future-speculation-easy-014",
+    "mode": "Future & Speculation",
+    "difficulty": "Easy",
+    "title": "Do you think future societies will generally trust institutions, like governments or media, more or less than people do today?",
+    "points": [
+      "What would need to happen to rebuild or further erode that kind of trust?",
+      "Does trust in institutions tend to rise and fall in cycles throughout history?",
+      "Would you personally want more or less institutional presence in a future society?",
+      "What kind of institution do you think could earn significantly more trust in the future?"
+    ]
+  },
+  {
+    "id": "future-speculation-easy-015",
+    "mode": "Future & Speculation",
+    "difficulty": "Easy",
+    "title": "Do you think most people in the future will work fewer hours than people typically do today?",
+    "points": [
+      "What would need to change for working hours to shrink significantly?",
+      "Would you personally want to work less if it meant less income, or does income matter more to you?",
+      "Do you think this shift is already happening slowly, or does it feel far off?",
+      "What would you do with significantly more free time if you had it?"
+    ]
+  },
+  {
+    "id": "future-speculation-easy-016",
+    "mode": "Future & Speculation",
+    "difficulty": "Easy",
+    "title": "Do you think future generations will stay in one kind of career for their whole working life, or will switching careers become even more common than it is now?",
+    "points": [
+      "What would make switching careers easier or harder in the future?",
+      "Would you personally want the freedom to change careers more than once?",
+      "Does today's trend already point toward more frequent career changes?",
+      "What career do you think might not exist at all in the future?"
+    ]
+  },
+  {
+    "id": "future-speculation-easy-017",
+    "mode": "Future & Speculation",
+    "difficulty": "Easy",
+    "title": "Do you think future workplaces will feel more personal and flexible, or more structured and efficient?",
+    "points": [
+      "What would a workplace built around flexibility actually look like day to day?",
+      "Would you personally prefer more structure or more flexibility in how you work?",
+      "Does one approach tend to produce better results than the other, in your view?",
+      "Can you think of a workplace today that already leans strongly toward one extreme?"
+    ]
+  },
+  {
+    "id": "future-speculation-easy-018",
+    "mode": "Future & Speculation",
+    "difficulty": "Easy",
+    "title": "Do you think future generations will retire earlier, later, or not really retire in the way people do today?",
+    "points": [
+      "What would explain a shift away from a fixed retirement age?",
+      "Would you personally want to keep working in some form for as long as possible, or stop entirely at some point?",
+      "Does the idea of retirement look different to you than it did for earlier generations?",
+      "What would replace retirement if the concept faded away?"
+    ]
+  },
+  {
+    "id": "future-speculation-easy-019",
+    "mode": "Future & Speculation",
+    "difficulty": "Easy",
+    "title": "Do you think future generations will value job security more or less than people do today?",
+    "points": [
+      "What would explain a shift in how much security matters to people at work?",
+      "Would you personally trade some security for more freedom or variety in your work?",
+      "Does today's economy already seem to be moving toward less security?",
+      "What would make an uncertain career path feel worth it to you?"
+    ]
+  },
+  {
+    "id": "future-speculation-easy-020",
+    "mode": "Future & Speculation",
+    "difficulty": "Easy",
+    "title": "Do you think most people in the future will work primarily for money, or will other motivations become more central to how people choose work?",
+    "points": [
+      "What motivation besides money do you think could become more central over time?",
+      "Would you personally choose different work if money weren't a major factor?",
+      "Does today's world already show signs of this kind of shift?",
+      "What would need to change for people to worry less about money in choosing work?"
+    ]
+  },
+  {
+    "id": "future-speculation-easy-021",
+    "mode": "Future & Speculation",
+    "difficulty": "Easy",
+    "title": "Would you want to live somewhere beyond Earth if it became a genuine possibility in your lifetime?",
+    "points": [
+      "What would you miss most about Earth if you left it permanently?",
+      "What would need to be true about life elsewhere for you to seriously consider it?",
+      "Does the idea excite you, unsettle you, or both?",
+      "What would you want to know before making a decision like that?"
+    ]
+  },
+  {
+    "id": "future-speculation-easy-022",
+    "mode": "Future & Speculation",
+    "difficulty": "Easy",
+    "title": "Do you think exploring space captures the public imagination as much today as it did in earlier eras of space exploration?",
+    "points": [
+      "What would explain a shift in how much attention space exploration receives?",
+      "Does familiarity with space exploration make it feel less exciting over time?",
+      "What kind of space achievement do you think would recapture public excitement today?",
+      "Would you say interest in space exploration comes in waves, or has it steadily declined?"
+    ]
+  },
+  {
+    "id": "future-speculation-easy-023",
+    "mode": "Future & Speculation",
+    "difficulty": "Easy",
+    "title": "Do you think future generations will think of space travel the way we think of international air travel today, as fairly ordinary?",
+    "points": [
+      "What would need to change for space travel to feel that routine?",
+      "Would routine space travel lose some of the wonder that makes it special today?",
+      "Can you think of another form of travel that used to feel extraordinary but now feels mundane?",
+      "Would you want space travel to stay special, or would ordinary access be worth that trade-off?"
+    ]
+  },
+  {
+    "id": "future-speculation-easy-024",
+    "mode": "Future & Speculation",
+    "difficulty": "Easy",
+    "title": "Would you be more excited by the discovery of life on another planet, or by successfully building a human settlement somewhere beyond Earth?",
+    "points": [
+      "What makes one of these achievements feel more significant to you than the other?",
+      "Would either discovery change how you think about your own life here on Earth?",
+      "Do you think one is more likely to happen first than the other?",
+      "What would you want to know first if either discovery were announced?"
+    ]
+  },
+  {
+    "id": "future-speculation-easy-025",
+    "mode": "Future & Speculation",
+    "difficulty": "Easy",
+    "title": "Do you think future space exploration will be driven more by scientific curiosity, or by practical needs like resources or new places to live?",
+    "points": [
+      "Would you say curiosity alone can sustain a long-term exploration effort?",
+      "Does a practical motivation make exploration feel less inspiring to you, or more justified?",
+      "Can you think of a past exploration effort driven mainly by one of these motivations?",
+      "Which motivation do you think would produce a more thoughtful, careful approach to exploration?"
+    ]
+  },
+  {
+    "id": "future-speculation-easy-026",
+    "mode": "Future & Speculation",
+    "difficulty": "Easy",
+    "title": "Do you think most people would choose to watch a major space milestone live, the way people once watched early spaceflights, or would it feel routine?",
+    "points": [
+      "What would make a future space milestone feel genuinely momentous to you?",
+      "Does shared, live experience of an event change how significant it feels?",
+      "Can you think of a moment in space exploration that felt truly historic to you or people you know?",
+      "Would you want to witness a major space milestone yourself, even from a distance?"
+    ]
+  },
+  {
+    "id": "future-speculation-easy-027",
+    "mode": "Future & Speculation",
+    "difficulty": "Easy",
+    "title": "Do you think future generations will feel more connected to space exploration if it involves people from many different countries working together?",
+    "points": [
+      "Would international cooperation change how people relate to a space achievement emotionally?",
+      "Does a shared global effort feel more meaningful to you than a single country's achievement?",
+      "Can you think of a past example where international cooperation shaped how an achievement was received?",
+      "Would you want to see more or less international collaboration in future exploration?"
+    ]
+  },
+  {
+    "id": "future-speculation-easy-028",
+    "mode": "Future & Speculation",
+    "difficulty": "Easy",
+    "title": "Do you think humans will look and function noticeably differently a thousand years from now?",
+    "points": [
+      "What kind of change do you imagine happening naturally over that time?",
+      "Would you say environment or lifestyle shapes this kind of change more than anything else?",
+      "Does the idea of humans changing this much excite you or unsettle you?",
+      "What do you think would stay recognizably the same no matter how much time passes?"
+    ]
+  },
+  {
+    "id": "future-speculation-easy-029",
+    "mode": "Future & Speculation",
+    "difficulty": "Easy",
+    "title": "Do you think future generations will live noticeably longer, healthier lives than people do today?",
+    "points": [
+      "What would matter most to you about a longer life, beyond just more years?",
+      "Would you want a significantly longer life yourself, or does that not appeal to you?",
+      "What do you think would need to change most for this kind of shift to happen?",
+      "Does a longer average lifespan change how people might think about time and priorities?"
+    ]
+  },
+  {
+    "id": "future-speculation-easy-030",
+    "mode": "Future & Speculation",
+    "difficulty": "Easy",
+    "title": "Do you think future generations will think, learn, or remember differently than people do today?",
+    "points": [
+      "What kind of change in thinking or memory would you find most surprising?",
+      "Would you want your own mind to work differently if you had the choice?",
+      "Does the way people learn already feel different to you than it did a generation ago?",
+      "What would be gained or lost if memory worked very differently in the future?"
+    ]
+  },
+  {
+    "id": "future-speculation-easy-031",
+    "mode": "Future & Speculation",
+    "difficulty": "Easy",
+    "title": "Do you think future generations will place more value on physical fitness, mental resilience, or something we don't emphasize much today?",
+    "points": [
+      "What quality do you think might become newly valued in the future?",
+      "Would you say today's priorities already differ a lot from previous generations' priorities?",
+      "What quality do you personally wish were valued more than it currently is?",
+      "Does this kind of shift usually happen gradually, or can it change quickly?"
+    ]
+  },
+  {
+    "id": "future-speculation-easy-032",
+    "mode": "Future & Speculation",
+    "difficulty": "Easy",
+    "title": "Do you think future generations will experience emotions in fundamentally the same way people do now, or could that change too?",
+    "points": [
+      "What would it even mean for emotional experience itself to change?",
+      "Would you say culture already shapes how people experience and express emotion differently today?",
+      "Does the idea of emotions changing over time feel more likely, or less likely, than physical change?",
+      "What emotion do you think is least likely to ever change?"
+    ]
+  },
+  {
+    "id": "future-speculation-easy-033",
+    "mode": "Future & Speculation",
+    "difficulty": "Easy",
+    "title": "Would you want to know in advance how your own descendants might be different from you?",
+    "points": [
+      "What kind of difference would surprise or excite you the most?",
+      "Would knowing this change how you think about your own choices today?",
+      "Do you think most people are curious about this, or do they not think about it much?",
+      "What quality of yours would you most want passed on unchanged?"
+    ]
+  },
+  {
+    "id": "future-speculation-easy-034",
+    "mode": "Future & Speculation",
+    "difficulty": "Easy",
+    "title": "Do you think future generations will have a different relationship with aging than people do today?",
+    "points": [
+      "What would need to change for people to think about aging differently?",
+      "Would you want to age differently than people do now, if you had the choice?",
+      "Does how a culture treats aging already vary a lot around the world today?",
+      "What part of aging do you think people would most want to change if they could?"
+    ]
+  },
+  {
+    "id": "future-speculation-easy-035",
+    "mode": "Future & Speculation",
+    "difficulty": "Easy",
+    "title": "If you could choose to experience one imagined future firsthand, just to see what it's like, which kind would you pick?",
+    "points": [
+      "What draws you to that particular kind of future over others you could imagine?",
+      "Would you want to stay, or just visit and return to your own time?",
+      "Does this future feel more exciting to you because it seems likely, or because it seems different?",
+      "What would you most want to ask someone living in that future?"
+    ]
+  },
+  {
+    "id": "future-speculation-easy-036",
+    "mode": "Future & Speculation",
+    "difficulty": "Easy",
+    "title": "Do you think a future radically different from today is more likely to feel exciting or frightening if you actually experienced it?",
+    "points": [
+      "What about a very different future would feel most disorienting to you?",
+      "Would familiarity make an unfamiliar future feel less frightening over time?",
+      "Does the pace of change matter more to how you'd feel than the change itself?",
+      "What part of your current life would you miss most in a radically different future?"
+    ]
+  },
+  {
+    "id": "future-speculation-easy-037",
+    "mode": "Future & Speculation",
+    "difficulty": "Easy",
+    "title": "What kind of future do you think gets imagined too rarely compared to how often it might actually happen?",
+    "points": [
+      "Why do you think this kind of future gets less attention than others?",
+      "Does this future feel more mundane, more hopeful, or something else compared to popular imagined futures?",
+      "What would make people pay more attention to this possibility?",
+      "Does imagining a quieter, more ordinary future feel less interesting to you than a dramatic one?"
+    ]
+  },
+  {
+    "id": "future-speculation-easy-038",
+    "mode": "Future & Speculation",
+    "difficulty": "Easy",
+    "title": "Would you rather imagine a future that's mostly familiar with a few big changes, or one that's almost unrecognizable?",
+    "points": [
+      "What draws you to one kind of imagined future over the other?",
+      "Does a familiar future with a few big changes feel more believable to you than a totally different one?",
+      "Which kind of future would be easier for you to actually picture in detail?",
+      "Would you want to live in the version of the future you find easiest to imagine?"
+    ]
+  },
+  {
+    "id": "future-speculation-easy-039",
+    "mode": "Future & Speculation",
+    "difficulty": "Easy",
+    "title": "Do you think most people imagine futures that are more optimistic or more pessimistic than what's actually likely to happen?",
+    "points": [
+      "What would explain a tendency to lean one way or the other?",
+      "Does the kind of future someone imagines say something about how they feel about the present?",
+      "Would you say your own expectations for the future lean more hopeful or more cautious?",
+      "What would change your own sense of what's likely to happen?"
+    ]
+  },
+  {
+    "id": "future-speculation-easy-040",
+    "mode": "Future & Speculation",
+    "difficulty": "Easy",
+    "title": "If you had to guess, do you think the actual future will end up feeling more strange or more ordinary than people currently imagine it will?",
+    "points": [
+      "What makes you lean toward one answer over the other?",
+      "Does the present already feel more ordinary to you than past generations might have expected?",
+      "Would you say big imagined futures usually undersell or oversell how much daily life actually changes?",
+      "What part of today would have seemed most surprising to someone imagining the future a century ago?"
+    ]
+  },
+  {
+    "id": "future-speculation-medium-001",
+    "mode": "Future & Speculation",
+    "difficulty": "Medium",
+    "title": "Do you think future technologies will mostly build on today's dominant tools, or could something entirely different make them obsolete?",
+    "points": [
+      "What kind of breakthrough would need to happen for a complete replacement rather than an upgrade?",
+      "Would you say most major technologies in history evolved gradually or arrived as sudden replacements?",
+      "Does today's technology feel close to its limits, or does it feel like an early stage?",
+      "What would make you personally switch away from a tool you currently rely on?"
+    ]
+  },
+  {
+    "id": "future-speculation-medium-002",
+    "mode": "Future & Speculation",
+    "difficulty": "Medium",
+    "title": "Could a future where technology becomes nearly invisible, woven into surroundings rather than held in devices, change how people relate to it?",
+    "points": [
+      "Would invisible technology change how much control people feel they have over it?",
+      "Does holding a device create a different relationship with technology than technology that surrounds you?",
+      "What would you miss about visible, deliberate technology use if it disappeared?",
+      "Would this shift make technology feel more like infrastructure than a tool?"
+    ]
+  },
+  {
+    "id": "future-speculation-medium-003",
+    "mode": "Future & Speculation",
+    "difficulty": "Medium",
+    "title": "Do you think future generations will value technological simplicity, or will they expect ever-increasing complexity and capability?",
+    "points": [
+      "What would drive a future preference for simpler technology over more powerful options?",
+      "Does complexity in technology usually come with a real cost to the people using it?",
+      "Can you think of a modern example where simpler technology has become newly appealing?",
+      "Would a future built around simplicity look very different from today?"
+    ]
+  },
+  {
+    "id": "future-speculation-medium-004",
+    "mode": "Future & Speculation",
+    "difficulty": "Medium",
+    "title": "Could future advances make certain skills people value today, like memorization or navigation, feel as unnecessary as arithmetic by hand feels now?",
+    "points": [
+      "What skill do you think is most at risk of becoming unnecessary?",
+      "Would losing a skill this way feel like progress, loss, or both?",
+      "Does a skill's usefulness change how much people still choose to learn it anyway?",
+      "What skill do you think would be hardest for people to let go of, regardless of usefulness?"
+    ]
+  },
+  {
+    "id": "future-speculation-medium-005",
+    "mode": "Future & Speculation",
+    "difficulty": "Medium",
+    "title": "Do you think future technology will generally make life more predictable, or introduce new kinds of unpredictability?",
+    "points": [
+      "What kind of unpredictability do you imagine coming from technology we don't have yet?",
+      "Would you say more advanced technology usually reduces uncertainty or just changes its shape?",
+      "Can you think of a technology today that created a new kind of unpredictability?",
+      "Does predictability sound appealing to you, or does some uncertainty feel valuable?"
+    ]
+  },
+  {
+    "id": "future-speculation-medium-006",
+    "mode": "Future & Speculation",
+    "difficulty": "Medium",
+    "title": "Could future technology make physical distance between people matter much less than it does even today?",
+    "points": [
+      "What would need to change for physical presence to feel truly unnecessary?",
+      "Would something be lost if distance stopped mattering at all?",
+      "Do you think some experiences will always require physical presence, no matter the technology?",
+      "How might relationships change if distance became irrelevant?"
+    ]
+  },
+  {
+    "id": "future-speculation-medium-007",
+    "mode": "Future & Speculation",
+    "difficulty": "Medium",
+    "title": "Do you think future societies will develop technology mainly to solve existing problems, or mainly to create entirely new possibilities?",
+    "points": [
+      "Can you think of a technology today that created a possibility nobody was specifically trying to solve for?",
+      "Would you say most major inventions start by targeting a problem or by exploring curiosity?",
+      "Does one motivation tend to produce more significant change than the other?",
+      "What future possibility would excite you more than solving any current problem?"
+    ]
+  },
+  {
+    "id": "future-speculation-medium-008",
+    "mode": "Future & Speculation",
+    "difficulty": "Medium",
+    "title": "Could future societies place less value on national identity and more on other kinds of belonging, like shared interests or global communities?",
+    "points": [
+      "What would need to change for identity to shift away from nationality this way?",
+      "Would something valuable be lost if national identity mattered less to people?",
+      "Can you think of a kind of belonging that already competes with national identity today?",
+      "Would this shift make global cooperation easier, or create new kinds of division instead?"
+    ]
+  },
+  {
+    "id": "future-speculation-medium-009",
+    "mode": "Future & Speculation",
+    "difficulty": "Medium",
+    "title": "Do you think future generations will judge past societies more harshly than we judge societies from centuries ago, given how much more is documented today?",
+    "points": [
+      "Does having more documentation make a society's flaws more visible, or just more numerous?",
+      "Would you say future judgment depends more on evidence or on shifting values?",
+      "Can you think of something considered normal today that you suspect will be judged harshly later?",
+      "Does the volume of documentation change how fairly a society can be judged?"
+    ]
+  },
+  {
+    "id": "future-speculation-medium-010",
+    "mode": "Future & Speculation",
+    "difficulty": "Medium",
+    "title": "Could a future where more people work and live across many different countries over their lifetime change how national loyalty is understood?",
+    "points": [
+      "Would frequent movement between places weaken attachment to any single one?",
+      "Does loyalty to a place require staying there, or can it survive distance and change?",
+      "Would you want this kind of mobile future for yourself, or does it sound unsettling?",
+      "What would a person's identity be built around in a future like this?"
+    ]
+  },
+  {
+    "id": "future-speculation-medium-011",
+    "mode": "Future & Speculation",
+    "difficulty": "Medium",
+    "title": "Do you think future societies will resolve more disagreements through open debate, or will other methods of decision-making become more common?",
+    "points": [
+      "What alternative to open debate can you imagine becoming more widely used?",
+      "Does open debate actually resolve disagreements well today, in your view?",
+      "Would you trust a different method more than debate if it proved more effective?",
+      "What would be lost if open debate became less central to how societies decide things?"
+    ]
+  },
+  {
+    "id": "future-speculation-medium-012",
+    "mode": "Future & Speculation",
+    "difficulty": "Medium",
+    "title": "Could future generations organize their lives around entirely different rhythms than the standard week and workday most societies use now?",
+    "points": [
+      "What would motivate a society to abandon a rhythm that's been standard for so long?",
+      "Would you personally want a different daily or weekly rhythm than the one you have now?",
+      "Can you think of a group today that already lives by a noticeably different rhythm?",
+      "Does a shared rhythm across society serve a purpose that's easy to overlook?"
+    ]
+  },
+  {
+    "id": "future-speculation-medium-013",
+    "mode": "Future & Speculation",
+    "difficulty": "Medium",
+    "title": "Do you think future societies will place more or less emphasis on individual achievement compared to collective outcomes?",
+    "points": [
+      "What would drive a shift in this balance one way or the other?",
+      "Would you personally want to live in a more individually-focused or more collectively-focused society?",
+      "Does this balance already vary a lot between different societies today?",
+      "What would change first in daily life if this balance shifted significantly?"
+    ]
+  },
+  {
+    "id": "future-speculation-medium-014",
+    "mode": "Future & Speculation",
+    "difficulty": "Medium",
+    "title": "Could a future where most routine work is handled by machines change what people consider a 'real job' to be?",
+    "points": [
+      "What kind of work do you think would still feel meaningful in that future?",
+      "Would you say the definition of a real job has already changed a lot over past generations?",
+      "Does the value of a job come mostly from its output, or from something else entirely?",
+      "What would you personally want your work to provide if not income alone?"
+    ]
+  },
+  {
+    "id": "future-speculation-medium-015",
+    "mode": "Future & Speculation",
+    "difficulty": "Medium",
+    "title": "Do you think future economies will rely more on global cooperation, or will regions become more economically self-reliant over time?",
+    "points": [
+      "What would push economies toward more cooperation, and what would push them toward self-reliance?",
+      "Does today's world seem to be moving in one direction more clearly than the other?",
+      "Would you say self-reliance offers more security, or does it come with its own risks?",
+      "Which future would you personally find more appealing to live in?"
+    ]
+  },
+  {
+    "id": "future-speculation-medium-016",
+    "mode": "Future & Speculation",
+    "difficulty": "Medium",
+    "title": "Could future institutions, like banks, universities, or governments, be replaced by something structurally very different rather than just improved versions of today's?",
+    "points": [
+      "What current function of these institutions feels most essential to preserve in some form?",
+      "Would you say institutions usually evolve gradually, or occasionally get replaced outright?",
+      "Can you think of an institution today that already looks very different from a century ago?",
+      "What would you want a replacement institution to do better than today's version?"
+    ]
+  },
+  {
+    "id": "future-speculation-medium-017",
+    "mode": "Future & Speculation",
+    "difficulty": "Medium",
+    "title": "Do you think future generations will measure a country's success mostly by economic growth, or will other measures become more important?",
+    "points": [
+      "What alternative measure of success do you think deserves more attention than it gets today?",
+      "Would you say growth alone already feels like an incomplete measure to you?",
+      "Does focusing on a single measure of success tend to create blind spots?",
+      "What would change in daily life if a different measure of success became the priority?"
+    ]
+  },
+  {
+    "id": "future-speculation-medium-018",
+    "mode": "Future & Speculation",
+    "difficulty": "Medium",
+    "title": "Could a future where most people have multiple, smaller income sources instead of one primary job change how people think about financial security?",
+    "points": [
+      "Would this kind of arrangement feel more or less secure to you than a single job?",
+      "What would you personally find appealing or unappealing about this way of working?",
+      "Does today's world already show signs of moving in this direction?",
+      "What would financial security even mean in a future organized this way?"
+    ]
+  },
+  {
+    "id": "future-speculation-medium-019",
+    "mode": "Future & Speculation",
+    "difficulty": "Medium",
+    "title": "Do you think future generations will trust large institutions with long-term decisions, or will decision-making shift toward smaller, more local groups?",
+    "points": [
+      "What would explain a shift toward smaller-scale decision-making?",
+      "Would you personally trust a large institution or a smaller local group more with an important decision?",
+      "Does scale tend to help or hurt an institution's ability to make good long-term choices?",
+      "Can you think of a decision today that seems better suited to one scale than the other?"
+    ]
+  },
+  {
+    "id": "future-speculation-medium-020",
+    "mode": "Future & Speculation",
+    "difficulty": "Medium",
+    "title": "Could future generations expect a fundamentally different relationship between work and personal identity than people have today?",
+    "points": [
+      "How much do you think your own sense of identity is tied to what you do for work?",
+      "Would a future where work matters less to identity feel liberating, or disorienting?",
+      "Does this relationship already look different across different cultures today?",
+      "What do you think would fill the space that work-based identity currently occupies?"
+    ]
+  },
+  {
+    "id": "future-speculation-medium-021",
+    "mode": "Future & Speculation",
+    "difficulty": "Medium",
+    "title": "Could establishing a permanent human presence beyond Earth change how people think about Earth itself?",
+    "points": [
+      "Would seeing Earth from a genuine distance change how people value it?",
+      "Do you think this kind of perspective shift has already happened in a smaller way through photographs from space?",
+      "Would you say most people would feel more or less attached to Earth in this scenario?",
+      "What do you think people living elsewhere would miss most about Earth?"
+    ]
+  },
+  {
+    "id": "future-speculation-medium-022",
+    "mode": "Future & Speculation",
+    "difficulty": "Medium",
+    "title": "Do you think long-duration space missions would change human relationships and communities in ways that are hard to predict from life on Earth?",
+    "points": [
+      "What kind of community pressures do you imagine arising from long isolation together?",
+      "Would you say small, isolated groups on Earth offer a useful comparison to this scenario?",
+      "What skills do you think would matter most for people living this way long-term?",
+      "Would you personally be suited to this kind of life, or does it sound difficult?"
+    ]
+  },
+  {
+    "id": "future-speculation-medium-023",
+    "mode": "Future & Speculation",
+    "difficulty": "Medium",
+    "title": "Could future generations develop an entirely different relationship with time and distance if long-duration space travel becomes common?",
+    "points": [
+      "What would change about planning or patience if journeys took years instead of hours?",
+      "Would this kind of travel require a different way of thinking about a normal lifespan?",
+      "Can you think of a historical example of very long journeys that changed how people thought about time?",
+      "Would you personally be willing to commit years of your life to a single journey?"
+    ]
+  },
+  {
+    "id": "future-speculation-medium-024",
+    "mode": "Future & Speculation",
+    "difficulty": "Medium",
+    "title": "Do you think the resources required for ambitious space exploration will be seen as a worthwhile long-term investment, or as a distraction from more immediate needs?",
+    "points": [
+      "What would change public opinion on this question over time?",
+      "Does this tension already show up in how space programs are discussed today?",
+      "Would you say some exploration efforts are easier to justify than others?",
+      "What would help you personally decide where this balance should sit?"
+    ]
+  },
+  {
+    "id": "future-speculation-medium-025",
+    "mode": "Future & Speculation",
+    "difficulty": "Medium",
+    "title": "Could discovering that life exists elsewhere change how people think about their place in the universe, even if that life were very simple?",
+    "points": [
+      "Would the complexity of the life discovered matter as much as the discovery itself?",
+      "Do you think this kind of discovery would change daily life, or mostly just perspective?",
+      "What questions do you think people would want answered first?",
+      "Would this discovery bring people together, or create new disagreements?"
+    ]
+  },
+  {
+    "id": "future-speculation-medium-026",
+    "mode": "Future & Speculation",
+    "difficulty": "Medium",
+    "title": "Do you think future space exploration will be led mainly by governments, private organizations, or some combination that doesn't clearly resemble either?",
+    "points": [
+      "What would each kind of leadership bring to exploration that the other might lack?",
+      "Does today's landscape already suggest which direction this might be heading?",
+      "Would you trust one kind of organization more than another with major exploration decisions?",
+      "What would you want to see prioritized regardless of who leads the effort?"
+    ]
+  },
+  {
+    "id": "future-speculation-medium-027",
+    "mode": "Future & Speculation",
+    "difficulty": "Medium",
+    "title": "Could living for extended periods away from Earth change what people consider fundamental to human wellbeing?",
+    "points": [
+      "What do you think would turn out to matter more, or less, than expected in that setting?",
+      "Would you say some needs assumed to be essential on Earth might not be essential elsewhere?",
+      "Can you think of an extreme environment on Earth that offers a useful comparison?",
+      "What do you think you personally would miss most that you don't currently think much about?"
+    ]
+  },
+  {
+    "id": "future-speculation-medium-028",
+    "mode": "Future & Speculation",
+    "difficulty": "Medium",
+    "title": "Could future generations develop meaningfully different physical or mental traits shaped by conditions unique to their own time, the way past environments shaped earlier humans?",
+    "points": [
+      "What condition unique to today's world do you think could shape people over the long term?",
+      "Does this kind of change happen quickly, or only across a much longer stretch of time?",
+      "Would you say this kind of change is happening already in ways too subtle to notice yet?",
+      "What trait do you think is most likely to shift first in response to modern life?"
+    ]
+  },
+  {
+    "id": "future-speculation-medium-029",
+    "mode": "Future & Speculation",
+    "difficulty": "Medium",
+    "title": "Do you think future generations will define what counts as a 'normal' human ability differently than we do today?",
+    "points": [
+      "What ability considered normal today might come to seem more optional or specialized?",
+      "Would you say this definition already varies across different societies today?",
+      "What new ability might come to feel expected that isn't today?",
+      "Does this kind of shift feel exciting, unsettling, or something in between to you?"
+    ]
+  },
+  {
+    "id": "future-speculation-medium-030",
+    "mode": "Future & Speculation",
+    "difficulty": "Medium",
+    "title": "Could future generations come to experience identity, memory, or selfhood in ways that would be genuinely unfamiliar to people today?",
+    "points": [
+      "What part of your own sense of self do you think is most tied to your specific time and place?",
+      "Would you say identity has already shifted significantly across recent generations?",
+      "Does the idea of an unfamiliar sense of selfhood sound intriguing or disorienting to you?",
+      "What do you think would stay constant about identity no matter how much else changes?"
+    ]
+  },
+  {
+    "id": "future-speculation-medium-031",
+    "mode": "Future & Speculation",
+    "difficulty": "Medium",
+    "title": "Do you think future generations will experience childhood and growing up in ways meaningfully different from how people experience it today?",
+    "points": [
+      "What part of childhood do you think is most likely to change, and what feels timeless?",
+      "Would you want future children to grow up more similarly or differently to how you did?",
+      "Does childhood already look very different across cultures and generations today?",
+      "What do you think matters most for a good childhood, regardless of how the details change?"
+    ]
+  },
+  {
+    "id": "future-speculation-medium-032",
+    "mode": "Future & Speculation",
+    "difficulty": "Medium",
+    "title": "Could future generations develop different instincts or intuitions shaped by growing up in environments very different from those humans evolved in?",
+    "points": [
+      "What kind of modern environment do you think could shape instinct over a long timescale?",
+      "Would you say some instincts already feel mismatched with modern life?",
+      "Does the idea of evolving new instincts feel realistic to you within a few generations, or does it require much longer?",
+      "What current instinct do you think would be hardest to shed, even if it stopped being useful?"
+    ]
+  },
+  {
+    "id": "future-speculation-medium-033",
+    "mode": "Future & Speculation",
+    "difficulty": "Medium",
+    "title": "Do you think future generations will think about the boundary between mind and body differently than people generally do today?",
+    "points": [
+      "What might cause a shift in how people think about this boundary?",
+      "Does this boundary already feel unclear to you in certain situations?",
+      "Would a different understanding of this boundary change how people care for themselves?",
+      "What would you want to understand better about this relationship yourself?"
+    ]
+  },
+  {
+    "id": "future-speculation-medium-034",
+    "mode": "Future & Speculation",
+    "difficulty": "Medium",
+    "title": "Could a future that looks mostly the same on the surface still involve profound changes happening underneath, in ways that aren't immediately obvious?",
+    "points": [
+      "What kind of change do you think could happen quietly without transforming daily appearances?",
+      "Would you say some of today's biggest changes are already happening this way?",
+      "Does a quiet, gradual future feel more or less likely to you than a dramatic one?",
+      "What would eventually reveal this kind of hidden change to the people living through it?"
+    ]
+  },
+  {
+    "id": "future-speculation-medium-035",
+    "mode": "Future & Speculation",
+    "difficulty": "Medium",
+    "title": "Do you think a future shaped mainly by unexpected, unplanned events is more likely than one shaped by deliberate, large-scale plans?",
+    "points": [
+      "Can you think of a past change that came from an unexpected event rather than deliberate planning?",
+      "Would you say history generally unfolds more by accident or by design?",
+      "Does this question change how much confidence you place in long-term plans and predictions?",
+      "What kind of unexpected event do you think could meaningfully shift the future in the near term?"
+    ]
+  },
+  {
+    "id": "future-speculation-medium-036",
+    "mode": "Future & Speculation",
+    "difficulty": "Medium",
+    "title": "Could a future that seems ordinary and unremarkable at first still turn out to be a significant turning point once looked back on?",
+    "points": [
+      "What would make an unremarkable moment turn out to matter more than it seemed to at the time?",
+      "Can you think of a past period that felt ordinary while it was happening but later seemed pivotal?",
+      "Does this possibility make you think differently about how significant the present moment might be?",
+      "Would you want to know in advance if you were living through such a moment?"
+    ]
+  },
+  {
+    "id": "future-speculation-medium-037",
+    "mode": "Future & Speculation",
+    "difficulty": "Medium",
+    "title": "Do you think imagined futures tend to focus too much on technology and too little on how everyday social life might actually change?",
+    "points": [
+      "What kind of everyday social change do you think deserves more imaginative attention?",
+      "Does technology feel easier to imagine changing than social habits and relationships?",
+      "Can you think of a social change that would feel as significant as any major new technology?",
+      "Would a future centered on social change rather than technology feel more or less interesting to you?"
+    ]
+  },
+  {
+    "id": "future-speculation-medium-038",
+    "mode": "Future & Speculation",
+    "difficulty": "Medium",
+    "title": "Could two very different plausible futures both be equally likely outcomes from where things stand today, depending on choices made along the way?",
+    "points": [
+      "What kind of choice do you think could meaningfully tip the outcome one way or another?",
+      "Does this uncertainty make you feel more hopeful about influencing the future, or more anxious about it?",
+      "Can you think of a moment in the past where things could plausibly have gone a very different way?",
+      "Which of two very different futures would you personally find more appealing to work toward?"
+    ]
+  },
+  {
+    "id": "future-speculation-medium-039",
+    "mode": "Future & Speculation",
+    "difficulty": "Medium",
+    "title": "Do you think most people's imagined futures say more about their hopes and fears in the present than about what's actually likely to happen?",
+    "points": [
+      "What does your own imagined future reveal about your current hopes or worries?",
+      "Would you say imagined futures from the past tell us more about their own era than about ours?",
+      "Does recognizing this pattern change how seriously you take predictions about the future?",
+      "Can you think of an old prediction about the future that reveals a lot about the time it was made?"
+    ]
+  },
+  {
+    "id": "future-speculation-medium-040",
+    "mode": "Future & Speculation",
+    "difficulty": "Medium",
+    "title": "Could a future shaped by many small, gradual choices end up looking as different from today as one shaped by a single dramatic turning point?",
+    "points": [
+      "Which kind of change, gradual or sudden, do you think is more likely to define the coming decades?",
+      "Does gradual change tend to be underestimated because no single moment feels decisive?",
+      "Can you think of an example where small changes added up to something dramatic over time?",
+      "Would a future built from gradual change feel less significant to the people living through it?"
+    ]
+  },
+  {
+    "id": "future-speculation-hard-001",
+    "mode": "Future & Speculation",
+    "difficulty": "Hard",
+    "title": "If future technology could reliably predict the outcomes of major personal decisions, would that knowledge change what it means to make a meaningful choice?",
+    "points": [
+      "Would knowing an outcome in advance remove the value of choosing at all?",
+      "Does the uncertainty of a decision matter as much as its outcome?",
+      "Would you want this kind of foresight for your own life, even if it were available?",
+      "Does meaningful choice require some genuine risk of being wrong?"
+    ]
+  },
+  {
+    "id": "future-speculation-hard-002",
+    "mode": "Future & Speculation",
+    "difficulty": "Hard",
+    "title": "Could a future where technology fulfills nearly every practical need change what people find meaningful to spend their time on?",
+    "points": [
+      "What would you want to spend your time on if practical needs stopped requiring effort?",
+      "Does meaning tend to come from necessity, or does it survive without it?",
+      "Would a world like this feel liberating or unsettling to you?",
+      "What current daily struggle do you think would be hardest to imagine living without?"
+    ]
+  },
+  {
+    "id": "future-speculation-hard-003",
+    "mode": "Future & Speculation",
+    "difficulty": "Hard",
+    "title": "If future technology made it possible to precisely shape sensory experience itself, would the distinction between real and simulated experience still matter?",
+    "points": [
+      "Would knowing an experience was simulated change its value to you, even if it felt identical?",
+      "Does the distinction between real and simulated matter more for some experiences than others?",
+      "Would you want the option to choose either kind of experience, or would that undermine both?",
+      "What would authentic experience even mean in a future like this?"
+    ]
+  },
+  {
+    "id": "future-speculation-hard-004",
+    "mode": "Future & Speculation",
+    "difficulty": "Hard",
+    "title": "Could a future where technological change happens faster than any single person can adapt to fundamentally change how societies function?",
+    "points": [
+      "What would a society need to change about itself to keep up with this kind of pace?",
+      "Does rapid change tend to widen or narrow the gap between generations?",
+      "Would some institutions be more resilient to this pace than others?",
+      "What would you personally find hardest about living through constant, rapid change?"
+    ]
+  },
+  {
+    "id": "future-speculation-hard-005",
+    "mode": "Future & Speculation",
+    "difficulty": "Hard",
+    "title": "If a future technology could let people directly share thoughts or experiences with each other, would that deepen human connection or ultimately threaten individual identity?",
+    "points": [
+      "Would something essential about being an individual be lost if minds could merge or connect directly?",
+      "Does this kind of connection sound appealing to you, or does it unsettle you?",
+      "Would you want full transparency with someone you're close to, or does some privacy matter to connection itself?",
+      "Could this kind of technology change what empathy even means?"
+    ]
+  },
+  {
+    "id": "future-speculation-hard-006",
+    "mode": "Future & Speculation",
+    "difficulty": "Hard",
+    "title": "Could future generations look back on some of today's most celebrated technologies as having caused more harm than good, in ways we can't yet see?",
+    "points": [
+      "What criteria would future generations likely use to judge today's technology?",
+      "Can you think of a past technology once celebrated that's now viewed very differently?",
+      "Does the difficulty of predicting long-term consequences worry you about current innovation?",
+      "Would knowing this risk change how eagerly you'd adopt a new technology today?"
+    ]
+  },
+  {
+    "id": "future-speculation-hard-007",
+    "mode": "Future & Speculation",
+    "difficulty": "Hard",
+    "title": "Could a future civilization built around radically different values than today's still be recognizable as a continuation of the same culture, or would it effectively be something new?",
+    "points": [
+      "What would need to stay the same for a culture to feel like a continuation rather than a replacement?",
+      "Does culture usually change gradually enough to preserve this kind of continuity, or can it break sharply?",
+      "Would you personally care whether a future society still felt connected to today's culture?",
+      "Can you think of a past civilization whose culture changed enough to raise this same question?"
+    ]
+  },
+  {
+    "id": "future-speculation-hard-008",
+    "mode": "Future & Speculation",
+    "difficulty": "Hard",
+    "title": "If future societies became far more interconnected globally, would that make large-scale cooperation easier, or would it create new and unfamiliar kinds of conflict?",
+    "points": [
+      "What kind of conflict do you imagine emerging specifically from greater interconnection?",
+      "Does more contact between different groups tend to build understanding, or highlight differences?",
+      "Would you say today's global connections already hint at what this future might look like?",
+      "Could interconnection make disagreements feel bigger, even as it makes cooperation easier?"
+    ]
+  },
+  {
+    "id": "future-speculation-hard-009",
+    "mode": "Future & Speculation",
+    "difficulty": "Hard",
+    "title": "Could a future society that has resolved most of today's major problems face entirely new kinds of challenges that are hard for us to even imagine now?",
+    "points": [
+      "What kind of problem do you think would emerge specifically from having solved today's biggest problems?",
+      "Does solving one generation's challenges tend to reveal a new layer of challenges underneath?",
+      "Would a society without today's problems necessarily be a simpler one to live in?",
+      "Can you think of a historical example where solving one problem revealed an unexpected new one?"
+    ]
+  },
+  {
+    "id": "future-speculation-hard-010",
+    "mode": "Future & Speculation",
+    "difficulty": "Hard",
+    "title": "Is it possible for a future global civilization to maintain meaningful cultural diversity, or does deep interconnection eventually smooth differences into a more uniform culture?",
+    "points": [
+      "What forces would work for and against diversity in a highly connected future?",
+      "Does exposure to other cultures usually preserve distinctiveness, or dilute it over time?",
+      "Would you say some aspects of culture are more resistant to this kind of blending than others?",
+      "Could deliberate effort preserve diversity even under strong pressure toward uniformity?"
+    ]
+  },
+  {
+    "id": "future-speculation-hard-011",
+    "mode": "Future & Speculation",
+    "difficulty": "Hard",
+    "title": "Could future generations develop a fundamentally different sense of what a 'community' is, one not defined by shared physical space at all?",
+    "points": [
+      "What would hold a community together if not physical proximity?",
+      "Does something important get lost when community isn't tied to a shared place?",
+      "Can you think of a community today that already functions this way?",
+      "Would you personally find this kind of community as meaningful as a physically located one?"
+    ]
+  },
+  {
+    "id": "future-speculation-hard-012",
+    "mode": "Future & Speculation",
+    "difficulty": "Hard",
+    "title": "Does the increasing complexity of interconnected global systems make future large-scale societal collapse more or less likely than in the past?",
+    "points": [
+      "Does complexity tend to make a system more resilient, or more fragile, in your view?",
+      "Would you say interconnectedness spreads risk, or contains it more effectively?",
+      "Can you think of a historical collapse that offers a useful comparison to today's interconnected world?",
+      "Does this question make you more or less optimistic about the long-term future?"
+    ]
+  },
+  {
+    "id": "future-speculation-hard-013",
+    "mode": "Future & Speculation",
+    "difficulty": "Hard",
+    "title": "Could future societies develop institutions genuinely capable of thinking and planning across many generations, rather than just the current one?",
+    "points": [
+      "What would need to change about how decisions get made for this kind of institution to work?",
+      "Does short-term thinking come from human nature, or from how institutions happen to be structured today?",
+      "Can you think of an existing institution or tradition that already thinks unusually far ahead?",
+      "Would you trust an institution built specifically for long-term thinking more or less than current ones?"
+    ]
+  },
+  {
+    "id": "future-speculation-hard-014",
+    "mode": "Future & Speculation",
+    "difficulty": "Hard",
+    "title": "If future technology dramatically reduced the amount of necessary human labor, would existing economic systems be able to adapt, or would they need to be fundamentally rethought?",
+    "points": [
+      "What part of a current economic system do you think would struggle most with this shift?",
+      "Would you say economic systems have adapted well to major changes in labor throughout history?",
+      "Could smaller adjustments handle this shift, or would it require starting from different principles?",
+      "What would a fundamentally rethought system need to prioritize differently?"
+    ]
+  },
+  {
+    "id": "future-speculation-hard-015",
+    "mode": "Future & Speculation",
+    "difficulty": "Hard",
+    "title": "Could future generations develop economic institutions capable of making genuinely long-term decisions, when current ones are often built around short-term incentives?",
+    "points": [
+      "What about current institutions tends to push decision-making toward the short term?",
+      "Would longer-term institutions require a different kind of accountability than exists today?",
+      "Can you think of an institution or tradition that already manages to think unusually long-term?",
+      "Would you trust a system built for long-term thinking, even if it meant less immediate responsiveness?"
+    ]
+  },
+  {
+    "id": "future-speculation-hard-016",
+    "mode": "Future & Speculation",
+    "difficulty": "Hard",
+    "title": "Does the increasing complexity of global economic systems make it more or less likely that future generations will fully understand the systems that shape their lives?",
+    "points": [
+      "Would greater complexity make these systems harder to explain, or just harder to predict?",
+      "Do you think most people today understand the economic systems that shape their own lives?",
+      "Could simplification ever catch up with growing complexity, or does complexity tend to win out?",
+      "Does this gap in understanding worry you, or does it seem manageable through specialization?"
+    ]
+  },
+  {
+    "id": "future-speculation-hard-017",
+    "mode": "Future & Speculation",
+    "difficulty": "Hard",
+    "title": "Could future economic systems be organized around principles entirely different from growth and competition, and would such a system be stable over time?",
+    "points": [
+      "What principle besides growth or competition could plausibly organize a stable economy?",
+      "Would you say growth and competition are essential to economic stability, or just familiar to us?",
+      "Can you think of a smaller-scale example of a system organized around different principles?",
+      "What would daily economic life feel like under a fundamentally different set of principles?"
+    ]
+  },
+  {
+    "id": "future-speculation-hard-018",
+    "mode": "Future & Speculation",
+    "difficulty": "Hard",
+    "title": "Is it likely that future institutions will need to be redesigned from the ground up to handle challenges that unfold over centuries rather than years?",
+    "points": [
+      "What kind of challenge do you think would specifically require this kind of institution?",
+      "Would you say today's institutions are built with any long-term challenges in mind already?",
+      "Does the difficulty of predicting the distant future make this kind of redesign harder to attempt?",
+      "What would you want such an institution to prioritize above all else?"
+    ]
+  },
+  {
+    "id": "future-speculation-hard-019",
+    "mode": "Future & Speculation",
+    "difficulty": "Hard",
+    "title": "Could future generations inherit economic and institutional structures so different from today's that understanding our current systems would require real historical study?",
+    "points": [
+      "What current economic concept do you think is most likely to feel foreign to future generations?",
+      "Does this kind of change usually happen gradually enough that no one notices, or can it be more abrupt?",
+      "Would you say this has already happened to systems from a century or two ago?",
+      "What would you want future generations to understand about today's systems, even if they've moved on?"
+    ]
+  },
+  {
+    "id": "future-speculation-hard-020",
+    "mode": "Future & Speculation",
+    "difficulty": "Hard",
+    "title": "Would a future in which no one needed to work for economic survival fundamentally change how people relate to one another, or would social structures largely remain the same?",
+    "points": [
+      "What relationships do you think are shaped by economic necessity in ways people don't usually notice?",
+      "Would removing economic pressure reveal something essential about human motivation?",
+      "Do you think status and hierarchy would persist in some other form even without economic necessity?",
+      "What relationship in your own life do you think would change most in a future like this?"
+    ]
+  },
+  {
+    "id": "future-speculation-hard-021",
+    "mode": "Future & Speculation",
+    "difficulty": "Hard",
+    "title": "If humanity eventually settled other worlds permanently, would those communities likely develop into genuinely distinct cultures, or would shared origin keep them closely tied to Earth?",
+    "points": [
+      "What factors would push toward divergence, and what would work to keep cultures connected?",
+      "Does distance and isolation tend to accelerate cultural change throughout history?",
+      "Would you say shared history is enough to maintain a lasting connection despite physical separation?",
+      "What do you think would be the first noticeable difference to emerge in such a culture?"
+    ]
+  },
+  {
+    "id": "future-speculation-hard-022",
+    "mode": "Future & Speculation",
+    "difficulty": "Hard",
+    "title": "Would establishing life beyond Earth change how seriously humanity takes long-term thinking, given how much such an effort would depend on planning across generations?",
+    "points": [
+      "What kind of long-term thinking would this kind of effort actually require?",
+      "Do you think humanity is currently well suited to this kind of multi-generational planning?",
+      "Would practicing this kind of thinking for one goal carry over to other areas of life?",
+      "What would need to change about how decisions are made for this kind of project to succeed?"
+    ]
+  },
+  {
+    "id": "future-speculation-hard-023",
+    "mode": "Future & Speculation",
+    "difficulty": "Hard",
+    "title": "Is it possible that humanity's long-term survival depends on eventually existing in more than one place, and how should that possibility shape decisions made today?",
+    "points": [
+      "Does this kind of long-term reasoning feel compelling to you, or too distant to act on now?",
+      "Would preparing for this possibility require sacrifices in the present that are hard to justify?",
+      "Can you think of a historical decision made based on a similarly distant kind of reasoning?",
+      "What would convince you this kind of effort is worth pursuing seriously now rather than later?"
+    ]
+  },
+  {
+    "id": "future-speculation-hard-024",
+    "mode": "Future & Speculation",
+    "difficulty": "Hard",
+    "title": "Could the challenges of surviving in extremely hostile environments beyond Earth teach humanity something valuable about living more sustainably on Earth itself?",
+    "points": [
+      "What specific lesson from extreme environments do you think would transfer well to life on Earth?",
+      "Does necessity in a hostile environment tend to produce better solutions than comfort does?",
+      "Can you think of an innovation that emerged from an extreme challenge and later proved useful elsewhere?",
+      "Would this connection change how you think about the value of ambitious exploration?"
+    ]
+  },
+  {
+    "id": "future-speculation-hard-025",
+    "mode": "Future & Speculation",
+    "difficulty": "Hard",
+    "title": "If exploring and settling space required extraordinary global cooperation to succeed, could that effort meaningfully change how humanity handles other shared, large-scale challenges?",
+    "points": [
+      "What kind of cooperation would this effort specifically require that doesn't already exist?",
+      "Does working toward a shared, inspiring goal tend to build cooperation that carries over elsewhere?",
+      "Can you think of a past example where a shared ambitious goal changed how groups worked together afterward?",
+      "Would you say this kind of goal is more likely to unite people, or to create new rivalries?"
+    ]
+  },
+  {
+    "id": "future-speculation-hard-026",
+    "mode": "Future & Speculation",
+    "difficulty": "Hard",
+    "title": "Does the vast scale of space, where meaningful travel might take generations, fundamentally change what ambition and achievement mean for the people involved?",
+    "points": [
+      "Would you say achievement matters as much when you might not live to see the result?",
+      "What would motivate someone to dedicate their life to a goal completed by someone else generations later?",
+      "Can you think of a project on Earth that required this kind of multi-generational commitment?",
+      "Does this scale of time change how you personally think about ambition?"
+    ]
+  },
+  {
+    "id": "future-speculation-hard-027",
+    "mode": "Future & Speculation",
+    "difficulty": "Hard",
+    "title": "If future generations gained the ability to deliberately shape aspects of human development across generations, would that represent a natural extension of human choice, or a fundamentally different kind of change?",
+    "points": [
+      "What makes deliberate change feel different from change that happens through ordinary life choices?",
+      "Would you say humans already shape future generations in less direct ways today?",
+      "Does the deliberateness of a change matter more to you than its actual effects?",
+      "What would you want to remain off-limits to this kind of deliberate shaping, if anything?"
+    ]
+  },
+  {
+    "id": "future-speculation-hard-028",
+    "mode": "Future & Speculation",
+    "difficulty": "Hard",
+    "title": "Could meaningful diversity in how humans develop and experience life persist even in a future where many aspects of human biology become more adjustable?",
+    "points": [
+      "What kind of diversity do you think would be most worth protecting deliberately?",
+      "Does more choice usually lead to more variety, or does it tend to converge toward similar preferences?",
+      "Would you say diversity today comes more from constraint or from genuine variety in preference?",
+      "What would a future with too little diversity actually feel like to live in?"
+    ]
+  },
+  {
+    "id": "future-speculation-hard-029",
+    "mode": "Future & Speculation",
+    "difficulty": "Hard",
+    "title": "Would a future in which people could meaningfully extend their own healthy lifespan change what it means to live a complete life?",
+    "points": [
+      "What do you think currently gives a human life its sense of completeness?",
+      "Would a much longer life change how people think about urgency and priorities?",
+      "Does the length of a life matter more to you than its shape or content?",
+      "What do you think would be hardest to sustain, emotionally, across a much longer life?"
+    ]
+  },
+  {
+    "id": "future-speculation-hard-030",
+    "mode": "Future & Speculation",
+    "difficulty": "Hard",
+    "title": "If future generations could meaningfully choose which of their own traits to pass on, would that change what people value about individual uniqueness?",
+    "points": [
+      "Would deliberate choice make certain traits feel less special, or just differently special?",
+      "Does uniqueness matter to you because it's chosen, or because it's unplanned?",
+      "What trait would feel important to leave to chance, even with the option to choose?",
+      "Would this kind of choice bring families closer together, or create new kinds of distance?"
+    ]
+  },
+  {
+    "id": "future-speculation-hard-031",
+    "mode": "Future & Speculation",
+    "difficulty": "Hard",
+    "title": "Could a future where human transformation becomes possible in many different directions at once lead to a more fragmented sense of what 'humanity' even means?",
+    "points": [
+      "What do you think currently holds a shared sense of humanity together?",
+      "Would you say this shared sense is more fragile or more resilient than it seems?",
+      "Does the idea of many different human futures unsettle you, or seem like a natural outcome of diversity?",
+      "What would you want to remain a shared, common thread no matter how much else diverges?"
+    ]
+  },
+  {
+    "id": "future-speculation-hard-032",
+    "mode": "Future & Speculation",
+    "difficulty": "Hard",
+    "title": "If future generations became capable of consciously directing their own development in ways evolution never could, would that ultimately serve human flourishing, or complicate it in ways hard to foresee?",
+    "points": [
+      "What kind of complication do you imagine arising from this level of conscious control?",
+      "Does removing chance from this process feel like an improvement, or a loss of something valuable?",
+      "Would you personally trust this kind of process, even with careful oversight?",
+      "What would flourishing need to mean for this kind of change to genuinely serve it?"
+    ]
+  },
+  {
+    "id": "future-speculation-hard-033",
+    "mode": "Future & Speculation",
+    "difficulty": "Hard",
+    "title": "Does the idea of humans transforming significantly over future generations challenge what we mean by a shared human experience across time?",
+    "points": [
+      "What do you think currently connects people across very different generations and circumstances?",
+      "Would you say this connection depends more on shared biology or on shared experience and culture?",
+      "Does the idea of losing this shared thread over time concern you, or feel like a natural part of change?",
+      "What do you think would need to be preserved for future generations to still feel connected to us?"
+    ]
+  },
+  {
+    "id": "future-speculation-hard-034",
+    "mode": "Future & Speculation",
+    "difficulty": "Hard",
+    "title": "If it's genuinely impossible to predict the long-term future with any real confidence, does that make imagining possible futures a meaningful exercise, or mostly just a form of storytelling?",
+    "points": [
+      "What value do you think imagining the future has if none of the specific details are likely to be accurate?",
+      "Would you say the exercise still shapes present choices even if the vision itself is imprecise?",
+      "Can you think of a value in this kind of imagining that doesn't depend on accuracy at all?",
+      "Does treating it as storytelling change how seriously you'd take a particular vision of the future?"
+    ]
+  },
+  {
+    "id": "future-speculation-hard-035",
+    "mode": "Future & Speculation",
+    "difficulty": "Hard",
+    "title": "Could there be more than one genuinely plausible long-term future for humanity that are so different from each other that neither could be called more likely than the other?",
+    "points": [
+      "What would make two futures equally plausible despite being very different?",
+      "Does this kind of genuine uncertainty feel unsettling to you, or does it feel honest?",
+      "Would this possibility change how confidently anyone should speak about the future?",
+      "Can you think of two very different futures that both seem equally plausible to you right now?"
+    ]
+  },
+  {
+    "id": "future-speculation-hard-036",
+    "mode": "Future & Speculation",
+    "difficulty": "Hard",
+    "title": "Does the difficulty of imagining a future radically different from the present reveal a limit in human imagination, or a genuine constraint on how much the future can actually differ?",
+    "points": [
+      "What would a future that's genuinely difficult to imagine even look like, if you tried to picture it?",
+      "Would you say past generations struggled with this same limitation when imagining their own futures?",
+      "Does this difficulty change how much weight you'd give to any specific vision of the future?",
+      "Can you think of a real historical change that would have been almost impossible to imagine in advance?"
+    ]
+  },
+  {
+    "id": "future-speculation-hard-037",
+    "mode": "Future & Speculation",
+    "difficulty": "Hard",
+    "title": "If the future is shaped by countless small, interacting choices, does that make any single vision of 'the future' fundamentally misleading, no matter how carefully it's constructed?",
+    "points": [
+      "What would a more honest way of talking about the future actually look like?",
+      "Does acknowledging this complexity change how useful long-term predictions really are?",
+      "Would you say some visions of the future account for this complexity better than others?",
+      "Can you think of a prediction that turned out wrong specifically because of this kind of complexity?"
+    ]
+  },
+  {
+    "id": "future-speculation-hard-038",
+    "mode": "Future & Speculation",
+    "difficulty": "Hard",
+    "title": "Could a future radically stranger than anything currently imagined still feel completely ordinary to the people actually living in it?",
+    "points": [
+      "What does this possibility suggest about how much 'normal' actually depends on your point of reference?",
+      "Can you think of an aspect of today's world that would have seemed radically strange to people from the past, yet feels completely ordinary now?",
+      "Does this pattern make you more curious or less concerned about very different imagined futures?",
+      "What do you think would take the longest to start feeling ordinary, even in a very strange future?"
+    ]
+  },
+  {
+    "id": "future-speculation-hard-039",
+    "mode": "Future & Speculation",
+    "difficulty": "Hard",
+    "title": "Is there a meaningful difference between a future that seems impossible today and one that's simply been imagined incorrectly, and can we ever really tell the difference in advance?",
+    "points": [
+      "What would distinguish a truly impossible future from one that just hasn't been imagined correctly yet?",
+      "Can you think of a past example where something considered impossible turned out to just be poorly imagined?",
+      "Does this uncertainty change how skeptical or how open you'd be toward an unlikely-sounding future?",
+      "Would you say this distinction even matters much for how people actually make decisions today?"
+    ]
+  },
+  {
+    "id": "future-speculation-hard-040",
+    "mode": "Future & Speculation",
+    "difficulty": "Hard",
+    "title": "Does imagining many different possible futures at once change how people actually behave in the present, compared to focusing on a single expected outcome?",
+    "points": [
+      "Would holding multiple possible futures in mind make someone more cautious, or more open to taking risks?",
+      "Can you think of a decision that might look different depending on how many futures you seriously considered?",
+      "Does this kind of open-ended thinking feel more useful to you than committing to one likely outcome?",
+      "What would change about how you personally plan if you took several very different futures seriously at once?"
+    ]
+  }
+]

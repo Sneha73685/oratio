@@ -1,0 +1,1442 @@
+[
+  {
+    "id": "arts-media-creativity-easy-001",
+    "mode": "Arts, Media & Creativity",
+    "difficulty": "Easy",
+    "title": "Do you think everyone has some ability to create visual art, or is it a special talent only some people have?",
+    "points": [
+      "Think about a time you tried to create something visual yourself — how did it go?",
+      "Does natural talent give someone an advantage that practice can't fully close?",
+      "Would you call drawing ability 'talent' the same way you'd call singing talent?",
+      "Does believing art requires special talent stop people from trying it at all?"
+    ]
+  },
+  {
+    "id": "arts-media-creativity-easy-002",
+    "mode": "Arts, Media & Creativity",
+    "difficulty": "Easy",
+    "title": "Would you rather look at a painting in a museum or see the same image on your phone screen — does the setting change how you experience it?",
+    "points": [
+      "What does standing in front of the real object give you that a photo of it can't?",
+      "Does scale change how a piece affects you, in person versus on a small screen?",
+      "Would you say the museum setting itself shapes how seriously you take the work?",
+      "Is there anything a screen version can offer that the original in a gallery can't?"
+    ]
+  },
+  {
+    "id": "arts-media-creativity-easy-003",
+    "mode": "Arts, Media & Creativity",
+    "difficulty": "Easy",
+    "title": "Do you prefer art that clearly represents something recognizable, or art that's abstract and open to interpretation?",
+    "points": [
+      "Does abstract art ask more effort from the viewer than representational art does?",
+      "Have you ever changed your mind about a piece once someone explained what they saw in it?",
+      "Does 'not understanding' a piece of abstract art bother you, or is that part of the appeal?",
+      "Would you rather a piece tell you exactly what it means, or let you decide for yourself?"
+    ]
+  },
+  {
+    "id": "arts-media-creativity-easy-004",
+    "mode": "Arts, Media & Creativity",
+    "difficulty": "Easy",
+    "title": "Has a piece of visual art or design ever stopped you in your tracks? What made it do that?",
+    "points": [
+      "Was it the subject, the technique, or something harder to name?",
+      "Did you know anything about the artist or context beforehand, or did it hit you cold?",
+      "Would the same piece have affected you as strongly in a different setting?",
+      "Have you sought out more work by the same person or in the same style since?"
+    ]
+  },
+  {
+    "id": "arts-media-creativity-easy-005",
+    "mode": "Arts, Media & Creativity",
+    "difficulty": "Easy",
+    "title": "Do you think the design of everyday objects (chairs, phones, packaging) deserves as much attention as fine art?",
+    "points": [
+      "Does an object's usefulness change how much credit its design deserves?",
+      "Can you think of an everyday object whose design genuinely impressed you?",
+      "Does mass production make good design less impressive, or more impressive because it reaches so many people?",
+      "Should designers get the same recognition that fine artists get?"
+    ]
+  },
+  {
+    "id": "arts-media-creativity-easy-006",
+    "mode": "Arts, Media & Creativity",
+    "difficulty": "Easy",
+    "title": "Would you display a print or reproduction of a famous painting at home, or does it feel meaningless without the original?",
+    "points": [
+      "What would you actually be getting from a reproduction — the image, or something more?",
+      "Does owning a reproduction change your relationship to the original if you later see it in person?",
+      "Would a high-quality print satisfy you, or would you always know it's not the real thing?",
+      "Is there a piece you'd want just to see daily, regardless of whether it's an original?"
+    ]
+  },
+  {
+    "id": "arts-media-creativity-easy-007",
+    "mode": "Arts, Media & Creativity",
+    "difficulty": "Easy",
+    "title": "Do you think color affects mood more than shape or form does?",
+    "points": [
+      "Can you think of a color that reliably changes how you feel when you see it?",
+      "Does a strong shape or composition ever override the mood color usually sets?",
+      "Do you think this effect is mostly personal, or does it work similarly across most people?",
+      "Would a black-and-white version of an image you love hit you the same way?"
+    ]
+  },
+  {
+    "id": "arts-media-creativity-easy-008",
+    "mode": "Arts, Media & Creativity",
+    "difficulty": "Easy",
+    "title": "Do you think music you loved as a teenager stays special forever, or can your taste in music keep genuinely changing?",
+    "points": [
+      "Is there a song from your teenage years that still affects you the same way?",
+      "What tends to shift your taste as you get older — new experiences, new people, something else?",
+      "Does nostalgia protect old favorites from ever being judged the way new music is?",
+      "Have you ever gone back to music you loved and been surprised you no longer like it?"
+    ]
+  },
+  {
+    "id": "arts-media-creativity-easy-009",
+    "mode": "Arts, Media & Creativity",
+    "difficulty": "Easy",
+    "title": "Would you rather attend a live concert or listen to a perfectly produced studio recording — which gives you more?",
+    "points": [
+      "What does a live show give you that a recording never quite can?",
+      "Does the imperfection of a live performance add something, or just distract?",
+      "Would you rather hear your favorite song exactly as recorded, or hear it reinterpreted live?",
+      "Is a great live show about the music, the crowd, or both equally?"
+    ]
+  },
+  {
+    "id": "arts-media-creativity-easy-010",
+    "mode": "Arts, Media & Creativity",
+    "difficulty": "Easy",
+    "title": "Does a song's lyrics matter more to you than its melody, or is it the other way around?",
+    "points": [
+      "Can a song with lyrics you don't understand still move you?",
+      "Have you ever loved a song's sound before realizing the lyrics meant something different than you assumed?",
+      "Does a weak melody ruin great lyrics, or can strong words carry a song on their own?",
+      "Would you rather a song communicate through mood or through a clear message?"
+    ]
+  },
+  {
+    "id": "arts-media-creativity-easy-011",
+    "mode": "Arts, Media & Creativity",
+    "difficulty": "Easy",
+    "title": "Do you think dance can express things that words and music alone cannot?",
+    "points": [
+      "Can you think of a feeling that's easier to show through movement than to say out loud?",
+      "Does watching dance require a different kind of attention than listening to music?",
+      "Would a story told entirely through dance be missing something, or complete on its own?",
+      "Does the body communicate more honestly than words sometimes do?"
+    ]
+  },
+  {
+    "id": "arts-media-creativity-easy-012",
+    "mode": "Arts, Media & Creativity",
+    "difficulty": "Easy",
+    "title": "Have you ever changed your opinion of a song after learning something about how or why it was made?",
+    "points": [
+      "Did the new information make the song feel more or less meaningful?",
+      "Should the story behind a song change how it sounds to you at all?",
+      "Would you rather know the backstory before or after hearing a song for the first time?",
+      "Can a song stand on its own without any context at all?"
+    ]
+  },
+  {
+    "id": "arts-media-creativity-easy-013",
+    "mode": "Arts, Media & Creativity",
+    "difficulty": "Easy",
+    "title": "Do you prefer performances that feel polished and rehearsed, or ones that feel raw and improvised?",
+    "points": [
+      "What does polish give an audience that spontaneity can't?",
+      "Have you seen a rough, unrehearsed performance that stuck with you more than a flawless one?",
+      "Does knowing something is improvised change how forgiving you are of mistakes?",
+      "Would you rather a performer take risks and sometimes fail, or play it safe and succeed reliably?"
+    ]
+  },
+  {
+    "id": "arts-media-creativity-easy-014",
+    "mode": "Arts, Media & Creativity",
+    "difficulty": "Easy",
+    "title": "Does hearing a piece of music live change your emotional response compared to a recording?",
+    "points": [
+      "Is it the sound itself, or the shared experience with other people, that makes the difference?",
+      "Have you ever heard a recorded song live and been surprised by how different it felt?",
+      "Does the venue and crowd change the music as much as the performer does?",
+      "Would you say most of a live show's power comes from the music or from being physically present?"
+    ]
+  },
+  {
+    "id": "arts-media-creativity-easy-015",
+    "mode": "Arts, Media & Creativity",
+    "difficulty": "Easy",
+    "title": "Do you prefer stories that wrap up neatly, or ones that leave some questions unanswered?",
+    "points": [
+      "Does an unresolved ending feel more true to life, or just unsatisfying?",
+      "Have you ever loved a story specifically because it left something unanswered?",
+      "Does a neat ending make a story easier to forget once it's over?",
+      "Would you rather be given closure or be left thinking about it afterward?"
+    ]
+  },
+  {
+    "id": "arts-media-creativity-easy-016",
+    "mode": "Arts, Media & Creativity",
+    "difficulty": "Easy",
+    "title": "Would you rather watch a story unfold over a single film or across many seasons of a series?",
+    "points": [
+      "Does more time let a story build depth, or just add filler?",
+      "Would you rather commit to one sitting or return to a story over weeks or months?",
+      "Does a film's tighter structure force better storytelling choices than a long series allows?",
+      "Which format makes you care more about the characters?"
+    ]
+  },
+  {
+    "id": "arts-media-creativity-easy-017",
+    "mode": "Arts, Media & Creativity",
+    "difficulty": "Easy",
+    "title": "Does a great soundtrack change how you remember a film, even years later?",
+    "points": [
+      "Is there a piece of music that instantly brings a specific film back to mind?",
+      "Does music do more work in a scene than most viewers notice at the time?",
+      "Would a favorite film hold up as well with different music?",
+      "Do you ever listen to a film's soundtrack separately from the film itself?"
+    ]
+  },
+  {
+    "id": "arts-media-creativity-easy-018",
+    "mode": "Arts, Media & Creativity",
+    "difficulty": "Easy",
+    "title": "Do you think a twist ending makes a story better, or can it sometimes feel like a cheap trick?",
+    "points": [
+      "What separates an earned twist from one that feels unfair to the audience?",
+      "Does knowing a twist is coming ruin a story, or barely matter on a second watch?",
+      "Have you ever felt tricked rather than surprised by an ending?",
+      "Does a twist ending need to hold up to a rewatch to actually work?"
+    ]
+  },
+  {
+    "id": "arts-media-creativity-easy-019",
+    "mode": "Arts, Media & Creativity",
+    "difficulty": "Easy",
+    "title": "Have you ever preferred a film adaptation to the book or story it was based on?",
+    "points": [
+      "What did the adaptation do differently that made it work better for you?",
+      "Does a visual medium have advantages a book simply doesn't?",
+      "Would you say the adaptation stayed true to the spirit of the original even if it changed details?",
+      "Does watching the adaptation first change how you'd read the book afterward?"
+    ]
+  },
+  {
+    "id": "arts-media-creativity-easy-020",
+    "mode": "Arts, Media & Creativity",
+    "difficulty": "Easy",
+    "title": "Does knowing how a story ends change how much you enjoy watching or reading it again?",
+    "points": [
+      "Do you notice different details on a rewatch once the ending is no longer a mystery?",
+      "Is suspense the main reason you enjoy a story the first time, or is there more to it?",
+      "Would you rather rewatch something for the plot or for the experience of it?",
+      "Does a story built entirely around its twist lose most of its value after one viewing?"
+    ]
+  },
+  {
+    "id": "arts-media-creativity-easy-021",
+    "mode": "Arts, Media & Creativity",
+    "difficulty": "Easy",
+    "title": "Do you prefer books that are plot-driven and fast-paced, or ones that slow down to explore character and mood?",
+    "points": [
+      "What keeps you reading more — wanting to know what happens, or wanting to spend time with the characters?",
+      "Does a slower book ask more patience of you as a reader?",
+      "Can a book do both at once, or does it usually lean one way?",
+      "Which kind of book do you find yourself recommending more often?"
+    ]
+  },
+  {
+    "id": "arts-media-creativity-easy-022",
+    "mode": "Arts, Media & Creativity",
+    "difficulty": "Easy",
+    "title": "Would you rather reread a book you loved, or take a chance on something completely new?",
+    "points": [
+      "Does rereading a favorite ever reveal something you missed the first time?",
+      "Do you worry a beloved book might not hold up as well on a second read?",
+      "What draws you back to a book versus pushing you toward something unfamiliar?",
+      "Does a first read and a reread feel like fundamentally different experiences?"
+    ]
+  },
+  {
+    "id": "arts-media-creativity-easy-023",
+    "mode": "Arts, Media & Creativity",
+    "difficulty": "Easy",
+    "title": "Does the way a story is written, its style, matter to you as much as what actually happens in it?",
+    "points": [
+      "Can you think of a book you loved mainly for how it was written, regardless of plot?",
+      "Does a distinctive style make a story feel more memorable to you?",
+      "Would you finish a beautifully written book with a plot you don't care about?",
+      "Does style matter more in some genres than others?"
+    ]
+  },
+  {
+    "id": "arts-media-creativity-easy-024",
+    "mode": "Arts, Media & Creativity",
+    "difficulty": "Easy",
+    "title": "Have you ever abandoned a book partway through? What made you stop?",
+    "points": [
+      "Was it the writing, the pacing, or something about the story itself?",
+      "Do you feel guilty leaving a book unfinished, or is that just part of reading?",
+      "Would you give the same book another chance later, or is it done for good?",
+      "Does knowing you can stop change how you approach starting a new book?"
+    ]
+  },
+  {
+    "id": "arts-media-creativity-easy-025",
+    "mode": "Arts, Media & Creativity",
+    "difficulty": "Easy",
+    "title": "Do you think poetry says things that regular prose can't?",
+    "points": [
+      "Can you think of a feeling that poetry captured better than any explanation could?",
+      "Does the compression of poetry force a different kind of attention than prose does?",
+      "Would the same idea, written as prose, lose something essential?",
+      "Does poetry ask more of a reader than prose typically does?"
+    ]
+  },
+  {
+    "id": "arts-media-creativity-easy-026",
+    "mode": "Arts, Media & Creativity",
+    "difficulty": "Easy",
+    "title": "Would you rather read a story told from one character's point of view, or one that jumps between several?",
+    "points": [
+      "Does staying with one character build a deeper connection than switching between several?",
+      "Do multiple perspectives make a story feel richer, or just harder to follow?",
+      "Would you rather trust one narrator fully, or piece together the truth from several?",
+      "Does a single point of view limit what a story can show you?"
+    ]
+  },
+  {
+    "id": "arts-media-creativity-easy-027",
+    "mode": "Arts, Media & Creativity",
+    "difficulty": "Easy",
+    "title": "Does a beautiful sentence matter to you even if it doesn't move the plot forward?",
+    "points": [
+      "Have you ever stopped reading just to reread a sentence you loved?",
+      "Does a book need forward momentum at all times, or can it pause to just be well written?",
+      "Would you rather every sentence serve the plot, or is some indulgence in language worth it?",
+      "Does noticing the craft of a sentence pull you out of the story, or pull you deeper in?"
+    ]
+  },
+  {
+    "id": "arts-media-creativity-easy-028",
+    "mode": "Arts, Media & Creativity",
+    "difficulty": "Easy",
+    "title": "Do you think creativity is something you're born with, or a skill anyone can build with practice?",
+    "points": [
+      "Have you seen someone become noticeably more creative over time through practice?",
+      "Does calling creativity a 'talent' let people off the hook from trying to develop it?",
+      "Would you say some people have a head start, even if practice matters too?",
+      "Does the answer change depending on the kind of creative work you're talking about?"
+    ]
+  },
+  {
+    "id": "arts-media-creativity-easy-029",
+    "mode": "Arts, Media & Creativity",
+    "difficulty": "Easy",
+    "title": "Would you rather work on a creative project with strict limits, like a deadline or a small budget, or complete freedom?",
+    "points": [
+      "Does having no limits ever make starting a project harder, not easier?",
+      "Have constraints ever pushed you toward a better solution than you'd have found with total freedom?",
+      "Would too much freedom leave you unsure where to even begin?",
+      "Does the kind of constraint matter — is a deadline different from a budget in how it shapes your work?"
+    ]
+  },
+  {
+    "id": "arts-media-creativity-easy-030",
+    "mode": "Arts, Media & Creativity",
+    "difficulty": "Easy",
+    "title": "Has boredom ever led you to something creative you wouldn't have thought of otherwise?",
+    "points": [
+      "What did you end up making or thinking of during that boredom?",
+      "Do you think constant stimulation from phones and media crowds out this kind of idle creativity?",
+      "Would you seek out boredom on purpose if you knew it helped you think differently?",
+      "Does boredom work differently for creativity than active effort does?"
+    ]
+  },
+  {
+    "id": "arts-media-creativity-easy-031",
+    "mode": "Arts, Media & Creativity",
+    "difficulty": "Easy",
+    "title": "Do you think it's better to finish an imperfect creative project, or keep refining it until it feels right?",
+    "points": [
+      "Have you ever regretted publishing or sharing something before it felt fully ready?",
+      "Does endless refining sometimes become a way of avoiding finishing at all?",
+      "Would you rather learn from finishing something imperfect, or hold out for something closer to right?",
+      "Does 'finished' ever really mean the same thing as 'perfect' to you?"
+    ]
+  },
+  {
+    "id": "arts-media-creativity-easy-032",
+    "mode": "Arts, Media & Creativity",
+    "difficulty": "Easy",
+    "title": "Does copying or imitating something you admire help you learn to create your own work?",
+    "points": [
+      "Have you ever learned a skill by directly copying someone you admired?",
+      "At what point does imitation turn into finding your own voice?",
+      "Does imitation risk becoming a habit you never grow out of?",
+      "Would you recommend a beginner start by copying, or by trying to be original right away?"
+    ]
+  },
+  {
+    "id": "arts-media-creativity-easy-033",
+    "mode": "Arts, Media & Creativity",
+    "difficulty": "Easy",
+    "title": "Would you rather create something for an audience, or purely for yourself with no one else in mind?",
+    "points": [
+      "Does knowing others will see your work change what you choose to make?",
+      "Have you made something just for yourself that felt more honest than work meant for others?",
+      "Does an audience's expectations ever improve the work, or only constrain it?",
+      "Would you still create if you knew no one would ever see it?"
+    ]
+  },
+  {
+    "id": "arts-media-creativity-easy-034",
+    "mode": "Arts, Media & Creativity",
+    "difficulty": "Easy",
+    "title": "Do you think a messy, chaotic process can still lead to something polished and finished?",
+    "points": [
+      "Have you ever produced your best work out of a genuinely disorganized process?",
+      "Does a messy process just look chaotic from the outside while still following an inner logic?",
+      "Would you trust a chaotic process to work again, or does it feel like luck each time?",
+      "Does the finished result ever hint at how messy or organized the process behind it was?"
+    ]
+  },
+  {
+    "id": "arts-media-creativity-easy-035",
+    "mode": "Arts, Media & Creativity",
+    "difficulty": "Easy",
+    "title": "Do you think art should always be free to view, or is it fair to charge for access to it?",
+    "points": [
+      "Does charging for access change who actually gets to experience a piece of art?",
+      "Should some art, like museums or public spaces, be treated differently from other art, like concerts or films?",
+      "Does free access change how much people value what they're seeing?",
+      "Would you pay more to see something you knew was otherwise inaccessible?"
+    ]
+  },
+  {
+    "id": "arts-media-creativity-easy-036",
+    "mode": "Arts, Media & Creativity",
+    "difficulty": "Easy",
+    "title": "Would you support your local government spending money on public art instead of other services?",
+    "points": [
+      "What would public art need to offer to justify that spending, in your view?",
+      "Does public art benefit a community differently than money spent elsewhere would?",
+      "Would your answer change depending on how much money was involved?",
+      "Does the community get enough say in what public art actually gets made?"
+    ]
+  },
+  {
+    "id": "arts-media-creativity-easy-037",
+    "mode": "Arts, Media & Creativity",
+    "difficulty": "Easy",
+    "title": "Does the way a story is told in the news versus a documentary change how much you trust it?",
+    "points": [
+      "Does a documentary's storytelling style make it feel more or less objective to you?",
+      "Do you trust one format more than the other, and why?",
+      "Does knowing a documentary was made with a particular perspective change how you watch it?",
+      "Would you say news and documentary are actually more similar than they seem?"
+    ]
+  },
+  {
+    "id": "arts-media-creativity-easy-038",
+    "mode": "Arts, Media & Creativity",
+    "difficulty": "Easy",
+    "title": "Do you think algorithms recommending what you watch or listen to actually match your taste well?",
+    "points": [
+      "Has an algorithm ever introduced you to something you ended up loving?",
+      "Does relying on recommendations narrow what you're exposed to over time?",
+      "Would you trust a human's recommendation over an algorithm's, or does it depend?",
+      "Do you notice when a recommendation is clearly wrong for you?"
+    ]
+  },
+  {
+    "id": "arts-media-creativity-easy-039",
+    "mode": "Arts, Media & Creativity",
+    "difficulty": "Easy",
+    "title": "Would you rather discover new music, films, or books through a friend's recommendation or an algorithm's?",
+    "points": [
+      "Does a friend's recommendation carry more weight because you trust their taste specifically?",
+      "Can an algorithm know your taste better than the people around you do?",
+      "Does a recommendation mean more to you when it comes with a person's reasoning attached?",
+      "Would you rather be surprised by something an algorithm found, or something a friend insisted you try?"
+    ]
+  },
+  {
+    "id": "arts-media-creativity-easy-040",
+    "mode": "Arts, Media & Creativity",
+    "difficulty": "Easy",
+    "title": "Does seeing an ad repeatedly change how you feel about a product, even if you know it's just advertising?",
+    "points": [
+      "Have you noticed yourself warming to something purely from repeated exposure?",
+      "Does knowing you're being persuaded make you more resistant to it, or does it not matter much?",
+      "Would you say familiarity itself creates a kind of trust, even without any real reason?",
+      "Does the creativity of an ad matter more to you than the repetition itself?"
+    ]
+  },
+  {
+    "id": "arts-media-creativity-medium-001",
+    "mode": "Arts, Media & Creativity",
+    "difficulty": "Medium",
+    "title": "Does restoring or cleaning an old painting risk erasing part of its history, or is it necessary to preserve the work?",
+    "points": [
+      "What is actually being preserved — the object, the original appearance, or something else?",
+      "Should restoration choices be reversible, in case future opinion disagrees?",
+      "Does the passage of time and visible aging carry its own kind of meaning?",
+      "Who should decide how a historic work gets restored — conservators, owners, or the public?"
+    ]
+  },
+  {
+    "id": "arts-media-creativity-medium-002",
+    "mode": "Arts, Media & Creativity",
+    "difficulty": "Medium",
+    "title": "Should street art and graffiti be treated differently from gallery art, or judged by the same standards?",
+    "points": [
+      "Does the illegality of most graffiti change how you judge its artistic merit?",
+      "Should a piece's public, uninvited setting count for or against it?",
+      "Does moving street art into a gallery change what the work actually means?",
+      "Would you judge a mural commissioned by a city the same way as an unsanctioned one?"
+    ]
+  },
+  {
+    "id": "arts-media-creativity-medium-003",
+    "mode": "Arts, Media & Creativity",
+    "difficulty": "Medium",
+    "title": "Does a building's function limit how much freedom an architect really has to be 'artistic'?",
+    "points": [
+      "Can a building be considered art if it fails at being genuinely usable?",
+      "Does working within strict constraints push architects toward more creative solutions?",
+      "Should form ever take priority over function, or must the two always align?",
+      "Do you judge a building's design differently once you've actually used the space?"
+    ]
+  },
+  {
+    "id": "arts-media-creativity-medium-004",
+    "mode": "Arts, Media & Creativity",
+    "difficulty": "Medium",
+    "title": "Is photography less 'authentic' as an art form because it captures something that already exists, rather than inventing it?",
+    "points": [
+      "Does choosing what to frame and when to shoot count as a form of invention?",
+      "Should photography be judged by different standards than painting or sculpture?",
+      "Does heavy editing of a photo change whether it still counts as documentation?",
+      "Can capturing reality skillfully be just as demanding as creating something from nothing?"
+    ]
+  },
+  {
+    "id": "arts-media-creativity-medium-005",
+    "mode": "Arts, Media & Creativity",
+    "difficulty": "Medium",
+    "title": "Do art forgeries diminish the value of the original work, even if no one besides the forger and buyer ever finds out?",
+    "points": [
+      "Does an undiscovered forgery cause any real harm if it's never detected?",
+      "Is the value of an original tied to its authenticity, or to how it actually looks and feels?",
+      "Would you feel differently about owning a piece if you later learned it was a skillful forgery?",
+      "Does a forger's skill deserve any artistic respect on its own terms?"
+    ]
+  },
+  {
+    "id": "arts-media-creativity-medium-006",
+    "mode": "Arts, Media & Creativity",
+    "difficulty": "Medium",
+    "title": "Should public art be chosen by experts, by the community that will live with it, or some mix of both?",
+    "points": [
+      "Does expert judgment sometimes clash with what a community actually wants to see daily?",
+      "Would community input risk favoring safe, uncontroversial choices over ambitious ones?",
+      "Should the people who fund public art have more say than the people who simply live near it?",
+      "Does public art succeed differently than gallery art, since people can't choose to avoid it?"
+    ]
+  },
+  {
+    "id": "arts-media-creativity-medium-007",
+    "mode": "Arts, Media & Creativity",
+    "difficulty": "Medium",
+    "title": "Does digital editing change what counts as a 'real' photograph, or has manipulation always been part of the medium?",
+    "points": [
+      "Where would you draw the line between enhancement and fabrication?",
+      "Did darkroom techniques already blur this line long before digital tools existed?",
+      "Does the audience's awareness of editing change how much they trust an image?",
+      "Should photojournalism be held to a different standard than artistic photography?"
+    ]
+  },
+  {
+    "id": "arts-media-creativity-medium-008",
+    "mode": "Arts, Media & Creativity",
+    "difficulty": "Medium",
+    "title": "Does learning an instrument change how a person listens to music, even music they never intend to play?",
+    "points": [
+      "Do musicians notice things in a song that non-musicians tend to miss?",
+      "Could learning an instrument make you enjoy music less by making it feel technical instead of emotional?",
+      "Does knowing how something is made usually deepen appreciation, or can it get in the way?",
+      "Would you want to learn an instrument purely to hear music differently, even without performing?"
+    ]
+  },
+  {
+    "id": "arts-media-creativity-medium-009",
+    "mode": "Arts, Media & Creativity",
+    "difficulty": "Medium",
+    "title": "Is it possible for a cover version of a song to surpass the original, or does the original always hold a special authority?",
+    "points": [
+      "What would a cover need to do to genuinely improve on the original?",
+      "Does familiarity with the original unfairly bias how we judge a cover?",
+      "Can you think of a cover that changed how you feel about the original song?",
+      "Does the 'authority' of the original come from the song itself or from being first?"
+    ]
+  },
+  {
+    "id": "arts-media-creativity-medium-010",
+    "mode": "Arts, Media & Creativity",
+    "difficulty": "Medium",
+    "title": "Should live performances be judged differently than the same piece performed in a studio, or is the standard the same?",
+    "points": [
+      "Does the audience's presence change what counts as a good performance?",
+      "Should small mistakes matter less live than they would on a recording?",
+      "Is spontaneity itself part of what's being judged in a live show?",
+      "Would applying studio standards to a live show be unfair, or just honest?"
+    ]
+  },
+  {
+    "id": "arts-media-creativity-medium-011",
+    "mode": "Arts, Media & Creativity",
+    "difficulty": "Medium",
+    "title": "Does the pressure to be original in music limit artists more than it used to, now that so many combinations of sound have already been tried?",
+    "points": [
+      "Does the sheer amount of existing music make true originality harder, or just harder to notice?",
+      "Can originality come from combining familiar elements in a new way, or must it be something never heard before?",
+      "Does chasing originality ever get in the way of making something that actually resonates?",
+      "Would you rather an artist sound familiar but heartfelt, or original but distant?"
+    ]
+  },
+  {
+    "id": "arts-media-creativity-medium-012",
+    "mode": "Arts, Media & Creativity",
+    "difficulty": "Medium",
+    "title": "Is stage presence a skill that can be taught, or is it something a performer either has or doesn't?",
+    "points": [
+      "Have you seen a performer visibly grow more comfortable and commanding over time?",
+      "Does stage presence come from confidence, technique, or something less definable?",
+      "Can a technically skilled performer succeed without much stage presence at all?",
+      "Would coaching on stage presence risk making a performer feel less genuine?"
+    ]
+  },
+  {
+    "id": "arts-media-creativity-medium-013",
+    "mode": "Arts, Media & Creativity",
+    "difficulty": "Medium",
+    "title": "Does the rise of highly produced, layered studio music change what we expect live performance to deliver?",
+    "points": [
+      "Do audiences now expect a live show to sound exactly like the recording?",
+      "Does relying on backing tracks or heavy production live feel like a compromise?",
+      "Would you rather a live show recreate the record faithfully or reinterpret it?",
+      "Has the gap between studio sound and live sound gotten harder for performers to bridge?"
+    ]
+  },
+  {
+    "id": "arts-media-creativity-medium-014",
+    "mode": "Arts, Media & Creativity",
+    "difficulty": "Medium",
+    "title": "Does binge-watching change how a story is experienced compared to waiting a week between episodes?",
+    "points": [
+      "Does waiting between episodes give a story room to sit with you that binging doesn't?",
+      "Do you think shows are now written differently because binge-watching is the norm?",
+      "Does binging make it harder to remember a story clearly afterward?",
+      "Would you rather have full control over pacing, or let a weekly schedule set the rhythm?"
+    ]
+  },
+  {
+    "id": "arts-media-creativity-medium-015",
+    "mode": "Arts, Media & Creativity",
+    "difficulty": "Medium",
+    "title": "Should a film adaptation stay faithful to its source material, or is reinterpreting the story a legitimate creative choice?",
+    "points": [
+      "What do you lose and gain when an adaptation takes real creative liberties?",
+      "Does faithfulness to the source ever get in the way of making a good film?",
+      "Should fans of the original have more say than the filmmakers over what changes are acceptable?",
+      "Is there a difference between reinterpreting a story and simply getting it wrong?"
+    ]
+  },
+  {
+    "id": "arts-media-creativity-medium-016",
+    "mode": "Arts, Media & Creativity",
+    "difficulty": "Medium",
+    "title": "Do sequels and franchises dilute the original story, or can they add something genuinely new to it?",
+    "points": [
+      "Can you think of a sequel that deepened your appreciation of the original?",
+      "Does the pressure to keep a franchise going eventually work against good storytelling?",
+      "Does knowing more sequels are planned change how a first installment gets written?",
+      "Would some stories be better left as a single, self-contained work?"
+    ]
+  },
+  {
+    "id": "arts-media-creativity-medium-017",
+    "mode": "Arts, Media & Creativity",
+    "difficulty": "Medium",
+    "title": "Does a likable protagonist matter more to a story's success than an interesting one?",
+    "points": [
+      "Can you enjoy following a character you don't personally like?",
+      "Does likability sometimes make a character less believable?",
+      "Would you rather root for a flawed, complicated character or an admirable, straightforward one?",
+      "Does a story's success depend more on the protagonist or on everything around them?"
+    ]
+  },
+  {
+    "id": "arts-media-creativity-medium-018",
+    "mode": "Arts, Media & Creativity",
+    "difficulty": "Medium",
+    "title": "Is it harder to tell an original story today, given how many film and TV narratives already exist?",
+    "points": [
+      "Does originality now come more from execution and voice than from a wholly new premise?",
+      "Can a familiar structure still feel fresh in the right hands?",
+      "Does the sheer volume of existing stories make audiences more forgiving of familiar plots, or less?",
+      "Would you rather see a familiar story told exceptionally well, or a flawed but genuinely new one?"
+    ]
+  },
+  {
+    "id": "arts-media-creativity-medium-019",
+    "mode": "Arts, Media & Creativity",
+    "difficulty": "Medium",
+    "title": "Does knowing a story is 'based on true events' change how an audience judges its choices, compared to pure fiction?",
+    "points": [
+      "Should filmmakers have more responsibility to accuracy when depicting real people or events?",
+      "Does dramatic license feel more justified in fiction than in a true story?",
+      "Would learning a true-story film exaggerated key details change how you feel about it?",
+      "Does labeling something 'based on a true story' create expectations the filmmakers can't fully meet?"
+    ]
+  },
+  {
+    "id": "arts-media-creativity-medium-020",
+    "mode": "Arts, Media & Creativity",
+    "difficulty": "Medium",
+    "title": "Do child actors deserve different consideration than adult actors when we evaluate a performance?",
+    "points": [
+      "Does a young actor's performance depend more on direction and editing than an adult's would?",
+      "Should the same standards for artistic depth apply to child and adult performances?",
+      "Does knowing a child was directed through a difficult role change how you judge the result?",
+      "Would you credit a strong child performance mainly to the actor or to the filmmakers around them?"
+    ]
+  },
+  {
+    "id": "arts-media-creativity-medium-021",
+    "mode": "Arts, Media & Creativity",
+    "difficulty": "Medium",
+    "title": "Does writing by hand change the way a writer thinks compared to typing?",
+    "points": [
+      "Does the slower pace of handwriting change what ideas make it onto the page?",
+      "Would a first draft written by hand differ meaningfully from one typed?",
+      "Does editing become a different process depending on how something was first written?",
+      "Is this more about habit than any real difference in the thinking itself?"
+    ]
+  },
+  {
+    "id": "arts-media-creativity-medium-022",
+    "mode": "Arts, Media & Creativity",
+    "difficulty": "Medium",
+    "title": "Should genre fiction like romance, fantasy, or crime be taken as seriously as literary fiction, or do they serve different purposes?",
+    "points": [
+      "Does 'literary' fiction actually do something genre fiction can't, or is the distinction more about reputation?",
+      "Can a genre novel achieve the same depth as a literary one while still delivering genre pleasures?",
+      "Does dismissing genre fiction say more about the work or about the people judging it?",
+      "Would you say the best genre fiction and the best literary fiction are closer than their reputations suggest?"
+    ]
+  },
+  {
+    "id": "arts-media-creativity-medium-023",
+    "mode": "Arts, Media & Creativity",
+    "difficulty": "Medium",
+    "title": "Is a first-person narrator inherently more intimate than a third-person one, or does that depend entirely on execution?",
+    "points": [
+      "Can a skilled third-person narration feel just as close to a character as first-person?",
+      "Does first-person limit what a story can reveal, since the narrator can only know so much?",
+      "Have you read a third-person book that felt more intimate than a first-person one?",
+      "Does intimacy come from perspective, or from how honestly a character is written?"
+    ]
+  },
+  {
+    "id": "arts-media-creativity-medium-024",
+    "mode": "Arts, Media & Creativity",
+    "difficulty": "Medium",
+    "title": "Does knowing an author's personal history change how fairly we can judge their fiction?",
+    "points": [
+      "Should a novel be judged purely on the page, independent of who wrote it?",
+      "Can knowing an author's life add meaning to a book without being necessary to understand it?",
+      "Does biography ever explain away flaws in the work itself?",
+      "Would you read a book differently before and after learning something troubling about its author?"
+    ]
+  },
+  {
+    "id": "arts-media-creativity-medium-025",
+    "mode": "Arts, Media & Creativity",
+    "difficulty": "Medium",
+    "title": "Do unreliable narrators ask more of a reader than a straightforward one, and is that extra effort worth it?",
+    "points": [
+      "Does piecing together the truth yourself make a story more rewarding, or just more work?",
+      "Have you ever missed an unreliable narrator's signals entirely on a first read?",
+      "Does an unreliable narrator change what kind of truth a novel is trying to tell?",
+      "Would you rather be guided clearly through a story or left to question everything?"
+    ]
+  },
+  {
+    "id": "arts-media-creativity-medium-026",
+    "mode": "Arts, Media & Creativity",
+    "difficulty": "Medium",
+    "title": "Should translated literature be judged as the translator's work as much as the original author's?",
+    "points": [
+      "How much of what moves you in a translated book comes from the translator's choices?",
+      "Can two translations of the same book feel like genuinely different works?",
+      "Does a great translation deserve recognition closer to authorship than it usually gets?",
+      "Would you seek out a specific translator the way you'd seek out an author?"
+    ]
+  },
+  {
+    "id": "arts-media-creativity-medium-027",
+    "mode": "Arts, Media & Creativity",
+    "difficulty": "Medium",
+    "title": "Does writing for a specific audience like children or teens require different skills than writing for adults, or the same skills applied differently?",
+    "points": [
+      "Does writing simply for a younger audience risk underestimating what they can understand?",
+      "Can a book written for children say something just as complex as one written for adults?",
+      "Does the discipline required to write clearly for kids make a writer better at writing for anyone?",
+      "Would you say the best children's or YA books work for adult readers too?"
+    ]
+  },
+  {
+    "id": "arts-media-creativity-medium-028",
+    "mode": "Arts, Media & Creativity",
+    "difficulty": "Medium",
+    "title": "Does having too many creative tools and options actually make it harder to create than having very few?",
+    "points": [
+      "Have too many options ever left you stuck before you even started?",
+      "Does working with limited tools force decisions that too many options let you avoid?",
+      "Would you rather master a few tools deeply or have access to everything available?",
+      "Does the abundance of options today change what beginners struggle with compared to the past?"
+    ]
+  },
+  {
+    "id": "arts-media-creativity-medium-029",
+    "mode": "Arts, Media & Creativity",
+    "difficulty": "Medium",
+    "title": "Is creative burnout a real limit on a person's ability to make things, or mostly a matter of motivation?",
+    "points": [
+      "Does burnout feel different from ordinary lack of motivation, in your experience or observation?",
+      "Can rest alone fix creative burnout, or does something else need to change?",
+      "Does treating burnout as a motivation problem risk making it worse?",
+      "Would stepping away from a project entirely help more than pushing through?"
+    ]
+  },
+  {
+    "id": "arts-media-creativity-medium-030",
+    "mode": "Arts, Media & Creativity",
+    "difficulty": "Medium",
+    "title": "Does collaboration usually improve a creative project, or does it just average out everyone's ideas into something safer?",
+    "points": [
+      "Have you seen collaboration produce something neither person could have made alone?",
+      "Does compromise in a creative process usually sand down the most interesting ideas?",
+      "Would you rather work with one strong collaborator or a larger group?",
+      "Does the quality of collaboration depend more on the people or on how disagreements get resolved?"
+    ]
+  },
+  {
+    "id": "arts-media-creativity-medium-031",
+    "mode": "Arts, Media & Creativity",
+    "difficulty": "Medium",
+    "title": "Should a creative person finish every project they start, or is abandoning work sometimes the right call?",
+    "points": [
+      "How do you tell the difference between giving up too soon and recognizing something isn't working?",
+      "Does an abandoned project still teach you something worth keeping?",
+      "Would forcing yourself to finish everything hurt your future work by draining your motivation?",
+      "Does the pressure to always finish come from within, or from how creative work gets judged by others?"
+    ]
+  },
+  {
+    "id": "arts-media-creativity-medium-032",
+    "mode": "Arts, Media & Creativity",
+    "difficulty": "Medium",
+    "title": "Does constraint, like a rule, a limited palette, or a strict form, tend to produce more interesting work than total freedom?",
+    "points": [
+      "Can you think of a rule or limitation that clearly improved a piece of creative work?",
+      "Does constraint work by forcing more inventive solutions, or by simply narrowing the possibilities?",
+      "Would total freedom actually be paralyzing more often than helpful?",
+      "Does the value of a constraint depend on the person choosing to work within it?"
+    ]
+  },
+  {
+    "id": "arts-media-creativity-medium-033",
+    "mode": "Arts, Media & Creativity",
+    "difficulty": "Medium",
+    "title": "Is the creative process something that can actually be taught, or only encouraged?",
+    "points": [
+      "What could a class or mentor teach you about creativity that you couldn't learn alone?",
+      "Does teaching creative process risk making it feel mechanical or formulaic?",
+      "Have you learned a habit or approach from someone else that changed how you create?",
+      "Does encouragement alone account for most of what helps someone develop creatively?"
+    ]
+  },
+  {
+    "id": "arts-media-creativity-medium-034",
+    "mode": "Arts, Media & Creativity",
+    "difficulty": "Medium",
+    "title": "Should governments fund art that most of the public wouldn't personally choose to see?",
+    "points": [
+      "Does public funding have a responsibility to represent everyone's taste, or to support ambitious work regardless of popularity?",
+      "Would relying only on popular demand narrow what kinds of art get made?",
+      "Should taxpayers have a say in what art their money supports?",
+      "Does funding unpopular art serve a purpose that funding popular art doesn't?"
+    ]
+  },
+  {
+    "id": "arts-media-creativity-medium-035",
+    "mode": "Arts, Media & Creativity",
+    "difficulty": "Medium",
+    "title": "Does the way a documentary is edited make it inherently a form of persuasion rather than a neutral record?",
+    "points": [
+      "Can any edited depiction of reality truly be called neutral?",
+      "Does acknowledging a clear point of view make a documentary more honest than pretending to be objective?",
+      "Should documentaries be held to the same standards as journalism?",
+      "Does the audience's awareness of editing change how persuasive it actually is?"
+    ]
+  },
+  {
+    "id": "arts-media-creativity-medium-036",
+    "mode": "Arts, Media & Creativity",
+    "difficulty": "Medium",
+    "title": "Do streaming platforms' recommendation algorithms narrow what people watch over time, or do they mostly just reflect existing taste?",
+    "points": [
+      "Does an algorithm shape your taste, or simply respond to what your taste already is?",
+      "Would you notice if your options were quietly narrowing over time?",
+      "Does the platform's business incentive of keeping you watching conflict with genuinely broadening your taste?",
+      "Would you actively seek variety if an algorithm stopped suggesting it to you?"
+    ]
+  },
+  {
+    "id": "arts-media-creativity-medium-037",
+    "mode": "Arts, Media & Creativity",
+    "difficulty": "Medium",
+    "title": "Should artists be free to create work that offends, or does audience reaction place a real limit on that freedom?",
+    "points": [
+      "Does offending an audience ever serve a legitimate artistic purpose?",
+      "Should backlash change what an artist chooses to make next, or is that giving in?",
+      "Is there a difference between art that offends thoughtlessly and art that offends deliberately?",
+      "Who should decide where that line sits — the artist, the audience, or neither?"
+    ]
+  },
+  {
+    "id": "arts-media-creativity-medium-038",
+    "mode": "Arts, Media & Creativity",
+    "difficulty": "Medium",
+    "title": "Does advertising's influence on culture make it a legitimate form of creative expression, or something separate from art?",
+    "points": [
+      "Can something designed to sell a product still be judged on its own creative merits?",
+      "Does the commercial intent behind an ad disqualify it from being considered art?",
+      "Have you seen an ad that impressed you the way a piece of art would?",
+      "Does the audience's awareness that they're being sold to change how they judge the creativity involved?"
+    ]
+  },
+  {
+    "id": "arts-media-creativity-medium-039",
+    "mode": "Arts, Media & Creativity",
+    "difficulty": "Medium",
+    "title": "Do awards and critical prizes actually reflect a work's quality, or mostly reflect the taste of whoever is judging?",
+    "points": [
+      "Have you disagreed strongly with a major award going to a particular work?",
+      "Does a prize's reputation change how seriously people take its judgment over time?",
+      "Would you trust a smaller, specialized award more than a large, general one?",
+      "Does an award's influence on a work's legacy matter more than whether the choice was 'right'?"
+    ]
+  },
+  {
+    "id": "arts-media-creativity-medium-040",
+    "mode": "Arts, Media & Creativity",
+    "difficulty": "Medium",
+    "title": "Does the business model of an art form, like subscription, ad-supported, or ticketed, shape the kind of art that gets made?",
+    "points": [
+      "Does needing to hold attention for ad revenue change how a story gets paced or structured?",
+      "Would a subscription model encourage different kinds of risks than a pay-per-view one?",
+      "Have you noticed a shift in a medium's content that seems tied to how it makes money?",
+      "Does the artist's creative freedom shrink or grow depending on how the work gets funded?"
+    ]
+  },
+  {
+    "id": "arts-media-creativity-hard-001",
+    "mode": "Arts, Media & Creativity",
+    "difficulty": "Hard",
+    "title": "If an AI-generated artwork moves people emotionally, does it matter that no human intention shaped it?",
+    "points": [
+      "Does the emotional response belong to the viewer regardless of how the image was made?",
+      "Can meaning exist in an image without anyone having meant anything by it?",
+      "Does knowing a work was AI-generated change your response after the fact?",
+      "Should the process behind a work matter as much as its effect on an audience?"
+    ]
+  },
+  {
+    "id": "arts-media-creativity-hard-002",
+    "mode": "Arts, Media & Creativity",
+    "difficulty": "Hard",
+    "title": "Can a visual style be 'stolen,' or does all visual art inevitably build on what came before it?",
+    "points": [
+      "Where is the line between influence and outright imitation?",
+      "Does the answer depend on whether credit is given, or on how the style is used?",
+      "Should an artist have any claim over a distinctive style they pioneered?",
+      "Does calling influence 'theft' misunderstand how artistic traditions actually develop?"
+    ]
+  },
+  {
+    "id": "arts-media-creativity-hard-003",
+    "mode": "Arts, Media & Creativity",
+    "difficulty": "Hard",
+    "title": "Should museums return artifacts and artworks acquired during colonial rule, even if doing so scatters historically related collections?",
+    "points": [
+      "Does the original context of a collection matter less than righting how it was acquired?",
+      "Should current possession matter less than historical circumstance?",
+      "Would returning individual pieces actually serve the public better than keeping collections intact?",
+      "Who should decide these questions — the current holders, the countries of origin, or some shared process?"
+    ]
+  },
+  {
+    "id": "arts-media-creativity-hard-004",
+    "mode": "Arts, Media & Creativity",
+    "difficulty": "Hard",
+    "title": "Is it possible to separate a visual artist's biography from their work, or does context always shape what we see?",
+    "points": [
+      "Can you look at a work without any knowledge of who made it and still respond to it fully?",
+      "Does knowing an artist's struggles or beliefs add meaning, or distort your view?",
+      "Would two people, one aware of the biography and one not, genuinely see the same painting?",
+      "Should critics try to set biography aside, or is that an impossible standard?"
+    ]
+  },
+  {
+    "id": "arts-media-creativity-hard-005",
+    "mode": "Arts, Media & Creativity",
+    "difficulty": "Hard",
+    "title": "Does mass production of design objects (furniture, fashion) cheapen the idea of 'good design,' or does it just democratize it?",
+    "points": [
+      "Does wide availability change how much people value a well-designed object?",
+      "Should good design be judged the same way whether one exists or a million exist?",
+      "Does scarcity add to an object's perceived quality independent of its actual design?",
+      "Would you say mass production has raised or lowered the average quality of everyday design?"
+    ]
+  },
+  {
+    "id": "arts-media-creativity-hard-006",
+    "mode": "Arts, Media & Creativity",
+    "difficulty": "Hard",
+    "title": "When an artist's original intent contradicts how audiences now interpret their work, whose reading should take precedence?",
+    "points": [
+      "Does a work's meaning change over time even if nothing about the object itself does?",
+      "Should later audiences defer to historical intent, or trust their own honest reactions?",
+      "Can both readings be legitimate at once, without one having to win?",
+      "Does it matter whether the artist is still alive to respond to new interpretations?"
+    ]
+  },
+  {
+    "id": "arts-media-creativity-hard-007",
+    "mode": "Arts, Media & Creativity",
+    "difficulty": "Hard",
+    "title": "If a piece of music was composed to serve a specific ritual or ceremony, does performing it outside that context change what it actually is?",
+    "points": [
+      "Does removing music from its original purpose strip away something essential, or just add a new layer of meaning?",
+      "Should performers outside a tradition be cautious about presenting ritual music as pure entertainment?",
+      "Can an audience unfamiliar with the ritual still receive something genuine from the music?",
+      "Does context matter more for some kinds of music than others?"
+    ]
+  },
+  {
+    "id": "arts-media-creativity-hard-008",
+    "mode": "Arts, Media & Creativity",
+    "difficulty": "Hard",
+    "title": "Can a performance be considered authentic if the performer doesn't personally feel the emotion they're expressing?",
+    "points": [
+      "Does technical skill in conveying emotion matter more than actually feeling it?",
+      "Have you ever been moved by a performance later revealed to be coldly calculated?",
+      "Is authenticity about the performer's internal state, or about the effect on the audience?",
+      "Would knowing a performer felt nothing change how you experienced the performance?"
+    ]
+  },
+  {
+    "id": "arts-media-creativity-hard-009",
+    "mode": "Arts, Media & Creativity",
+    "difficulty": "Hard",
+    "title": "Does recording and mass distribution fundamentally change the nature of music as an art form built on live, shared experience?",
+    "points": [
+      "Has recorded music become the default experience, with live performance now the exception?",
+      "Does listening alone through headphones lose something essential that live, shared listening had?",
+      "Could music have developed the way it has without the possibility of recording it?",
+      "Does mass distribution trade depth of experience for breadth of reach?"
+    ]
+  },
+  {
+    "id": "arts-media-creativity-hard-010",
+    "mode": "Arts, Media & Creativity",
+    "difficulty": "Hard",
+    "title": "Should traditional musical forms evolve to stay relevant, or does changing them risk erasing what made them meaningful in the first place?",
+    "points": [
+      "Who should have the authority to decide how a tradition is allowed to change?",
+      "Does a tradition that never changes eventually become a museum piece rather than a living practice?",
+      "Can innovation and preservation coexist within the same musical form?",
+      "Does relevance to new audiences matter more than fidelity to the original form?"
+    ]
+  },
+  {
+    "id": "arts-media-creativity-hard-011",
+    "mode": "Arts, Media & Creativity",
+    "difficulty": "Hard",
+    "title": "Is virtuosity in performance sometimes at odds with emotional expression, or do the two always reinforce each other?",
+    "points": [
+      "Can technical difficulty distract an audience from the emotional core of a piece?",
+      "Have you heard a technically simpler performance move you more than a virtuosic one?",
+      "Does mastering an instrument eventually free a performer to express more, or does it risk becoming the point itself?",
+      "Would you rather see a flawless technical performance or an imperfect but deeply felt one?"
+    ]
+  },
+  {
+    "id": "arts-media-creativity-hard-012",
+    "mode": "Arts, Media & Creativity",
+    "difficulty": "Hard",
+    "title": "When a performer's identity becomes inseparable from a role or persona, does that limit or enrich the art itself?",
+    "points": [
+      "Does audiences' attachment to a persona make it harder for a performer to take creative risks?",
+      "Can a persona become a genuine extension of an artist rather than a mask?",
+      "Does the pressure to maintain a persona eventually work against artistic growth?",
+      "Would you rather a performer stay consistent with what made you a fan, or keep reinventing themselves?"
+    ]
+  },
+  {
+    "id": "arts-media-creativity-hard-013",
+    "mode": "Arts, Media & Creativity",
+    "difficulty": "Hard",
+    "title": "Is it possible to meaningfully compare artistic achievement across musical traditions that use entirely different systems of value?",
+    "points": [
+      "Does judging one tradition by another's standards inevitably distort both?",
+      "Can shared human response to music act as common ground across traditions?",
+      "Should cross-tradition comparisons be avoided altogether, or approached more carefully?",
+      "Does the attempt to compare still teach us something, even if it's imperfect?"
+    ]
+  },
+  {
+    "id": "arts-media-creativity-hard-014",
+    "mode": "Arts, Media & Creativity",
+    "difficulty": "Hard",
+    "title": "Does an unreliable narrator in film manipulate the audience in a way that's fundamentally different from a novel doing the same thing?",
+    "points": [
+      "Does a visual medium make it harder or easier to hide a narrator's unreliability?",
+      "Should a film 'play fair' with clues the way some readers expect a novel to?",
+      "Does discovering a narrator was unreliable retroactively change your view of everything you'd already seen?",
+      "Is the audience's trust harder to earn back in film than in prose?"
+    ]
+  },
+  {
+    "id": "arts-media-creativity-hard-015",
+    "mode": "Arts, Media & Creativity",
+    "difficulty": "Hard",
+    "title": "Can a villain be written so compellingly that the story's moral framing becomes muddled, and is that a flaw or a strength?",
+    "points": [
+      "Does sympathizing with a villain say something about the writing, or about the audience?",
+      "Should a story guide the audience toward a clear moral judgment, or leave it genuinely open?",
+      "Can a compelling villain undermine a story's intended message without the writers meaning to?",
+      "Does moral ambiguity make a story more honest, or just more confusing?"
+    ]
+  },
+  {
+    "id": "arts-media-creativity-hard-016",
+    "mode": "Arts, Media & Creativity",
+    "difficulty": "Hard",
+    "title": "Should storytellers be free to depict harmful ideologies or violence without moral commentary, trusting the audience to judge for themselves?",
+    "points": [
+      "Does the absence of commentary risk being read as endorsement?",
+      "Should the responsibility for interpretation rest with the storyteller or the audience?",
+      "Can showing something without judgment ever be more honest than adding a clear moral?",
+      "Does context outside the work, like interviews or marketing, affect how a lack of commentary is read?"
+    ]
+  },
+  {
+    "id": "arts-media-creativity-hard-017",
+    "mode": "Arts, Media & Creativity",
+    "difficulty": "Hard",
+    "title": "Does episodic television structurally favor certain kinds of stories over others, compared to a self-contained film?",
+    "points": [
+      "Does the need for a cliffhanger or hook each episode shape the kind of stories that get told?",
+      "Can slow, subtle stories work as well in an episodic format as fast-paced ones?",
+      "Does a series format reward breadth of world-building over tight, focused plotting?",
+      "Would some stories lose something essential if stretched across a season instead of a single film?"
+    ]
+  },
+  {
+    "id": "arts-media-creativity-hard-018",
+    "mode": "Arts, Media & Creativity",
+    "difficulty": "Hard",
+    "title": "When a long-running series changes creative direction partway through, does that break a promise made to its audience?",
+    "points": [
+      "Do audiences have a legitimate claim on the direction of a story they've invested years in?",
+      "Should a creative team prioritize their original vision or the audience's evolving expectations?",
+      "Does a change in direction ever improve a series, even against fan expectations?",
+      "Is loyalty to an audience different from loyalty to the story itself?"
+    ]
+  },
+  {
+    "id": "arts-media-creativity-hard-019",
+    "mode": "Arts, Media & Creativity",
+    "difficulty": "Hard",
+    "title": "Is there a meaningful difference between a story that explores difficult themes and one that merely uses them for dramatic effect?",
+    "points": [
+      "What separates thoughtful exploration from using a hard topic purely for shock value?",
+      "Does intent matter if the audience experiences both the same way?",
+      "Can a story exploit a difficult theme and still say something genuine about it?",
+      "Who gets to decide whether a depiction crossed from exploration into exploitation?"
+    ]
+  },
+  {
+    "id": "arts-media-creativity-hard-020",
+    "mode": "Arts, Media & Creativity",
+    "difficulty": "Hard",
+    "title": "Does the collaborative nature of filmmaking make it harder to call a film any single person's 'vision'?",
+    "points": [
+      "How much credit should a director get for choices actually made by writers, editors, or actors?",
+      "Does calling a film an 'auteur's vision' obscure the contributions of everyone else involved?",
+      "Can a truly collaborative work still have a single coherent artistic voice?",
+      "Does crediting one person oversimplify how films actually get made?"
+    ]
+  },
+  {
+    "id": "arts-media-creativity-hard-021",
+    "mode": "Arts, Media & Creativity",
+    "difficulty": "Hard",
+    "title": "Can a novel be considered great if its politics or worldview feel offensive by today's standards?",
+    "points": [
+      "Should a work be judged by the standards of its own time, its author's intent, or ours?",
+      "Does artistic greatness excuse or separate from a work's harmful ideas?",
+      "Can teaching or reading such a work still have value if it's approached critically?",
+      "Does removing a work from circulation protect readers, or just avoid a harder conversation?"
+    ]
+  },
+  {
+    "id": "arts-media-creativity-hard-022",
+    "mode": "Arts, Media & Creativity",
+    "difficulty": "Hard",
+    "title": "Does experimental, difficult prose ask something valuable of readers, or does it mostly serve to signal cleverness?",
+    "points": [
+      "Can difficulty itself be part of what a piece of writing is trying to communicate?",
+      "Does a demanding style ever get in the way of a story's actual substance?",
+      "Have you read something difficult that rewarded the effort it demanded?",
+      "Should accessibility be a goal writers strive for, or is it sometimes beside the point?"
+    ]
+  },
+  {
+    "id": "arts-media-creativity-hard-023",
+    "mode": "Arts, Media & Creativity",
+    "difficulty": "Hard",
+    "title": "Is there a meaningful difference between a story that's ambiguous by design and one that's simply unclear?",
+    "points": [
+      "How can a reader tell the difference between intentional ambiguity and a writer's failure to communicate?",
+      "Does ambiguity only work if a story gives readers enough to build their own interpretation?",
+      "Can a story be considered successful if readers walk away with contradictory understandings of it?",
+      "Does calling something 'ambiguous' sometimes excuse writing that just doesn't work?"
+    ]
+  },
+  {
+    "id": "arts-media-creativity-hard-024",
+    "mode": "Arts, Media & Creativity",
+    "difficulty": "Hard",
+    "title": "Should an author's stated intentions carry more weight than a reader's interpretation, or does a text belong to its readers once published?",
+    "points": [
+      "Can a reading the author never intended still be a valid one?",
+      "Does publishing a work mean giving up control over what it comes to mean?",
+      "Should an author's later comments about a work change how we read it?",
+      "Is there a limit to how far an interpretation can stray before it stops being about the actual text?"
+    ]
+  },
+  {
+    "id": "arts-media-creativity-hard-025",
+    "mode": "Arts, Media & Creativity",
+    "difficulty": "Hard",
+    "title": "Does close reading and analysis risk killing the pleasure of reading, or does it deepen it?",
+    "points": [
+      "Has analyzing a book ever made you love it less, or more?",
+      "Does a first, unanalyzed reading capture something that close study can't recover?",
+      "Can pleasure and analysis coexist, or do they pull a reader in different directions?",
+      "Would you want to know everything a scholar knows about a book you love, or does some mystery matter?"
+    ]
+  },
+  {
+    "id": "arts-media-creativity-hard-026",
+    "mode": "Arts, Media & Creativity",
+    "difficulty": "Hard",
+    "title": "Can a piece of writing be technically flawless and still fail as art?",
+    "points": [
+      "What would a technically perfect but lifeless piece of writing be missing?",
+      "Does technical skill guarantee emotional or intellectual impact, or are they separate things?",
+      "Have you read something masterfully crafted that still left you unmoved?",
+      "Is 'failing as art' even a meaningful judgment, or too subjective to apply fairly?"
+    ]
+  },
+  {
+    "id": "arts-media-creativity-hard-027",
+    "mode": "Arts, Media & Creativity",
+    "difficulty": "Hard",
+    "title": "If a creative breakthrough happens by accident, does it still count as the product of the person's skill?",
+    "points": [
+      "Does recognizing the accident as valuable require just as much skill as creating it on purpose?",
+      "Would the same accident have gone unnoticed by someone without the relevant expertise?",
+      "Does calling it 'luck' undersell the years of practice that led up to that moment?",
+      "Can an accidental breakthrough be repeated, or does it only happen once?"
+    ]
+  },
+  {
+    "id": "arts-media-creativity-hard-028",
+    "mode": "Arts, Media & Creativity",
+    "difficulty": "Hard",
+    "title": "Does relying on habits and routines help or hurt long-term creative growth?",
+    "points": [
+      "Do routines free up mental energy for creative work, or box that work into familiar patterns?",
+      "Has a routine ever helped you produce consistently, even when you weren't feeling inspired?",
+      "Does breaking a routine occasionally matter for staying creatively fresh?",
+      "Would you rather rely on discipline or wait for inspiration to strike?"
+    ]
+  },
+  {
+    "id": "arts-media-creativity-hard-029",
+    "mode": "Arts, Media & Creativity",
+    "difficulty": "Hard",
+    "title": "Is originality even possible anymore, or is all creative work now just recombination of existing ideas?",
+    "points": [
+      "Does combining existing ideas in a genuinely new way count as originality to you?",
+      "Can you think of something that felt truly unprecedented, or does everything trace back to earlier influences?",
+      "Does worrying about originality actually get in the way of making something worthwhile?",
+      "Would audiences even recognize something as original if it had no familiar reference points at all?"
+    ]
+  },
+  {
+    "id": "arts-media-creativity-hard-030",
+    "mode": "Arts, Media & Creativity",
+    "difficulty": "Hard",
+    "title": "Does a creative person's need to constantly produce new work eventually work against genuine experimentation?",
+    "points": [
+      "Does pressure to keep an audience engaged discourage the kind of risk that experimentation requires?",
+      "Have you seen an artist's most experimental work come during a period without that pressure?",
+      "Would slowing down production ever lead to better creative risks, even at a cost to output?",
+      "Does the platform or medium someone works in shape how much room they have to experiment?"
+    ]
+  },
+  {
+    "id": "arts-media-creativity-hard-031",
+    "mode": "Arts, Media & Creativity",
+    "difficulty": "Hard",
+    "title": "Can a creative process be considered successful if the final result fails, or does the process only matter if it produces something good?",
+    "points": [
+      "Does a valuable process still count as 'successful' if nobody besides the creator ever benefits from it?",
+      "Would you say the learning gained from a failed project justifies calling the process a success?",
+      "Does judging a process by its outcome miss something important about how creativity actually works?",
+      "Can two projects with identical results have meaningfully different processes behind them?"
+    ]
+  },
+  {
+    "id": "arts-media-creativity-hard-032",
+    "mode": "Arts, Media & Creativity",
+    "difficulty": "Hard",
+    "title": "Does explaining your creative process to others change how you actually create?",
+    "points": [
+      "Does putting your process into words ever reveal something you hadn't noticed about how you work?",
+      "Would being watched or explaining yourself in real time change the choices you make?",
+      "Does articulating a process risk turning something intuitive into something forced?",
+      "Have you ever changed how you work after trying to explain it to someone else?"
+    ]
+  },
+  {
+    "id": "arts-media-creativity-hard-033",
+    "mode": "Arts, Media & Creativity",
+    "difficulty": "Hard",
+    "title": "Is it possible to be creative without ever taking a real risk of failure?",
+    "points": [
+      "Does playing it safe ever still produce something genuinely creative, or does risk define creativity itself?",
+      "Can you think of low-risk creative work that still felt inventive?",
+      "Does the fear of failure shape what people are willing to attempt creatively?",
+      "Would removing all risk from a creative process change what kind of work gets made?"
+    ]
+  },
+  {
+    "id": "arts-media-creativity-hard-034",
+    "mode": "Arts, Media & Creativity",
+    "difficulty": "Hard",
+    "title": "Should a museum or platform remove work by an artist later found to have done something morally reprehensible, separate from the work itself?",
+    "points": [
+      "Does removing the work punish the artist, or simply deny audiences access to something separate from the wrongdoing?",
+      "Should context, like a plaque or disclaimer, be enough instead of removal?",
+      "Does the answer change depending on whether the work itself reflects the artist's wrongdoing?",
+      "Who bears the cost when a work is removed — the artist, the audience, or the institution?"
+    ]
+  },
+  {
+    "id": "arts-media-creativity-hard-035",
+    "mode": "Arts, Media & Creativity",
+    "difficulty": "Hard",
+    "title": "Does government funding for the arts inevitably come with strings attached, even when no explicit censorship is stated?",
+    "points": [
+      "Can funders influence what gets made without ever issuing a direct restriction?",
+      "Does an artist's awareness of who funds them change what risks they're willing to take?",
+      "Would private funding avoid this problem, or just introduce different pressures?",
+      "Is total independence from funding pressure realistically possible for most artists?"
+    ]
+  },
+  {
+    "id": "arts-media-creativity-hard-036",
+    "mode": "Arts, Media & Creativity",
+    "difficulty": "Hard",
+    "title": "Is media literacy something that can keep pace with how quickly persuasive techniques evolve, or does it always lag behind?",
+    "points": [
+      "Does teaching media literacy today prepare people for techniques that don't exist yet?",
+      "Should the responsibility fall on audiences to stay literate, or on platforms to limit manipulation?",
+      "Does awareness of persuasive techniques actually make people more resistant to them?",
+      "Would you say this gap has gotten wider or narrower in recent years?"
+    ]
+  },
+  {
+    "id": "arts-media-creativity-hard-037",
+    "mode": "Arts, Media & Creativity",
+    "difficulty": "Hard",
+    "title": "Does the concentration of media and distribution power in a few companies threaten the diversity of art that reaches audiences?",
+    "points": [
+      "Does relying on a few platforms narrow what kinds of work can find an audience at all?",
+      "Would more platforms automatically mean more diversity, or does concentration happen anyway?",
+      "Does an artist's success now depend more on the work or on navigating these platforms?",
+      "What would meaningfully counter this kind of concentration, if anything?"
+    ]
+  },
+  {
+    "id": "arts-media-creativity-hard-038",
+    "mode": "Arts, Media & Creativity",
+    "difficulty": "Hard",
+    "title": "Can propaganda be considered art if it's technically skillful, or does its intent to manipulate disqualify it?",
+    "points": [
+      "Does artistic skill exist independently of the purposes it's used for?",
+      "Should intent to manipulate matter more than the audience's actual experience of the work?",
+      "Can something be studied as art and condemned as propaganda at the same time?",
+      "Does calling something 'propaganda' close off a more honest conversation about its craft?"
+    ]
+  },
+  {
+    "id": "arts-media-creativity-hard-039",
+    "mode": "Arts, Media & Creativity",
+    "difficulty": "Hard",
+    "title": "Should there be limits on how realistically synthetic media like deepfakes or AI-generated content can depict real people, even for artistic purposes?",
+    "points": [
+      "Does artistic intent justify a depiction that would otherwise be considered deceptive?",
+      "Should consent from the depicted person be required regardless of the purpose?",
+      "Does the technology's realism itself change what kind of harm is possible, compared to older forms of impersonation?",
+      "Where would you draw a line between satire, art, and manipulation?"
+    ]
+  },
+  {
+    "id": "arts-media-creativity-hard-040",
+    "mode": "Arts, Media & Creativity",
+    "difficulty": "Hard",
+    "title": "Does treating access to art as a human right conflict with treating it as a business that needs to sustain itself?",
+    "points": [
+      "Can these two framings coexist, or does one inevitably win out in practice?",
+      "Does treating art purely as a right risk undermining the ability of artists to make a living from it?",
+      "Would guaranteeing access change what kinds of art get funded or made?",
+      "Who should bear the cost if access to art is treated as something everyone deserves?"
+    ]
+  }
+]
