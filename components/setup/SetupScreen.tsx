@@ -5,6 +5,7 @@ import { useState } from "react";
 import { Button } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
 import { useSessionState } from "@/lib/session-context";
+import { formatMemorySignal } from "@/lib/format-progress";
 import {
   DOMAINS,
   PREP_BOUNDS,
@@ -61,6 +62,7 @@ export function SetupScreen() {
           </button>
           .
         </p>
+        <p className="text-sm text-muted">{formatMemorySignal(state.progress)}</p>
       </header>
 
       <DomainIndex domains={DOMAINS} value={state.mode} onChange={setMode} />

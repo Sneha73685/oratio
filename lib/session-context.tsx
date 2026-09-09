@@ -4,6 +4,7 @@ import {
   createContext,
   useCallback,
   useContext,
+  useEffect,
   useMemo,
   useReducer,
   type ReactNode,
@@ -12,10 +13,20 @@ import {
 import type { Difficulty, Mode, Prompt } from "@/data/prompts";
 import { ALL_PROMPTS } from "@/data/prompts";
 import { selectPrompt } from "@/lib/prompt-engine";
-import { DEFAULT_PREP_SECONDS, DEFAULT_SPEAK_SECONDS } from "@/lib/constants";
+import { DEFAULT_PREP_SECONDS, DEFAULT_SPEAK_SECONDS, DOMAINS } from "@/lib/constants";
+import * as persistence from "@/lib/persistence";
+import type { PersistenceState, StoredPreferences } from "@/lib/persistence";
 
 export type ScreenState = "setup" | "topic" | "preparing" | "speaking";
 export type SpeakingPhase = "running" | "complete";
+
+export interface ProgressSummary {
+  totalSessions: number;
+  domainsExplored: number;
+  totalDomains: number;
+  /** Only meaningful right after SPEAKING_COMPLETE — whether that session's domain was new. */
+  lastSessionWasNewDomain: boolean;
+}
 
 export interface SessionState {
   screen: ScreenState;
@@ -24,38 +35,62 @@ export interface SessionState {
   prepSeconds: number;
   speakSeconds: number;
   currentPrompt: Prompt | null;
+  /** When the current topic was generated — the basis for a completed SessionRecord's startedAt. */
+  topicGeneratedAt: number | null;
   shownIds: Set<string>;
   lastPromptId: string | null;
   muted: boolean;
   speakingPhase: SpeakingPhase;
+  progress: ProgressSummary;
 }
 
-const initialState: SessionState = {
+export const initialState: SessionState = {
   screen: "setup",
   mode: "General",
   difficulty: "Medium",
   prepSeconds: DEFAULT_PREP_SECONDS,
   speakSeconds: DEFAULT_SPEAK_SECONDS,
   currentPrompt: null,
+  topicGeneratedAt: null,
   shownIds: new Set(),
   lastPromptId: null,
   muted: false,
   speakingPhase: "running",
+  progress: {
+    totalSessions: 0,
+    domainsExplored: 0,
+    totalDomains: DOMAINS.length,
+    lastSessionWasNewDomain: false,
+  },
 };
 
-type Action =
+export type Action =
   | { type: "SET_MODE"; mode: Mode | "Random" }
   | { type: "SET_DIFFICULTY"; difficulty: Difficulty }
   | { type: "SET_PREP_SECONDS"; seconds: number }
   | { type: "SET_SPEAK_SECONDS"; seconds: number }
-  | { type: "PROMPT_SELECTED"; prompt: Prompt }
+  | { type: "PROMPT_SELECTED"; prompt: Prompt; generatedAt: number }
   | { type: "GO_TO_SETUP" }
   | { type: "START_PREPARATION" }
   | { type: "START_SPEAKING" }
-  | { type: "SPEAKING_COMPLETE" }
-  | { type: "TOGGLE_MUTE" };
+  | { type: "SPEAKING_COMPLETE"; progress: ProgressSummary }
+  | { type: "TOGGLE_MUTE" }
+  | {
+      type: "HYDRATE";
+      mode: Mode | "Random";
+      difficulty: Difficulty;
+      prepSeconds: number;
+      speakSeconds: number;
+      seenIds: string[];
+      progress: ProgressSummary;
+    };
 
-function reducer(state: SessionState, action: Action): SessionState {
+/**
+ * Exported alongside the other module-level functions below so the
+ * persistence integration can be tested as pure functions — reducer
+ * transitions in, storage effects out — without rendering React at all.
+ */
+export function reducer(state: SessionState, action: Action): SessionState {
   switch (action.type) {
     case "SET_MODE":
       return { ...state, mode: action.mode };
@@ -72,6 +107,7 @@ function reducer(state: SessionState, action: Action): SessionState {
         ...state,
         screen: "topic",
         currentPrompt: action.prompt,
+        topicGeneratedAt: action.generatedAt,
         shownIds,
         lastPromptId: action.prompt.id,
       };
@@ -81,6 +117,7 @@ function reducer(state: SessionState, action: Action): SessionState {
         ...state,
         screen: "setup",
         currentPrompt: null,
+        topicGeneratedAt: null,
         speakingPhase: "running",
       };
     case "START_PREPARATION":
@@ -88,12 +125,87 @@ function reducer(state: SessionState, action: Action): SessionState {
     case "START_SPEAKING":
       return { ...state, screen: "speaking", speakingPhase: "running" };
     case "SPEAKING_COMPLETE":
-      return { ...state, speakingPhase: "complete" };
+      return { ...state, speakingPhase: "complete", progress: action.progress };
     case "TOGGLE_MUTE":
       return { ...state, muted: !state.muted };
+    case "HYDRATE":
+      return {
+        ...state,
+        mode: action.mode,
+        difficulty: action.difficulty,
+        prepSeconds: action.prepSeconds,
+        speakSeconds: action.speakSeconds,
+        shownIds: new Set([...state.shownIds, ...action.seenIds]),
+        progress: action.progress,
+      };
     default:
       return state;
   }
+}
+
+/** Builds the ProgressSummary shown on Setup and Session Complete from freshly-read persisted state. */
+export function computeProgress(
+  persisted: PersistenceState,
+  lastSessionWasNewDomain = false,
+): ProgressSummary {
+  const coverage = persistence.getDomainCoverage(persisted);
+  return {
+    totalSessions: persistence.getTotalSessions(persisted),
+    domainsExplored: coverage.exploredCount,
+    totalDomains: coverage.totalDomains,
+    lastSessionWasNewDomain,
+  };
+}
+
+/**
+ * The exact action the mount effect below dispatches, built from a
+ * freshly-read PersistenceState. Extracted so the hydration mapping
+ * itself — not just the reducer's handling of it — is directly
+ * testable without rendering the provider.
+ */
+export function buildHydrateAction(persisted: PersistenceState): Action {
+  return {
+    type: "HYDRATE",
+    mode: persisted.preferences.mode,
+    difficulty: persisted.preferences.difficulty,
+    prepSeconds: persisted.preferences.prepSeconds,
+    speakSeconds: persisted.preferences.speakSeconds,
+    seenIds: persistence.getAllSeenPromptIds(persisted),
+    progress: computeProgress(persisted),
+  };
+}
+
+export function persistPreferences(updates: Partial<StoredPreferences>) {
+  const current = persistence.readState();
+  const updated = persistence.updatePreferences(current, updates);
+  persistence.writeState(updated);
+}
+
+export function persistSeenPrompt(prompt: Prompt, difficulty: Difficulty) {
+  const current = persistence.readState();
+  const updated = persistence.markPromptSeen(current, prompt.mode, difficulty, prompt.id);
+  persistence.writeState(updated);
+}
+
+/** Records one completed session and returns the freshly-recomputed progress snapshot. */
+export function recordCompletedSession(
+  prompt: Prompt,
+  prepSeconds: number,
+  speakSeconds: number,
+  startedAt: number,
+): ProgressSummary {
+  const before = persistence.readState();
+  const wasNewDomain = !persistence.hasCompletedDomain(before, prompt.mode);
+  const after = persistence.addCompletedSession(before, {
+    promptId: prompt.id,
+    mode: prompt.mode,
+    difficulty: prompt.difficulty,
+    prepSeconds,
+    speakSeconds,
+    startedAt,
+  });
+  persistence.writeState(after);
+  return computeProgress(after, wasNewDomain);
 }
 
 interface SessionContextValue {
@@ -116,6 +228,16 @@ const SessionContext = createContext<SessionContextValue | null>(null);
 export function SessionStateProvider({ children }: { children: ReactNode }) {
   const [state, dispatch] = useReducer(reducer, initialState);
 
+  useEffect(() => {
+    // The static export renders this component once at build time (no
+    // localStorage there — readState() safely returns defaults) and
+    // again on the client during hydration. Reading persisted state in
+    // useReducer's own initializer would make those two renders
+    // disagree and produce a hydration mismatch, so hydration happens
+    // here instead: after mount, client-only, exactly once.
+    dispatch(buildHydrateAction(persistence.readState()));
+  }, []);
+
   const generateTopic = useCallback(() => {
     const prompt = selectPrompt(
       ALL_PROMPTS,
@@ -125,22 +247,53 @@ export function SessionStateProvider({ children }: { children: ReactNode }) {
       state.lastPromptId,
     );
     if (!prompt) return false;
-    dispatch({ type: "PROMPT_SELECTED", prompt });
+
+    const generatedAt = Date.now();
+    persistSeenPrompt(prompt, state.difficulty);
+    dispatch({ type: "PROMPT_SELECTED", prompt, generatedAt });
     return true;
   }, [state.mode, state.difficulty, state.shownIds, state.lastPromptId]);
 
   const value = useMemo<SessionContextValue>(
     () => ({
       state,
-      setMode: (mode) => dispatch({ type: "SET_MODE", mode }),
-      setDifficulty: (difficulty) => dispatch({ type: "SET_DIFFICULTY", difficulty }),
-      setPrepSeconds: (seconds) => dispatch({ type: "SET_PREP_SECONDS", seconds }),
-      setSpeakSeconds: (seconds) => dispatch({ type: "SET_SPEAK_SECONDS", seconds }),
+      setMode: (mode) => {
+        persistPreferences({ mode });
+        dispatch({ type: "SET_MODE", mode });
+      },
+      setDifficulty: (difficulty) => {
+        persistPreferences({ difficulty });
+        dispatch({ type: "SET_DIFFICULTY", difficulty });
+      },
+      setPrepSeconds: (seconds) => {
+        persistPreferences({ prepSeconds: seconds });
+        dispatch({ type: "SET_PREP_SECONDS", seconds });
+      },
+      setSpeakSeconds: (seconds) => {
+        persistPreferences({ speakSeconds: seconds });
+        dispatch({ type: "SET_SPEAK_SECONDS", seconds });
+      },
       generateTopic,
       goToSetup: () => dispatch({ type: "GO_TO_SETUP" }),
       startPreparation: () => dispatch({ type: "START_PREPARATION" }),
       startSpeaking: () => dispatch({ type: "START_SPEAKING" }),
-      finishSpeaking: () => dispatch({ type: "SPEAKING_COMPLETE" }),
+      finishSpeaking: () => {
+        // A session is only ever recorded here — reaching Session
+        // Complete, via either the timer or a manual "Finish Session"
+        // click, both of which call this function and nothing else
+        // does. Generating a topic and going back to Setup earlier
+        // never reaches this path, so it's never persisted as a session.
+        const progress =
+          state.currentPrompt && state.topicGeneratedAt !== null
+            ? recordCompletedSession(
+                state.currentPrompt,
+                state.prepSeconds,
+                state.speakSeconds,
+                state.topicGeneratedAt,
+              )
+            : state.progress;
+        dispatch({ type: "SPEAKING_COMPLETE", progress });
+      },
       toggleMute: () => dispatch({ type: "TOGGLE_MUTE" }),
     }),
     [state, generateTopic],

@@ -6,6 +6,7 @@ import { Button } from "@/components/ui/button";
 import { DiscussionPointList } from "@/components/topic/DiscussionPointList";
 import { cn } from "@/lib/utils";
 import { useSessionState } from "@/lib/session-context";
+import { formatMemoryContext } from "@/lib/format-progress";
 import { useCountdown } from "@/lib/use-countdown";
 import { useChimePlayer } from "./ChimePlayer";
 import { CountdownDisplay } from "./CountdownDisplay";
@@ -81,6 +82,10 @@ export function SpeakingScreen() {
               </div>
             )}
           </div>
+        )}
+
+        {prompt && (
+          <p className="text-sm text-muted">{formatMemoryContext(prompt, state.progress)}</p>
         )}
 
         <div className="flex flex-col gap-3 sm:flex-row sm:flex-wrap">
