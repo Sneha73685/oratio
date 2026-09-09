@@ -2,17 +2,26 @@
 
 import { useEffect, useRef, useState } from "react";
 
+import { cn } from "@/lib/utils";
 import { formatMMSS } from "@/lib/use-countdown";
 
 interface CountdownDisplayProps {
   remainingSeconds: number;
   totalSeconds: number;
+  /** Shown once the countdown reaches zero, as a brief visible acknowledgment that the phase ended. */
+  completeLabel?: string;
 }
 
-export function CountdownDisplay({ remainingSeconds, totalSeconds }: CountdownDisplayProps) {
+export function CountdownDisplay({
+  remainingSeconds,
+  totalSeconds,
+  completeLabel,
+}: CountdownDisplayProps) {
   const display = formatMMSS(remainingSeconds);
   const [announced, setAnnounced] = useState(display);
   const lastBucketRef = useRef<number | null>(null);
+  const isComplete = remainingSeconds === 0;
+  const [labelVisible, setLabelVisible] = useState(false);
 
   useEffect(() => {
     const bucket = Math.floor(remainingSeconds / 30);
@@ -22,6 +31,12 @@ export function CountdownDisplay({ remainingSeconds, totalSeconds }: CountdownDi
       setAnnounced(display);
     }
   }, [remainingSeconds, display]);
+
+  useEffect(() => {
+    if (!isComplete) return;
+    const id = requestAnimationFrame(() => setLabelVisible(true));
+    return () => cancelAnimationFrame(id);
+  }, [isComplete]);
 
   const progress = totalSeconds > 0 ? Math.max(0, Math.min(1, remainingSeconds / totalSeconds)) : 0;
 
@@ -39,6 +54,17 @@ export function CountdownDisplay({ remainingSeconds, totalSeconds }: CountdownDi
           style={{ width: `${progress * 100}%` }}
         />
       </div>
+      {completeLabel && isComplete && (
+        <p
+          aria-hidden="true"
+          className={cn(
+            "text-xs uppercase tracking-wide text-muted opacity-0 transition-opacity duration-300 ease-out motion-reduce:transition-none motion-reduce:opacity-100",
+            labelVisible && "opacity-100",
+          )}
+        >
+          {completeLabel}
+        </p>
+      )}
     </div>
   );
 }

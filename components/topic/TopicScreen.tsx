@@ -16,7 +16,7 @@ export function TopicScreen() {
         {state.mode} · {state.difficulty}
       </p>
 
-      <h1 className="text-3xl font-medium leading-snug">{prompt.title}</h1>
+      <h1 className="text-3xl font-medium leading-snug sm:text-4xl">{prompt.title}</h1>
 
       <DiscussionPointList points={prompt.points} />
 
