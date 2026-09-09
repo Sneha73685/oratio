@@ -39,7 +39,7 @@ export function CustomTimeInput({ value, onChange, min, max }: CustomTimeInputPr
         onChange={(e) => setText(e.target.value)}
         onBlur={handleBlur}
         aria-label="Custom duration in seconds"
-        className="w-28"
+        className="w-28 text-base"
       />
       <span className="text-sm text-muted">
         seconds ({min}–{max})

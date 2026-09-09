@@ -16,6 +16,9 @@ export const MODES: (Mode | "Random")[] = [
   "Random",
 ];
 
+/** The 12 core content domains, derived from MODES with the "Random" meta-option excluded. */
+export const DOMAINS: Mode[] = MODES.filter((mode): mode is Mode => mode !== "Random");
+
 export const DIFFICULTIES: Difficulty[] = ["Easy", "Medium", "Hard"];
 
 export interface DurationPreset {

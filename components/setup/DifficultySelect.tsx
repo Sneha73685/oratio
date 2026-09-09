@@ -12,19 +12,24 @@ interface DifficultySelectProps {
 
 export function DifficultySelect({ value, onChange }: DifficultySelectProps) {
   return (
-    <div>
-      <p className="mb-2 text-sm text-muted" id="difficulty-label">
+    <div className="flex items-center gap-3">
+      <p className="text-xs uppercase tracking-wide text-muted" id="difficulty-label">
         Difficulty
       </p>
-      <div role="group" aria-labelledby="difficulty-label" className="flex gap-2">
+      <div role="group" aria-labelledby="difficulty-label" className="flex gap-1">
         {DIFFICULTIES.map((difficulty) => (
           <Button
             key={difficulty}
             type="button"
-            variant="outline"
+            variant="ghost"
             aria-pressed={value === difficulty}
             onClick={() => onChange(difficulty)}
-            className={cn(value === difficulty ? "border-accent text-foreground" : "text-muted")}
+            className={cn(
+              "px-3 text-xs uppercase tracking-wide",
+              value === difficulty
+                ? "text-foreground underline decoration-accent underline-offset-4"
+                : "text-muted",
+            )}
           >
             {difficulty}
           </Button>

@@ -12,7 +12,7 @@ export function TopicScreen() {
 
   return (
     <div className="mx-auto flex w-full max-w-[640px] flex-col gap-10 px-6 py-16 sm:py-24">
-      <p className="text-sm uppercase tracking-wide text-muted">
+      <p className="text-xs uppercase tracking-wide text-muted">
         {state.mode} · {state.difficulty}
       </p>
 
