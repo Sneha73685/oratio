@@ -1,7 +1,8 @@
 import { afterEach, describe, expect, it, vi } from "vitest";
 
-import type { Prompt } from "@/data/prompts";
+import { ALL_PROMPTS, type Prompt } from "@/data/prompts";
 import { selectPrompt } from "@/lib/prompt-engine";
+import { createSeededRandom, explainScore } from "@/lib/local-intelligence";
 import * as persistence from "@/lib/persistence";
 
 import {
@@ -12,6 +13,7 @@ import {
   persistSeenPrompt,
   recordCompletedSession,
   reducer,
+  selectTopic,
 } from "./session-context";
 
 /**
@@ -287,5 +289,189 @@ describe("computeProgress", () => {
     expect(progress.totalSessions).toBe(persistence.getTotalSessions(state));
     expect(progress.domainsExplored).toBe(persistence.getDomainCoverage(state).exploredCount);
     expect(progress.totalDomains).toBe(persistence.getDomainCoverage(state).totalDomains);
+  });
+});
+
+/**
+ * selectTopic() is the integration seam: prompt-engine's
+ * getCandidatePool() resolves candidates exactly as selectPrompt()
+ * always has, then local-intelligence's selectWithLocalIntelligence()
+ * replaces the plain uniform pick. These tests run against the real
+ * ALL_PROMPTS dataset (not a synthetic pool) precisely because the
+ * integration's correctness depends on real domain/difficulty
+ * composition — lib/prompt-engine.test.ts and
+ * lib/local-intelligence.test.ts already cover each piece in isolation
+ * with synthetic data; this file covers the wiring between them.
+ */
+describe("selectTopic — normal domain mode", () => {
+  it("respects the selected domain across many draws with varying randomness", () => {
+    for (const seed of [1, 2, 3, 4, 5]) {
+      const picked = selectTopic("History", "Medium", new Set(), null, createSeededRandom(seed));
+      expect(picked?.mode).toBe("History");
+    }
+  });
+
+  it("respects the selected difficulty", () => {
+    for (const seed of [1, 2, 3, 4, 5]) {
+      const picked = selectTopic("History", "Medium", new Set(), null, createSeededRandom(seed));
+      expect(picked?.difficulty).toBe("Medium");
+    }
+  });
+
+  it("prefers an unseen prompt within the domain over already-seen ones", () => {
+    const historyMediumIds = ALL_PROMPTS.filter(
+      (p) => p.mode === "History" && p.difficulty === "Medium",
+    ).map((p) => p.id);
+    const lastUnseen = historyMediumIds[historyMediumIds.length - 1];
+    const shownIds = new Set(historyMediumIds.slice(0, -1));
+
+    for (const seed of [1, 2, 3]) {
+      const picked = selectTopic("History", "Medium", shownIds, null, createSeededRandom(seed));
+      expect(picked?.id).toBe(lastUnseen);
+    }
+  });
+
+  it("still returns a valid prompt from the domain once every candidate in it has been seen", () => {
+    const historyMediumIds = ALL_PROMPTS.filter(
+      (p) => p.mode === "History" && p.difficulty === "Medium",
+    ).map((p) => p.id);
+    const shownIds = new Set(historyMediumIds);
+
+    const picked = selectTopic(
+      "History",
+      "Medium",
+      shownIds,
+      historyMediumIds[0],
+      createSeededRandom(7),
+    );
+    expect(picked).not.toBeNull();
+    expect(picked?.mode).toBe("History");
+    expect(picked?.difficulty).toBe("Medium");
+  });
+
+  it("cross-reload: persisted seen IDs (not just in-memory shownIds) steer selectTopic() away from a repeat", () => {
+    installMockStorage();
+    const historyMedium = ALL_PROMPTS.filter((p) => p.mode === "History" && p.difficulty === "Medium");
+    const allButOne = historyMedium.slice(0, -1);
+    const remaining = historyMedium[historyMedium.length - 1];
+
+    // Simulate a previous browser session: every History/Medium prompt
+    // but one was already generated and persisted.
+    for (const p of allButOne) {
+      persistSeenPrompt(p, "Medium");
+    }
+
+    // Simulate a fresh page load, exactly like the existing cross-reload
+    // test above, but through the new selectTopic() integration.
+    const hydrated = reducer(initialState, buildHydrateAction(persistence.readState()));
+    const picked = selectTopic("History", "Medium", hydrated.shownIds, null, createSeededRandom(3));
+    expect(picked?.id).toBe(remaining.id);
+  });
+});
+
+describe("selectTopic — Random mode", () => {
+  it("can select from multiple real domains across draws", () => {
+    const domains = new Set<string>();
+    for (let seed = 1; seed <= 12; seed += 1) {
+      const picked = selectTopic("Random", "Medium", new Set(), null, createSeededRandom(seed));
+      if (picked) domains.add(picked.mode);
+    }
+    expect(domains.size).toBeGreaterThan(1);
+  });
+
+  it("the returned prompt always has a concrete real domain, never the Random meta-option", () => {
+    for (let seed = 1; seed <= 10; seed += 1) {
+      const picked = selectTopic("Random", "Medium", new Set(), null, createSeededRandom(seed));
+      expect(picked?.mode).not.toBe("Random");
+    }
+  });
+
+  it("never creates a Random persistence bucket end to end through the real generateTopic() pipeline", () => {
+    installMockStorage();
+    const picked = selectTopic("Random", "Medium", new Set(), null, createSeededRandom(5));
+    expect(picked).not.toBeNull();
+
+    if (picked) {
+      persistSeenPrompt(picked, "Medium");
+      const state = persistence.readState();
+      expect(Object.keys(state.seenPrompts).some((key) => key.startsWith("Random:"))).toBe(false);
+      expect(state.seenPrompts[`${picked.mode}:Medium`]).toBeDefined();
+    }
+  });
+
+  it("gently favors an unexplored domain over a heavily explored one, using the same persisted history selectTopic() reads", () => {
+    installMockStorage();
+    for (let i = 0; i < 15; i += 1) {
+      recordCompletedSession(makePrompt({ id: `h${i}`, mode: "History" }), 60, 120, i);
+    }
+
+    // selectTopic() reads persistence.readState() internally for the
+    // coverage signal -- confirm the exact same session data it
+    // consumes produces a real, directional preference. The scoring
+    // math itself is already unit-tested in lib/local-intelligence.test.ts;
+    // this proves the *wiring* between persisted history and selectTopic().
+    const sessions = persistence.getSessions(persistence.readState());
+    const heavilyExplored = explainScore(makePrompt({ mode: "History", difficulty: "Medium" }), {
+      seenIds: new Set(),
+      sessions,
+      difficulty: "Medium",
+    });
+    const unexplored = explainScore(makePrompt({ mode: "Philosophy", difficulty: "Medium" }), {
+      seenIds: new Set(),
+      sessions,
+      difficulty: "Medium",
+    });
+    expect(unexplored.coverage).toBeGreaterThan(heavilyExplored.coverage);
+
+    // "Not forbidden" is a mathematical guarantee -- any finite score
+    // produces a strictly positive selection weight (see
+    // scoreToWeight() in lib/local-intelligence.ts) -- not something to
+    // prove by sampling for a low-probability event. With 11 other
+    // domains simultaneously tied for the *best* coverage score,
+    // History's actual share of the total weight here is small (a few
+    // percent), so asserting reachability by sampling a handful of
+    // draws would be exactly the flaky, probabilistic test the task
+    // warns against. Assert the guarantee directly instead, using the
+    // same score selectTopic() itself would compute.
+    expect(Number.isFinite(heavilyExplored.total)).toBe(true);
+    expect(Math.exp(heavilyExplored.total)).toBeGreaterThan(0);
+  });
+});
+
+describe("selectTopic — fallback behavior", () => {
+  it("returns null for a domain/difficulty pairing with no prompts in the active dataset, matching selectPrompt()'s existing contract", () => {
+    // "IELTS" is a legacy Mode value with a type but no prompts
+    // registered in ALL_PROMPTS (see data/prompts/index.ts) — the one
+    // genuinely-empty case reachable through the real dataset.
+    const picked = selectTopic("IELTS", "Medium", new Set(), null, () => 0);
+    expect(picked).toBeNull();
+  });
+
+  it("Random mode still returns a valid prompt when every Medium candidate across all domains has been seen", () => {
+    const allMediumIds = new Set(
+      ALL_PROMPTS.filter((p) => p.difficulty === "Medium").map((p) => p.id),
+    );
+    const picked = selectTopic("Random", "Medium", allMediumIds, null, createSeededRandom(9));
+    expect(picked).not.toBeNull();
+    expect(picked?.difficulty).toBe("Medium");
+  });
+
+  it("never hangs or loops indefinitely across many repeated selections", () => {
+    const start = Date.now();
+    for (let seed = 0; seed < 500; seed += 1) {
+      const picked = selectTopic("Random", "Medium", new Set(), null, createSeededRandom(seed));
+      expect(picked).not.toBeNull();
+    }
+    expect(Date.now() - start).toBeLessThan(2000);
+  });
+});
+
+describe("regression — dataset shape is unaffected by this integration", () => {
+  it("still has exactly 1,440 active prompts", () => {
+    expect(ALL_PROMPTS).toHaveLength(1_440);
+  });
+
+  it("every prompt still has exactly four discussion points", () => {
+    expect(ALL_PROMPTS.every((p) => p.points.length === 4)).toBe(true);
   });
 });

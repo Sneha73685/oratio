@@ -12,7 +12,8 @@ import {
 
 import type { Difficulty, Mode, Prompt } from "@/data/prompts";
 import { ALL_PROMPTS } from "@/data/prompts";
-import { selectPrompt } from "@/lib/prompt-engine";
+import { getCandidatePool } from "@/lib/prompt-engine";
+import { selectWithLocalIntelligence } from "@/lib/local-intelligence";
 import { DEFAULT_PREP_SECONDS, DEFAULT_SPEAK_SECONDS, DOMAINS } from "@/lib/constants";
 import * as persistence from "@/lib/persistence";
 import type { PersistenceState, StoredPreferences } from "@/lib/persistence";
@@ -187,6 +188,34 @@ export function persistSeenPrompt(prompt: Prompt, difficulty: Difficulty) {
   persistence.writeState(updated);
 }
 
+/**
+ * Resolves the candidate pool via prompt-engine.ts's existing
+ * difficulty/domain/shownIds tiering (unchanged), then picks one via
+ * local intelligence's coverage + seen-prompt weighting in place of
+ * that tier's plain uniform random pick. `shownIds` is passed as both
+ * the tiering input *and* local intelligence's seenIds — the same
+ * hydrated-from-persistence set used everywhere else in this file, so
+ * there is no second, independent repeat-avoidance system anywhere.
+ * Returns null only when the underlying candidate pool is genuinely
+ * empty — the same contract selectPrompt() has always had.
+ */
+export function selectTopic(
+  mode: Mode | "Random",
+  difficulty: Difficulty,
+  shownIds: Set<string>,
+  lastPromptId: string | null,
+  /** Defaults to Math.random in production; tests inject a deterministic function. */
+  random?: () => number,
+): Prompt | null {
+  const candidates = getCandidatePool(ALL_PROMPTS, mode, difficulty, shownIds, lastPromptId);
+  return selectWithLocalIntelligence(candidates, {
+    seenIds: shownIds,
+    sessions: persistence.getSessions(persistence.readState()),
+    difficulty,
+    random,
+  });
+}
+
 /** Records one completed session and returns the freshly-recomputed progress snapshot. */
 export function recordCompletedSession(
   prompt: Prompt,
@@ -239,13 +268,7 @@ export function SessionStateProvider({ children }: { children: ReactNode }) {
   }, []);
 
   const generateTopic = useCallback(() => {
-    const prompt = selectPrompt(
-      ALL_PROMPTS,
-      state.mode,
-      state.difficulty,
-      state.shownIds,
-      state.lastPromptId,
-    );
+    const prompt = selectTopic(state.mode, state.difficulty, state.shownIds, state.lastPromptId);
     if (!prompt) return false;
 
     const generatedAt = Date.now();
