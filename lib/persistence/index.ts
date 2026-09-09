@@ -31,6 +31,7 @@ export {
 
 export {
   addCompletedSession,
+  clearSessions,
   getSessions,
   MAX_SESSIONS,
   pruneSessions,
@@ -53,6 +54,7 @@ export {
   getTotalSessions,
   getTotalSpeakingSeconds,
   getUniquePromptsCompleted,
+  getUnexploredDomains,
   hasCompletedDomain,
   hasSeenPrompt,
   type DomainCoverage,

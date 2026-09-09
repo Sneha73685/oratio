@@ -6,7 +6,10 @@ import { createSeededRandom, explainScore } from "@/lib/local-intelligence";
 import * as persistence from "@/lib/persistence";
 
 import {
+  buildHistorySnapshot,
   buildHydrateAction,
+  clearAllLocalData,
+  clearSessionHistory,
   computeProgress,
   initialState,
   persistPreferences,
@@ -473,5 +476,204 @@ describe("regression — dataset shape is unaffected by this integration", () =>
 
   it("every prompt still has exactly four discussion points", () => {
     expect(ALL_PROMPTS.every((p) => p.points.length === 4)).toBe(true);
+  });
+});
+
+describe("reducer — GO_TO_HISTORY", () => {
+  it("switches the screen to history and leaves everything else untouched", () => {
+    const withPrefs = { ...initialState, mode: "History" as const, difficulty: "Hard" as const };
+    const result = reducer(withPrefs, { type: "GO_TO_HISTORY" });
+    expect(result.screen).toBe("history");
+    expect(result.mode).toBe("History");
+    expect(result.difficulty).toBe("Hard");
+  });
+});
+
+describe("reducer — Back to Setup from History", () => {
+  it("GO_TO_SETUP (the same action every other screen already uses) returns from history to setup", () => {
+    const onHistory = { ...initialState, screen: "history" as const };
+    const result = reducer(onHistory, { type: "GO_TO_SETUP" });
+    expect(result.screen).toBe("setup");
+  });
+});
+
+describe("buildHistorySnapshot", () => {
+  it("empty state: zeroed summary, no recent sessions, every domain unexplored", () => {
+    const snapshot = buildHistorySnapshot(persistence.createDefaultState());
+    expect(snapshot.totalSessions).toBe(0);
+    expect(snapshot.domainsExplored).toBe(0);
+    expect(snapshot.totalDomains).toBe(12);
+    expect(snapshot.recentSessions).toEqual([]);
+    expect(snapshot.unexploredDomains).toHaveLength(12);
+  });
+
+  it("caps recent sessions at 5, newest first", () => {
+    let state = persistence.createDefaultState();
+    for (let i = 0; i < 8; i += 1) {
+      state = persistence.addCompletedSession(state, {
+        promptId: `p${i}`,
+        mode: "History",
+        difficulty: "Medium",
+        prepSeconds: 60,
+        speakSeconds: 120,
+        startedAt: i,
+        completedAt: i,
+      });
+    }
+    const snapshot = buildHistorySnapshot(state);
+    expect(snapshot.recentSessions).toHaveLength(5);
+    expect(snapshot.recentSessions.map((s) => s.promptId)).toEqual(["p7", "p6", "p5", "p4", "p3"]);
+  });
+
+  it("resolves a recent session's title against ALL_PROMPTS by promptId", () => {
+    const realPrompt = ALL_PROMPTS[0];
+    const state = persistence.addCompletedSession(persistence.createDefaultState(), {
+      promptId: realPrompt.id,
+      mode: realPrompt.mode,
+      difficulty: realPrompt.difficulty,
+      prepSeconds: 60,
+      speakSeconds: 120,
+      startedAt: 1_000,
+      completedAt: 2_000,
+    });
+    const snapshot = buildHistorySnapshot(state);
+    expect(snapshot.recentSessions[0].title).toBe(realPrompt.title);
+  });
+
+  it("falls back to a null title (never a crash) for a promptId that no longer resolves", () => {
+    const state = persistence.addCompletedSession(persistence.createDefaultState(), {
+      promptId: "does-not-exist-in-all-prompts",
+      mode: "History",
+      difficulty: "Medium",
+      prepSeconds: 60,
+      speakSeconds: 120,
+      startedAt: 1_000,
+      completedAt: 2_000,
+    });
+    const snapshot = buildHistorySnapshot(state);
+    expect(snapshot.recentSessions[0].title).toBeNull();
+    expect(snapshot.recentSessions[0].mode).toBe("History");
+    expect(snapshot.recentSessions[0].difficulty).toBe("Medium");
+  });
+
+  it("lists unexplored domains and excludes explored ones", () => {
+    const state = persistence.addCompletedSession(persistence.createDefaultState(), {
+      promptId: "p1",
+      mode: "Philosophy",
+      difficulty: "Medium",
+      prepSeconds: 60,
+      speakSeconds: 120,
+      startedAt: 1_000,
+      completedAt: 2_000,
+    });
+    const snapshot = buildHistorySnapshot(state);
+    expect(snapshot.unexploredDomains).not.toContain("Philosophy");
+    expect(snapshot.unexploredDomains).toHaveLength(11);
+  });
+
+  it("reports an empty unexplored list once every domain has a completed session", () => {
+    let state = persistence.createDefaultState();
+    const domains = persistence.getUnexploredDomains(state);
+    for (const domain of domains) {
+      state = persistence.addCompletedSession(state, {
+        promptId: `p-${domain}`,
+        mode: domain,
+        difficulty: "Medium",
+        prepSeconds: 60,
+        speakSeconds: 120,
+        startedAt: 1_000,
+        completedAt: 2_000,
+      });
+    }
+    expect(buildHistorySnapshot(state).unexploredDomains).toEqual([]);
+  });
+});
+
+describe("clearSessionHistory", () => {
+  it("removes sessions but preserves preferences and seen-prompt memory", () => {
+    installMockStorage();
+    persistPreferences({ mode: "History", difficulty: "Hard" });
+    const prompt = makePrompt({ id: "history-hard-001", mode: "History", difficulty: "Hard" });
+    persistSeenPrompt(prompt, "Hard");
+    recordCompletedSession(prompt, 60, 120, Date.now());
+
+    expect(persistence.getTotalSessions(persistence.readState())).toBe(1);
+
+    const progress = clearSessionHistory();
+
+    const state = persistence.readState();
+    expect(state.sessions).toEqual([]);
+    expect(progress.totalSessions).toBe(0);
+    expect(progress.domainsExplored).toBe(0);
+    // preferences untouched
+    expect(state.preferences.mode).toBe("History");
+    expect(state.preferences.difficulty).toBe("Hard");
+    // seen-prompt memory untouched
+    expect(persistence.getSeenPromptIds(state, "History", "Hard")).toContain("history-hard-001");
+  });
+});
+
+describe("clearAllLocalData", () => {
+  it("resets preferences, sessions, and seen-prompt memory to defaults", () => {
+    installMockStorage();
+    persistPreferences({ mode: "History", difficulty: "Hard", prepSeconds: 90, speakSeconds: 180 });
+    const prompt = makePrompt({ id: "history-hard-001", mode: "History", difficulty: "Hard" });
+    persistSeenPrompt(prompt, "Hard");
+    recordCompletedSession(prompt, 90, 180, Date.now());
+
+    const progress = clearAllLocalData();
+
+    const state = persistence.readState();
+    expect(state.preferences).toEqual(persistence.createDefaultState().preferences);
+    expect(state.sessions).toEqual([]);
+    expect(state.seenPrompts).toEqual({});
+    expect(progress.totalSessions).toBe(0);
+    expect(progress.domainsExplored).toBe(0);
+  });
+});
+
+describe("reducer — SESSIONS_CLEARED / ALL_DATA_CLEARED", () => {
+  it("SESSIONS_CLEARED updates progress and leaves the rest of state untouched", () => {
+    const before = { ...initialState, screen: "history" as const, mode: "History" as const };
+    const progress = { totalSessions: 0, domainsExplored: 0, totalDomains: 12, lastSessionWasNewDomain: false };
+    const result = reducer(before, { type: "SESSIONS_CLEARED", progress });
+    expect(result.progress).toBe(progress);
+    expect(result.screen).toBe("history");
+    expect(result.mode).toBe("History");
+  });
+
+  it("ALL_DATA_CLEARED resets to defaults and returns to Setup", () => {
+    const before = {
+      ...initialState,
+      screen: "history" as const,
+      mode: "History" as const,
+      difficulty: "Hard" as const,
+      shownIds: new Set(["some-id"]),
+    };
+    const progress = { totalSessions: 0, domainsExplored: 0, totalDomains: 12, lastSessionWasNewDomain: false };
+    const result = reducer(before, { type: "ALL_DATA_CLEARED", progress });
+    expect(result.screen).toBe("setup");
+    expect(result.mode).toBe("General");
+    expect(result.difficulty).toBe("Medium");
+    expect(result.shownIds.size).toBe(0);
+    expect(result.progress).toBe(progress);
+  });
+});
+
+describe("History — data survives a simulated reload", () => {
+  it("a completed session recorded before reload is present in the History snapshot after it", () => {
+    installMockStorage();
+    const prompt = makePrompt({ id: "philosophy-medium-042" });
+    recordCompletedSession(prompt, 60, 120, Date.now());
+
+    // Simulate a fresh page load: hydrate from persistence exactly as
+    // SessionStateProvider's mount effect does, then build a History
+    // snapshot the same way HistoryScreen would.
+    const hydrated = reducer(initialState, buildHydrateAction(persistence.readState()));
+    const snapshot = buildHistorySnapshot(persistence.readState());
+
+    expect(hydrated.progress.totalSessions).toBe(1);
+    expect(snapshot.recentSessions).toHaveLength(1);
+    expect(snapshot.recentSessions[0].promptId).toBe("philosophy-medium-042");
   });
 });

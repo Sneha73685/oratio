@@ -1,5 +1,7 @@
 import { describe, expect, it } from "vitest";
 
+import { DOMAINS } from "@/lib/constants";
+
 import {
   getDifficultyDistribution,
   getDomainCoverage,
@@ -7,6 +9,7 @@ import {
   getTotalSessions,
   getTotalSpeakingSeconds,
   getUniquePromptsCompleted,
+  getUnexploredDomains,
   hasCompletedDomain,
   hasSeenPrompt,
 } from "./derive";
@@ -48,6 +51,29 @@ describe("derived metrics — empty state", () => {
     expect(getRecentSessions(empty)).toEqual([]);
     expect(hasCompletedDomain(empty, "Philosophy")).toBe(false);
     expect(hasSeenPrompt(empty, "Philosophy", "Medium", "p1")).toBe(false);
+    expect(getUnexploredDomains(empty)).toEqual(DOMAINS);
+  });
+});
+
+describe("getUnexploredDomains", () => {
+  it("excludes only domains with at least one completed session", () => {
+    const state = stateWith([session({ mode: "Philosophy" }), session({ mode: "History" })]);
+    const unexplored = getUnexploredDomains(state);
+    expect(unexplored).not.toContain("Philosophy");
+    expect(unexplored).not.toContain("History");
+    expect(unexplored).toHaveLength(10);
+  });
+
+  it("preserves the canonical DOMAINS ordering", () => {
+    const state = stateWith([session({ mode: "Future & Speculation" })]);
+    const unexplored = getUnexploredDomains(state);
+    const expected = DOMAINS.filter((d) => d !== "Future & Speculation");
+    expect(unexplored).toEqual(expected);
+  });
+
+  it("returns an empty array once every domain has been explored", () => {
+    const state = stateWith(DOMAINS.map((mode) => session({ mode })));
+    expect(getUnexploredDomains(state)).toEqual([]);
   });
 });
 

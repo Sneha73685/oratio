@@ -56,6 +56,12 @@ export function hasCompletedDomain(state: PersistenceState, mode: Mode): boolean
   return state.sessions.some((session) => session.mode === mode);
 }
 
+/** Domains with zero completed sessions, in the canonical DOMAINS order. */
+export function getUnexploredDomains(state: PersistenceState): Mode[] {
+  const explored = new Set(state.sessions.map((session) => session.mode));
+  return DOMAINS.filter((domain) => !explored.has(domain));
+}
+
 /** Delegates to seenPrompts.ts's canonical bucket lookup rather than re-reading state.seenPrompts directly. */
 export function hasSeenPrompt(
   state: PersistenceState,

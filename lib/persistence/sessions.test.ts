@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest";
 
 import type { SessionRecord } from "./types";
-import { addCompletedSession, getSessions, MAX_SESSIONS, pruneSessions } from "./sessions";
+import { addCompletedSession, clearSessions, getSessions, MAX_SESSIONS, pruneSessions } from "./sessions";
 import { createDefaultState } from "./schema";
 
 function makeSession(overrides: Partial<SessionRecord> = {}): SessionRecord {
@@ -123,6 +123,29 @@ describe("addCompletedSession", () => {
       completedAt: 2_000,
     });
     expect(result.sessions).toEqual([]);
+  });
+});
+
+describe("clearSessions", () => {
+  it("empties the sessions array", () => {
+    const state = { ...createDefaultState(), sessions: [makeSession(), makeSession({ id: "s2" })] };
+    expect(clearSessions(state).sessions).toEqual([]);
+  });
+
+  it("preserves preferences and seenPrompts untouched", () => {
+    const state = {
+      ...createDefaultState(),
+      sessions: [makeSession()],
+      preferences: { mode: "History" as const, difficulty: "Hard" as const, prepSeconds: 90, speakSeconds: 180 },
+      seenPrompts: { "History:Hard": [{ id: "history-hard-001", seenAt: 1_000 }] },
+    };
+    const result = clearSessions(state);
+    expect(result.preferences).toEqual(state.preferences);
+    expect(result.seenPrompts).toEqual(state.seenPrompts);
+  });
+
+  it("is a no-op on an already-empty session list", () => {
+    expect(clearSessions(createDefaultState()).sessions).toEqual([]);
   });
 });
 

@@ -6,6 +6,7 @@ import { SetupScreen } from "@/components/setup/SetupScreen";
 import { TopicScreen } from "@/components/topic/TopicScreen";
 import { PreparingScreen } from "@/components/timer/PreparingScreen";
 import { SpeakingScreen } from "@/components/timer/SpeakingScreen";
+import { HistoryScreen } from "@/components/history/HistoryScreen";
 
 function ActiveScreen() {
   const { state } = useSessionState();
@@ -19,6 +20,8 @@ function ActiveScreen() {
       return <PreparingScreen />;
     case "speaking":
       return <SpeakingScreen />;
+    case "history":
+      return <HistoryScreen />;
     default:
       return null;
   }

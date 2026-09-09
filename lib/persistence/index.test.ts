@@ -19,6 +19,7 @@ describe("public persistence API", () => {
     expect(typeof persistence.setSpeakSeconds).toBe("function");
     expect(typeof persistence.getSessions).toBe("function");
     expect(typeof persistence.addCompletedSession).toBe("function");
+    expect(typeof persistence.clearSessions).toBe("function");
     expect(typeof persistence.pruneSessions).toBe("function");
     expect(typeof persistence.getSeenPromptIds).toBe("function");
     expect(typeof persistence.getAllSeenPromptIds).toBe("function");
@@ -31,6 +32,7 @@ describe("public persistence API", () => {
     expect(typeof persistence.getDomainCoverage).toBe("function");
     expect(typeof persistence.getDifficultyDistribution).toBe("function");
     expect(typeof persistence.getRecentSessions).toBe("function");
+    expect(typeof persistence.getUnexploredDomains).toBe("function");
     expect(typeof persistence.hasCompletedDomain).toBe("function");
     expect(typeof persistence.hasSeenPrompt).toBe("function");
     expect(persistence.MAX_SESSIONS).toBe(500);

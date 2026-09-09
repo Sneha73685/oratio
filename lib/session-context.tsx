@@ -17,8 +17,9 @@ import { selectWithLocalIntelligence } from "@/lib/local-intelligence";
 import { DEFAULT_PREP_SECONDS, DEFAULT_SPEAK_SECONDS, DOMAINS } from "@/lib/constants";
 import * as persistence from "@/lib/persistence";
 import type { PersistenceState, StoredPreferences } from "@/lib/persistence";
+import { resolveRecentSessions, type RecentSessionView } from "@/lib/history";
 
-export type ScreenState = "setup" | "topic" | "preparing" | "speaking";
+export type ScreenState = "setup" | "topic" | "preparing" | "speaking" | "history";
 export type SpeakingPhase = "running" | "complete";
 
 export interface ProgressSummary {
@@ -27,6 +28,19 @@ export interface ProgressSummary {
   totalDomains: number;
   /** Only meaningful right after SPEAKING_COMPLETE — whether that session's domain was new. */
   lastSessionWasNewDomain: boolean;
+}
+
+/**
+ * Read-only snapshot for the History screen — built fresh from
+ * persisted state whenever getHistorySnapshot() is called, never kept
+ * as live reducer state. See buildHistorySnapshot() below.
+ */
+export interface HistorySnapshot {
+  totalSessions: number;
+  domainsExplored: number;
+  totalDomains: number;
+  recentSessions: RecentSessionView[];
+  unexploredDomains: Mode[];
 }
 
 export interface SessionState {
@@ -72,10 +86,13 @@ export type Action =
   | { type: "SET_SPEAK_SECONDS"; seconds: number }
   | { type: "PROMPT_SELECTED"; prompt: Prompt; generatedAt: number }
   | { type: "GO_TO_SETUP" }
+  | { type: "GO_TO_HISTORY" }
   | { type: "START_PREPARATION" }
   | { type: "START_SPEAKING" }
   | { type: "SPEAKING_COMPLETE"; progress: ProgressSummary }
   | { type: "TOGGLE_MUTE" }
+  | { type: "SESSIONS_CLEARED"; progress: ProgressSummary }
+  | { type: "ALL_DATA_CLEARED"; progress: ProgressSummary }
   | {
       type: "HYDRATE";
       mode: Mode | "Random";
@@ -121,6 +138,8 @@ export function reducer(state: SessionState, action: Action): SessionState {
         topicGeneratedAt: null,
         speakingPhase: "running",
       };
+    case "GO_TO_HISTORY":
+      return { ...state, screen: "history" };
     case "START_PREPARATION":
       return { ...state, screen: "preparing" };
     case "START_SPEAKING":
@@ -129,6 +148,18 @@ export function reducer(state: SessionState, action: Action): SessionState {
       return { ...state, speakingPhase: "complete", progress: action.progress };
     case "TOGGLE_MUTE":
       return { ...state, muted: !state.muted };
+    case "SESSIONS_CLEARED":
+      return { ...state, progress: action.progress };
+    case "ALL_DATA_CLEARED":
+      // A full reset: back to Setup with default preferences, an empty
+      // shownIds set, and zeroed progress — mirrors initialState exactly,
+      // with a fresh Set instance rather than reusing the module-level
+      // initialState.shownIds reference.
+      return {
+        ...initialState,
+        shownIds: new Set(),
+        progress: action.progress,
+      };
     case "HYDRATE":
       return {
         ...state,
@@ -237,6 +268,43 @@ export function recordCompletedSession(
   return computeProgress(after, wasNewDomain);
 }
 
+/**
+ * Builds the History screen's data fresh from persisted state. Not
+ * cached and not mirrored into reducer state — see the History screen
+ * for why a live-copied SessionRecord[] in SessionState isn't needed:
+ * every dispatch already produces a new `state` reference, which
+ * re-renders context consumers and lets a fresh call happen naturally.
+ */
+export function buildHistorySnapshot(persisted: PersistenceState): HistorySnapshot {
+  const coverage = persistence.getDomainCoverage(persisted);
+  return {
+    totalSessions: persistence.getTotalSessions(persisted),
+    domainsExplored: coverage.exploredCount,
+    totalDomains: coverage.totalDomains,
+    recentSessions: resolveRecentSessions(persistence.getRecentSessions(persisted, 5), ALL_PROMPTS),
+    unexploredDomains: persistence.getUnexploredDomains(persisted),
+  };
+}
+
+/**
+ * Clears completed-session history only. Preferences and seen-prompt
+ * memory are untouched — this is a distinct, deliberately narrower
+ * action from clearAllLocalData() below.
+ */
+export function clearSessionHistory(): ProgressSummary {
+  const current = persistence.readState();
+  const updated = persistence.clearSessions(current);
+  persistence.writeState(updated);
+  return computeProgress(updated);
+}
+
+/** The full local-data reset: preferences, session history, and seen-prompt memory all return to defaults. */
+export function clearAllLocalData(): ProgressSummary {
+  const defaults = persistence.createDefaultState();
+  persistence.writeState(defaults);
+  return computeProgress(defaults);
+}
+
 interface SessionContextValue {
   state: SessionState;
   setMode: (mode: Mode | "Random") => void;
@@ -246,10 +314,15 @@ interface SessionContextValue {
   /** Runs the prompt-selection algorithm; returns false (no state change) if the pool is empty. */
   generateTopic: () => boolean;
   goToSetup: () => void;
+  goToHistory: () => void;
   startPreparation: () => void;
   startSpeaking: () => void;
   finishSpeaking: () => void;
   toggleMute: () => void;
+  /** Fresh, on-demand read of persisted history data — never cached, never stored in the reducer. */
+  getHistorySnapshot: () => HistorySnapshot;
+  clearSessionHistory: () => void;
+  clearAllLocalData: () => void;
 }
 
 const SessionContext = createContext<SessionContextValue | null>(null);
@@ -298,6 +371,7 @@ export function SessionStateProvider({ children }: { children: ReactNode }) {
       },
       generateTopic,
       goToSetup: () => dispatch({ type: "GO_TO_SETUP" }),
+      goToHistory: () => dispatch({ type: "GO_TO_HISTORY" }),
       startPreparation: () => dispatch({ type: "START_PREPARATION" }),
       startSpeaking: () => dispatch({ type: "START_SPEAKING" }),
       finishSpeaking: () => {
@@ -318,6 +392,15 @@ export function SessionStateProvider({ children }: { children: ReactNode }) {
         dispatch({ type: "SPEAKING_COMPLETE", progress });
       },
       toggleMute: () => dispatch({ type: "TOGGLE_MUTE" }),
+      getHistorySnapshot: () => buildHistorySnapshot(persistence.readState()),
+      clearSessionHistory: () => {
+        const progress = clearSessionHistory();
+        dispatch({ type: "SESSIONS_CLEARED", progress });
+      },
+      clearAllLocalData: () => {
+        const progress = clearAllLocalData();
+        dispatch({ type: "ALL_DATA_CLEARED", progress });
+      },
     }),
     [state, generateTopic],
   );

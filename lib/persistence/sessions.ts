@@ -64,3 +64,8 @@ export function addCompletedSession(
   const sessions = pruneSessions([record, ...state.sessions]);
   return parsePersistedState({ ...state, sessions });
 }
+
+/** Removes all session history. Preferences and seenPrompts are untouched. */
+export function clearSessions(state: PersistenceState): PersistenceState {
+  return parsePersistedState({ ...state, sessions: [] });
+}

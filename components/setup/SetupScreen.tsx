@@ -25,8 +25,15 @@ function formatSeconds(seconds: number): string {
 }
 
 export function SetupScreen() {
-  const { state, setMode, setDifficulty, setPrepSeconds, setSpeakSeconds, generateTopic } =
-    useSessionState();
+  const {
+    state,
+    setMode,
+    setDifficulty,
+    setPrepSeconds,
+    setSpeakSeconds,
+    generateTopic,
+    goToHistory,
+  } = useSessionState();
   const [error, setError] = useState<string | null>(null);
   const [showTiming, setShowTiming] = useState(false);
 
@@ -62,7 +69,13 @@ export function SetupScreen() {
           </button>
           .
         </p>
-        <p className="text-sm text-muted">{formatMemorySignal(state.progress)}</p>
+        <button
+          type="button"
+          onClick={goToHistory}
+          className="inline-flex min-h-[44px] w-fit items-center rounded-sm text-sm text-muted underline underline-offset-4 hover:text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
+        >
+          {formatMemorySignal(state.progress)}
+        </button>
       </header>
 
       <DomainIndex domains={DOMAINS} value={state.mode} onChange={setMode} />
