@@ -165,9 +165,12 @@ describe("getMostPracticedDomain", () => {
     expect(getMostPracticedDomain(state)).toBe("History");
   });
 
-  it("breaks a tie deterministically using the canonical DOMAINS order", () => {
-    // Philosophy precedes History in DOMAINS (see lib/constants.ts) —
-    // both tied at 2 sessions, Philosophy must win every time.
+  it("returns null on a two-way tie for the max, rather than picking a canonical-order winner", () => {
+    // Philosophy precedes History in DOMAINS (see lib/constants.ts), but a
+    // tie must never resolve to a "winner" here — that would assert a
+    // distinction the data doesn't actually support (see live QA finding:
+    // four sessions across four different domains must never render
+    // "Most practiced · <any one of them>").
     const state = stateWith([
       session({ mode: "History" }),
       session({ mode: "History" }),
@@ -175,6 +178,26 @@ describe("getMostPracticedDomain", () => {
       session({ mode: "Philosophy" }),
     ]);
     expect(DOMAINS.indexOf("Philosophy")).toBeLessThan(DOMAINS.indexOf("History"));
+    expect(getMostPracticedDomain(state)).toBeNull();
+  });
+
+  it("returns null on a three-way tie at 1 session each (the exact live-QA scenario, generalized)", () => {
+    const state = stateWith([
+      session({ mode: "Philosophy" }),
+      session({ mode: "History" }),
+      session({ mode: "Society & Culture" }),
+    ]);
+    expect(getMostPracticedDomain(state)).toBeNull();
+  });
+
+  it("still returns a unique leader when one domain strictly exceeds a tie among the others", () => {
+    // Philosophy 4, History 2, Science & Technology 1 -> Philosophy.
+    const state = stateWith([
+      ...Array.from({ length: 4 }, () => session({ mode: "Philosophy" })),
+      session({ mode: "History" }),
+      session({ mode: "History" }),
+      session({ mode: "Science & Technology" }),
+    ]);
     expect(getMostPracticedDomain(state)).toBe("Philosophy");
   });
 });

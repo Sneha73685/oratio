@@ -63,12 +63,14 @@ export function getUnexploredDomains(state: PersistenceState): Mode[] {
 }
 
 /**
- * The domain with the most completed sessions, or null when there's no
- * history at all (every domain is tied at zero, which isn't a
- * meaningful "most practiced" fact). A tie among domains that do have
- * history is broken deterministically by the canonical DOMAINS order —
- * the same convention getUnexploredDomains() already uses — rather
- * than left arbitrary.
+ * The domain with strictly more completed sessions than every other
+ * domain, or null when there is no such unique leader: empty history
+ * (every domain tied at zero), or two or more domains tied for the
+ * highest count. A deterministic tie-break (e.g. canonical DOMAINS
+ * order) is appropriate for internal bookkeeping but not here — this
+ * value feeds a user-facing "Most practiced" claim, and picking an
+ * arbitrary winner out of a genuine tie would assert a distinction the
+ * data doesn't actually support.
  */
 export function getMostPracticedDomain(state: PersistenceState): Mode | null {
   if (state.sessions.length === 0) return null;
@@ -83,7 +85,8 @@ export function getMostPracticedDomain(state: PersistenceState): Mode | null {
   const maxCount = Math.max(...counts.values());
   if (maxCount === 0) return null;
 
-  return DOMAINS.find((domain) => counts.get(domain) === maxCount) ?? null;
+  const leaders = DOMAINS.filter((domain) => counts.get(domain) === maxCount);
+  return leaders.length === 1 ? leaders[0] : null;
 }
 
 /** Delegates to seenPrompts.ts's canonical bucket lookup rather than re-reading state.seenPrompts directly. */

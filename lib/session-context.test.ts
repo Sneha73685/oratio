@@ -558,6 +558,40 @@ describe("selectTopicWithReason — reason reaches the real pipeline", () => {
   });
 });
 
+describe("PROMPT_SELECTED — state.mode vs. currentPrompt.mode independence", () => {
+  it("does not overwrite state.mode with the resolved prompt's domain — Random stays Random", () => {
+    // TopicScreen's metadata line reads currentPrompt.mode (the resolved
+    // domain) for display, while generateTopic()'s next draw and Setup's
+    // "surprise me" toggle both still read state.mode (the user's
+    // selection setting). This is the invariant that separation depends
+    // on: PROMPT_SELECTED must never mutate state.mode to match whatever
+    // domain the draw actually resolved to.
+    const randomState = { ...initialState, mode: "Random" as const };
+    const resolvedPrompt = makePrompt({ id: "resolved-1", mode: "Science & Technology" });
+    const next = reducer(randomState, {
+      type: "PROMPT_SELECTED",
+      prompt: resolvedPrompt,
+      generatedAt: 1_000,
+      selectionReason: { kind: "new-domain" },
+    });
+    expect(next.mode).toBe("Random");
+    expect(next.currentPrompt?.mode).toBe("Science & Technology");
+  });
+
+  it("leaves state.mode untouched for an explicit-domain selection too", () => {
+    const historyState = { ...initialState, mode: "History" as const };
+    const prompt = makePrompt({ id: "h1", mode: "History" });
+    const next = reducer(historyState, {
+      type: "PROMPT_SELECTED",
+      prompt,
+      generatedAt: 1_000,
+      selectionReason: null,
+    });
+    expect(next.mode).toBe("History");
+    expect(next.currentPrompt?.mode).toBe("History");
+  });
+});
+
 describe("generateTopic — selection reason wiring", () => {
   it("PROMPT_SELECTED carries the reason into state.currentSelectionReason", () => {
     const prompt = makePrompt({ id: "phil-1", mode: "Philosophy" });
