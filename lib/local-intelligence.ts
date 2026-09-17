@@ -17,10 +17,10 @@ import type { SessionRecord } from "@/lib/persistence/types";
  * fallback chain in selectPrompt() stays the authoritative repeat
  * avoidance; this module only complements it.
  *
- * This module is not wired into the live app yet. It consumes plain
- * data (Prompt[], a seen-id set, a session-record list, a difficulty)
- * and returns plain data — no React, no localStorage, no UI, no
- * network. See the file's test suite for how a future caller would use it.
+ * This module consumes plain data (Prompt[], a seen-id set, a
+ * session-record list, a difficulty) and returns plain data — no React,
+ * no localStorage, no UI, no network. lib/session-context.tsx's
+ * selectTopic()/selectTopicWithReason() are the live callers.
  */
 
 /** How strongly an unexplored/heavily-explored domain nudges selection, in either direction. */
@@ -154,6 +154,22 @@ export function weightedSelect<T>(
   return items[items.length - 1]; // floating-point rounding safety net
 }
 
+/** Shared by selectWithLocalIntelligence() and selectWithReason() so both draw from the exact same pool/domain-count numbers. */
+function resolveSelectionPool(
+  candidates: readonly Prompt[],
+  context: LocalIntelligenceContext,
+): {
+  pool: Prompt[];
+  domainCounts: ReadonlyMap<Mode, number>;
+  maxDomainCount: number;
+} {
+  const pool = candidates.filter((candidate) => candidate.difficulty === context.difficulty);
+  const domains = context.domains ?? DOMAINS;
+  const domainCounts = countSessionsByDomain(context.sessions, domains);
+  const maxDomainCount = Math.max(0, ...domainCounts.values());
+  return { pool, domainCounts, maxDomainCount };
+}
+
 /**
  * The main entry point: scores every candidate that matches
  * `context.difficulty` and weighted-randomly picks one. Candidates of
@@ -167,12 +183,8 @@ export function selectWithLocalIntelligence(
   candidates: readonly Prompt[],
   context: LocalIntelligenceContext,
 ): Prompt | null {
-  const pool = candidates.filter((candidate) => candidate.difficulty === context.difficulty);
+  const { pool, domainCounts, maxDomainCount } = resolveSelectionPool(candidates, context);
   if (pool.length === 0) return null;
-
-  const domains = context.domains ?? DOMAINS;
-  const domainCounts = countSessionsByDomain(context.sessions, domains);
-  const maxDomainCount = Math.max(0, ...domainCounts.values());
 
   const weights = pool.map(
     (candidate) => scoreToWeight(
@@ -181,6 +193,95 @@ export function selectWithLocalIntelligence(
   );
 
   return weightedSelect(pool, weights, context.random ?? Math.random);
+}
+
+/**
+ * A factual, non-evaluative reason the winning candidate can honestly
+ * be attributed, for Practice Context V1 (see TopicScreen). Every
+ * variant maps to a fact the scoring above already computed for this
+ * exact draw — never a number, never a claim about the person.
+ *
+ * There is deliberately no "unseen" variant: getCandidatePool()'s own
+ * "prefer unseen" tiering means the pool this module ever actually
+ * scores is always either entirely unseen (while any unseen prompt
+ * remains) or entirely seen (once that tier is exhausted) — never a
+ * genuine mix. An "unseen" reason derived from that pool would never
+ * be reachable through real application usage, so it isn't part of the
+ * user-facing vocabulary. (See local-intelligence.test.ts and
+ * session-context.test.ts for the coverage that led here — this isn't
+ * a gap, it's a decision.)
+ *
+ * Priority when both are true: new-domain, then less-practiced — the
+ * rarer/stronger fact wins rather than concatenating both into a mini
+ * dashboard line.
+ */
+export type SelectionReason = { kind: "new-domain" } | { kind: "less-practiced" };
+
+export interface SelectionResult {
+  prompt: Prompt | null;
+  selectionReason: SelectionReason | null;
+}
+
+/**
+ * Derives a reason from the same domainCounts/maxDomainCount/pool
+ * scoreCandidate() draws its weights from — never a separate
+ * recomputation, and never a signal the algorithm doesn't already use
+ * (no recency, no numeric scores exposed).
+ *
+ * Both reasons only fire when the pool actually spans more than one
+ * domain: in a single-domain pool (an explicit domain choice) every
+ * candidate shares the same domain count, so the fact is true of the
+ * whole pool uniformly and played no role in which prompt won —
+ * exactly the "coverage is a no-op for a direct pool" case documented
+ * above. The same non-differentiating guard applies to new-domain when
+ * *no* domain in the configured set has any history yet
+ * (maxDomainCount === 0): every candidate would be "new," so the fact
+ * carries no selection significance either.
+ */
+function deriveSelectionReason(
+  candidate: Prompt,
+  pool: readonly Prompt[],
+  domainCounts: ReadonlyMap<Mode, number>,
+  maxDomainCount: number,
+): SelectionReason | null {
+  const spansMultipleDomains = new Set(pool.map((item) => item.mode)).size > 1;
+  const domainCount = domainCounts.get(candidate.mode) ?? 0;
+
+  if (spansMultipleDomains && maxDomainCount > 0 && domainCount === 0) {
+    return { kind: "new-domain" };
+  }
+  if (spansMultipleDomains && domainCount > 0 && domainCount < maxDomainCount) {
+    return { kind: "less-practiced" };
+  }
+  return null;
+}
+
+/**
+ * Same weighted draw as selectWithLocalIntelligence(), returned
+ * together with the reason the winner qualifies for — the smallest way
+ * to satisfy "return the reason alongside the prompt" without running
+ * selection twice or re-deriving the domain/seen signals independently
+ * after the fact. selectWithLocalIntelligence() itself is untouched and
+ * kept for callers/tests that only need the prompt.
+ */
+export function selectWithReason(
+  candidates: readonly Prompt[],
+  context: LocalIntelligenceContext,
+): SelectionResult {
+  const { pool, domainCounts, maxDomainCount } = resolveSelectionPool(candidates, context);
+  if (pool.length === 0) return { prompt: null, selectionReason: null };
+
+  const weights = pool.map(
+    (candidate) => scoreToWeight(
+      scoreCandidate(candidate, context.seenIds, domainCounts, maxDomainCount).total,
+    ),
+  );
+
+  const prompt = weightedSelect(pool, weights, context.random ?? Math.random);
+  if (!prompt) return { prompt: null, selectionReason: null };
+
+  const selectionReason = deriveSelectionReason(prompt, pool, domainCounts, maxDomainCount);
+  return { prompt, selectionReason };
 }
 
 /**

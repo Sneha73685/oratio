@@ -2,6 +2,7 @@
 
 import { Button } from "@/components/ui/button";
 import { useSessionState } from "@/lib/session-context";
+import { formatSelectionReason } from "@/lib/format-progress";
 import { DiscussionPointList } from "./DiscussionPointList";
 
 export function TopicScreen() {
@@ -10,10 +11,13 @@ export function TopicScreen() {
 
   if (!prompt) return null;
 
+  const reasonText = formatSelectionReason(state.currentSelectionReason);
+
   return (
     <div className="mx-auto flex w-full max-w-[640px] flex-col gap-10 px-6 py-16 sm:py-24">
       <p className="text-xs uppercase tracking-wide text-muted">
         {state.mode} · {state.difficulty}
+        {reasonText ? ` · ${reasonText}` : ""}
       </p>
 
       <h1 className="text-3xl font-medium leading-snug sm:text-4xl">{prompt.title}</h1>

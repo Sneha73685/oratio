@@ -1,8 +1,9 @@
 import { describe, expect, it } from "vitest";
 
 import type { Prompt } from "@/data/prompts";
+import type { SelectionReason } from "./local-intelligence";
 import type { ProgressSummary } from "./session-context";
-import { formatMemoryContext, formatMemorySignal } from "./format-progress";
+import { formatMemoryContext, formatMemorySignal, formatSelectionReason } from "./format-progress";
 
 function progress(overrides: Partial<ProgressSummary> = {}): ProgressSummary {
   return {
@@ -81,5 +82,30 @@ describe("formatMemoryContext — Session Complete", () => {
       progress({ totalSessions: 4, domainsExplored: 3, lastSessionWasNewDomain: true }),
     );
     expect(text.split("·")).toHaveLength(1);
+  });
+});
+
+describe("formatSelectionReason — Topic screen", () => {
+  it("maps each typed reason to its exact presentation string", () => {
+    const cases: [SelectionReason, string][] = [
+      [{ kind: "new-domain" }, "New domain"],
+      [{ kind: "less-practiced" }, "Less practiced"],
+    ];
+    for (const [reason, expected] of cases) {
+      expect(formatSelectionReason(reason)).toBe(expected);
+    }
+  });
+
+  it("returns null (render nothing) for no reason", () => {
+    expect(formatSelectionReason(null)).toBeNull();
+  });
+
+  it("never mentions ability, confidence, or performance", () => {
+    const texts = (
+      [{ kind: "new-domain" }, { kind: "less-practiced" }] as SelectionReason[]
+    ).map((reason) => formatSelectionReason(reason)?.toLowerCase());
+    for (const text of texts) {
+      expect(text).not.toMatch(/\b(smart|confidence|improve|ability|performance|quality)\b/);
+    }
   });
 });

@@ -50,6 +50,7 @@ export {
 export {
   getDifficultyDistribution,
   getDomainCoverage,
+  getMostPracticedDomain,
   getRecentSessions,
   getTotalSessions,
   getTotalSpeakingSeconds,

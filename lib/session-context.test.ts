@@ -14,9 +14,10 @@ import {
   initialState,
   persistPreferences,
   persistSeenPrompt,
-  recordCompletedSession,
   reducer,
+  recordCompletedSession,
   selectTopic,
+  selectTopicWithReason,
 } from "./session-context";
 
 /**
@@ -469,6 +470,149 @@ describe("selectTopic — fallback behavior", () => {
   });
 });
 
+/**
+ * selectTopicWithReason() is the live path generateTopic() calls —
+ * selectTopic() above stays a thin wrapper over it (`.prompt`), so
+ * every selectTopic() test above already exercises this function's
+ * prompt-selection behavior unchanged. These tests cover the one thing
+ * selectTopic() intentionally drops: the selectionReason returned
+ * alongside the prompt.
+ */
+describe("selectTopicWithReason — reason reaches the real pipeline", () => {
+  it("returns the same prompt selectTopic() would, plus a reason", () => {
+    for (const seed of [1, 2, 3]) {
+      const viaTopic = selectTopic("Random", "Medium", new Set(), null, createSeededRandom(seed));
+      const viaReason = selectTopicWithReason(
+        "Random",
+        "Medium",
+        new Set(),
+        null,
+        createSeededRandom(seed),
+      );
+      expect(viaReason.prompt?.id).toBe(viaTopic?.id);
+    }
+  });
+
+  it("surfaces a new-domain reason for a first visit to a domain, using real persisted history", () => {
+    installMockStorage();
+    for (let i = 0; i < 10; i += 1) {
+      recordCompletedSession(makePrompt({ id: `h${i}`, mode: "History" }), 60, 120, i);
+    }
+    // Random mode, nothing yet seen: whichever unexplored domain wins
+    // this draw should be attributed "new-domain".
+    let sawNewDomain = false;
+    for (let seed = 1; seed <= 30; seed += 1) {
+      const { prompt, selectionReason } = selectTopicWithReason(
+        "Random",
+        "Medium",
+        new Set(),
+        null,
+        createSeededRandom(seed),
+      );
+      if (prompt && prompt.mode !== "History" && selectionReason?.kind === "new-domain") {
+        sawNewDomain = true;
+        break;
+      }
+    }
+    expect(sawNewDomain).toBe(true);
+  });
+
+  it("never returns a domain-based reason for an explicit single-domain selection", () => {
+    installMockStorage();
+    for (let i = 0; i < 10; i += 1) {
+      recordCompletedSession(makePrompt({ id: `p${i}`, mode: "Philosophy" }), 60, 120, i);
+    }
+    for (let seed = 1; seed <= 20; seed += 1) {
+      const { selectionReason } = selectTopicWithReason(
+        "History",
+        "Medium",
+        new Set(),
+        null,
+        createSeededRandom(seed),
+      );
+      expect(selectionReason?.kind).not.toBe("new-domain");
+      expect(selectionReason?.kind).not.toBe("less-practiced");
+    }
+  });
+
+  it("returns no reason at all once every candidate in an explicit-domain pool has been seen — there is no fallback reason left", () => {
+    const historyMediumIds = ALL_PROMPTS.filter(
+      (p) => p.mode === "History" && p.difficulty === "Medium",
+    ).map((p) => p.id);
+    const shownIds = new Set(historyMediumIds);
+
+    const { prompt, selectionReason } = selectTopicWithReason(
+      "History",
+      "Medium",
+      shownIds,
+      historyMediumIds[0],
+      createSeededRandom(7),
+    );
+    expect(prompt).not.toBeNull();
+    expect(selectionReason).toBeNull();
+  });
+
+  it("returns a null reason alongside a null prompt for an empty pool", () => {
+    const result = selectTopicWithReason("IELTS", "Medium", new Set(), null, () => 0);
+    expect(result).toEqual({ prompt: null, selectionReason: null });
+  });
+});
+
+describe("generateTopic — selection reason wiring", () => {
+  it("PROMPT_SELECTED carries the reason into state.currentSelectionReason", () => {
+    const prompt = makePrompt({ id: "phil-1", mode: "Philosophy" });
+    const state = reducer(initialState, {
+      type: "PROMPT_SELECTED",
+      prompt,
+      generatedAt: 1_000,
+      selectionReason: { kind: "less-practiced" },
+    });
+    expect(state.currentPrompt).toBe(prompt);
+    expect(state.currentSelectionReason).toEqual({ kind: "less-practiced" });
+  });
+
+  it("PROMPT_SELECTED accepts a null reason", () => {
+    const prompt = makePrompt();
+    const state = reducer(initialState, {
+      type: "PROMPT_SELECTED",
+      prompt,
+      generatedAt: 1_000,
+      selectionReason: null,
+    });
+    expect(state.currentSelectionReason).toBeNull();
+  });
+
+  it("GO_TO_SETUP clears the selection reason alongside the current prompt", () => {
+    const withTopic = reducer(initialState, {
+      type: "PROMPT_SELECTED",
+      prompt: makePrompt(),
+      generatedAt: 1_000,
+      selectionReason: { kind: "new-domain" },
+    });
+    expect(withTopic.currentSelectionReason).not.toBeNull();
+
+    const backToSetup = reducer(withTopic, { type: "GO_TO_SETUP" });
+    expect(backToSetup.currentPrompt).toBeNull();
+    expect(backToSetup.currentSelectionReason).toBeNull();
+  });
+
+  it("a fresh generated topic (a second PROMPT_SELECTED) replaces the prior reason rather than merging it", () => {
+    const first = reducer(initialState, {
+      type: "PROMPT_SELECTED",
+      prompt: makePrompt({ id: "a" }),
+      generatedAt: 1_000,
+      selectionReason: { kind: "new-domain" },
+    });
+    const second = reducer(first, {
+      type: "PROMPT_SELECTED",
+      prompt: makePrompt({ id: "b" }),
+      generatedAt: 2_000,
+      selectionReason: { kind: "less-practiced" },
+    });
+    expect(second.currentSelectionReason).toEqual({ kind: "less-practiced" });
+  });
+});
+
 describe("regression — dataset shape is unaffected by this integration", () => {
   it("still has exactly 1,440 active prompts", () => {
     expect(ALL_PROMPTS).toHaveLength(1_440);
@@ -505,6 +649,7 @@ describe("buildHistorySnapshot", () => {
     expect(snapshot.totalDomains).toBe(12);
     expect(snapshot.recentSessions).toEqual([]);
     expect(snapshot.unexploredDomains).toHaveLength(12);
+    expect(snapshot.mostPracticedDomain).toBeNull();
   });
 
   it("caps recent sessions at 5, newest first", () => {
@@ -586,6 +731,31 @@ describe("buildHistorySnapshot", () => {
       });
     }
     expect(buildHistorySnapshot(state).unexploredDomains).toEqual([]);
+  });
+
+  it("surfaces the most-practiced domain once history exists", () => {
+    let state = persistence.createDefaultState();
+    for (let i = 0; i < 3; i += 1) {
+      state = persistence.addCompletedSession(state, {
+        promptId: `p${i}`,
+        mode: "History",
+        difficulty: "Medium",
+        prepSeconds: 60,
+        speakSeconds: 120,
+        startedAt: i,
+        completedAt: i,
+      });
+    }
+    state = persistence.addCompletedSession(state, {
+      promptId: "p-phil",
+      mode: "Philosophy",
+      difficulty: "Medium",
+      prepSeconds: 60,
+      speakSeconds: 120,
+      startedAt: 10,
+      completedAt: 10,
+    });
+    expect(buildHistorySnapshot(state).mostPracticedDomain).toBe("History");
   });
 });
 

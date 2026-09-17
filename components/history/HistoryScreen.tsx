@@ -32,6 +32,9 @@ export function HistoryScreen() {
       <header className="flex flex-col gap-3">
         <h1 className="text-3xl font-medium leading-snug sm:text-4xl">History</h1>
         <p className="text-sm text-muted">{formatMemorySignal(state.progress)}</p>
+        {snapshot.mostPracticedDomain && (
+          <p className="text-sm text-muted">Most practiced · {snapshot.mostPracticedDomain}</p>
+        )}
       </header>
 
       <section className="flex flex-col gap-6">

@@ -9,6 +9,7 @@ import {
   explainScore,
   SEEN_PENALTY,
   selectWithLocalIntelligence,
+  selectWithReason,
   weightedSelect,
   type LocalIntelligenceContext,
 } from "./local-intelligence";
@@ -296,5 +297,154 @@ describe("Random mode — cross-domain selection", () => {
     const pool = [prompt({ mode: "Philosophy" }), prompt({ mode: "History" })];
     const picked = selectWithLocalIntelligence(pool, context({ random: () => 0.5 }));
     expect(picked?.mode).not.toBe("Random");
+  });
+});
+
+/**
+ * selectWithReason() — Practice Context V1's selection-reason
+ * derivation. Every scenario below pins the winner deterministically by
+ * placing it first in the candidate array and using `random: () => 0`
+ * (weightedSelect's own documented behavior: random()=0 always selects
+ * the first item — see "weightedSelect — boundaries" above), so each
+ * test isolates the *reason* logic from the weighting/sampling logic
+ * already covered elsewhere in this file.
+ */
+describe("selectWithReason — new-domain", () => {
+  it("fires when the winner's domain has zero sessions and another domain in the set has some", () => {
+    const sessions = [session({ mode: "History" }), session({ mode: "History" })];
+    const pool = [
+      prompt({ id: "phil", mode: "Philosophy" }),
+      prompt({ id: "hist", mode: "History" }),
+    ];
+    const result = selectWithReason(pool, context({ sessions, random: () => 0 }));
+    expect(result.prompt?.id).toBe("phil");
+    expect(result.selectionReason).toEqual({ kind: "new-domain" });
+  });
+
+  it("does not fire when no domain in the set has any history yet (first-ever session) — every candidate is equally new", () => {
+    const pool = [
+      prompt({ id: "phil", mode: "Philosophy" }),
+      prompt({ id: "hist", mode: "History" }),
+    ];
+    // Nothing has ever been practiced: new-domain would be
+    // non-differentiating (true of every candidate), so the honest
+    // result is no reason at all.
+    const result = selectWithReason(pool, context({ sessions: [], random: () => 0 }));
+    expect(result.prompt?.id).toBe("phil");
+    expect(result.selectionReason).toBeNull();
+  });
+
+  it("does not fire for an explicit single-domain pool, even when that domain has zero sessions — coverage is a no-op there", () => {
+    const sessions = [session({ mode: "History" }), session({ mode: "History" })];
+    const pool = [
+      prompt({ id: "phil-a", mode: "Philosophy" }),
+      prompt({ id: "phil-b", mode: "Philosophy" }),
+    ];
+    const result = selectWithReason(pool, context({ sessions, random: () => 0 }));
+    expect(result.prompt?.id).toBe("phil-a");
+    expect(result.selectionReason).toBeNull();
+  });
+
+  it("takes priority over less-practiced when both would otherwise apply", () => {
+    const sessions = [session({ mode: "History" }), session({ mode: "History" })];
+    const pool = [
+      prompt({ id: "phil", mode: "Philosophy" }), // zero sessions
+      prompt({ id: "hist", mode: "History" }),
+    ];
+    const result = selectWithReason(pool, context({ sessions, random: () => 0 }));
+    expect(result.selectionReason).toEqual({ kind: "new-domain" });
+  });
+});
+
+describe("selectWithReason — less-practiced", () => {
+  it("fires when the winner's domain has some history but strictly less than the most-practiced domain", () => {
+    const sessions = [
+      session({ mode: "Philosophy" }),
+      session({ mode: "Philosophy" }),
+      ...Array.from({ length: 5 }, () => session({ mode: "History" })),
+    ];
+    const pool = [
+      prompt({ id: "phil", mode: "Philosophy" }),
+      prompt({ id: "hist", mode: "History" }),
+    ];
+    const result = selectWithReason(pool, context({ sessions, random: () => 0 }));
+    expect(result.prompt?.id).toBe("phil");
+    expect(result.selectionReason).toEqual({ kind: "less-practiced" });
+  });
+
+  it("does not fire when the winner's domain is tied for the most-practiced", () => {
+    const sessions = [session({ mode: "Philosophy" }), session({ mode: "History" })];
+    const pool = [
+      prompt({ id: "phil", mode: "Philosophy" }),
+      prompt({ id: "hist", mode: "History" }),
+    ];
+    const result = selectWithReason(pool, context({ sessions, random: () => 0 }));
+    expect(result.selectionReason).toBeNull();
+  });
+});
+
+describe("selectWithReason — no reason vocabulary beyond new-domain/less-practiced", () => {
+  it("returns null for an explicit single-domain pool regardless of seen state — there is no 'unseen' fallback", () => {
+    // Same shape as an explicit ("History only") domain pick: one
+    // domain, so domain-based reasons are structurally suppressed and
+    // there is nothing else left in the vocabulary to fall back to.
+    const pool = [
+      prompt({ id: "h1", mode: "History" }),
+      prompt({ id: "h2", mode: "History" }),
+      prompt({ id: "h3", mode: "History" }),
+    ];
+    const result = selectWithReason(pool, context({ seenIds: new Set(), random: () => 0 }));
+    expect(result.prompt?.id).toBe("h1");
+    expect(result.selectionReason).toBeNull();
+  });
+
+  it("returns null when the algorithm is forced to choose an already-seen repeat", () => {
+    const pool = [prompt({ id: "a", mode: "Philosophy" }), prompt({ id: "b", mode: "Philosophy" })];
+    const result = selectWithReason(
+      pool,
+      context({ seenIds: new Set(["a", "b"]), random: () => 0 }),
+    );
+    expect(result.prompt?.id).toBe("a");
+    expect(result.selectionReason).toBeNull();
+  });
+
+  it("every non-null reason's kind is one of the exact two production values", () => {
+    // SelectionReason itself only has two variants at compile time (see
+    // its definition in local-intelligence.ts) — this is the runtime
+    // companion check, using the real dataset shape rather than
+    // asserting against a value ("unseen") that no longer type-checks.
+    const pool = [prompt({ id: "phil", mode: "Philosophy" }), prompt({ id: "hist", mode: "History" })];
+    const withHistory = selectWithReason(
+      pool,
+      context({ sessions: [session({ mode: "History" })], random: () => 0 }),
+    );
+    const fresh = selectWithReason(pool, context({ random: () => 0 }));
+    for (const result of [withHistory, fresh]) {
+      if (result.selectionReason) {
+        expect(["new-domain", "less-practiced"]).toContain(result.selectionReason.kind);
+      }
+    }
+  });
+});
+
+describe("selectWithReason — edge cases", () => {
+  it("returns a null prompt and null reason for an empty candidate list", () => {
+    expect(selectWithReason([], context())).toEqual({ prompt: null, selectionReason: null });
+  });
+
+  it("returns a null prompt and null reason when nothing matches the selected difficulty", () => {
+    const pool = [prompt({ difficulty: "Easy" })];
+    expect(selectWithReason(pool, context({ difficulty: "Hard" }))).toEqual({
+      prompt: null,
+      selectionReason: null,
+    });
+  });
+
+  it("never exposes a numeric score on the reason value", () => {
+    const sessions = [session({ mode: "History" }), session({ mode: "History" })];
+    const pool = [prompt({ id: "phil", mode: "Philosophy" }), prompt({ id: "hist", mode: "History" })];
+    const result = selectWithReason(pool, context({ sessions, random: () => 0 }));
+    expect(result.selectionReason).toEqual({ kind: "new-domain" });
+    expect(Object.keys(result.selectionReason ?? {})).toEqual(["kind"]);
   });
 });

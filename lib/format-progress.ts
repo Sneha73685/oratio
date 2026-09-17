@@ -1,4 +1,5 @@
 import type { Prompt } from "@/data/prompts";
+import type { SelectionReason } from "./local-intelligence";
 import type { ProgressSummary } from "./session-context";
 
 /**
@@ -27,4 +28,21 @@ export function formatMemoryContext(prompt: Prompt, progress: ProgressSummary): 
   const domains =
     progress.domainsExplored === 1 ? "1 domain" : `${progress.domainsExplored} domains`;
   return `${sessions} · ${domains} explored`;
+}
+
+/**
+ * The only place SelectionReason gets presentation text — keeps prose
+ * out of local-intelligence.ts and session-context.tsx, mirroring
+ * formatMemorySignal/formatMemoryContext above. Returns null (render
+ * nothing) rather than an empty string, consistent with the "no reason"
+ * case genuinely meaning silence, not a blank line.
+ */
+export function formatSelectionReason(reason: SelectionReason | null): string | null {
+  if (!reason) return null;
+  switch (reason.kind) {
+    case "new-domain":
+      return "New domain";
+    case "less-practiced":
+      return "Less practiced";
+  }
 }

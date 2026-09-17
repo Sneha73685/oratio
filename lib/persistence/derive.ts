@@ -62,6 +62,30 @@ export function getUnexploredDomains(state: PersistenceState): Mode[] {
   return DOMAINS.filter((domain) => !explored.has(domain));
 }
 
+/**
+ * The domain with the most completed sessions, or null when there's no
+ * history at all (every domain is tied at zero, which isn't a
+ * meaningful "most practiced" fact). A tie among domains that do have
+ * history is broken deterministically by the canonical DOMAINS order —
+ * the same convention getUnexploredDomains() already uses — rather
+ * than left arbitrary.
+ */
+export function getMostPracticedDomain(state: PersistenceState): Mode | null {
+  if (state.sessions.length === 0) return null;
+
+  const counts = new Map<Mode, number>(DOMAINS.map((domain) => [domain, 0]));
+  for (const session of state.sessions) {
+    if (counts.has(session.mode)) {
+      counts.set(session.mode, (counts.get(session.mode) ?? 0) + 1);
+    }
+  }
+
+  const maxCount = Math.max(...counts.values());
+  if (maxCount === 0) return null;
+
+  return DOMAINS.find((domain) => counts.get(domain) === maxCount) ?? null;
+}
+
 /** Delegates to seenPrompts.ts's canonical bucket lookup rather than re-reading state.seenPrompts directly. */
 export function hasSeenPrompt(
   state: PersistenceState,

@@ -13,7 +13,7 @@ import {
 import type { Difficulty, Mode, Prompt } from "@/data/prompts";
 import { ALL_PROMPTS } from "@/data/prompts";
 import { getCandidatePool } from "@/lib/prompt-engine";
-import { selectWithLocalIntelligence } from "@/lib/local-intelligence";
+import { selectWithReason, type SelectionReason } from "@/lib/local-intelligence";
 import { DEFAULT_PREP_SECONDS, DEFAULT_SPEAK_SECONDS, DOMAINS } from "@/lib/constants";
 import * as persistence from "@/lib/persistence";
 import type { PersistenceState, StoredPreferences } from "@/lib/persistence";
@@ -41,6 +41,7 @@ export interface HistorySnapshot {
   totalDomains: number;
   recentSessions: RecentSessionView[];
   unexploredDomains: Mode[];
+  mostPracticedDomain: Mode | null;
 }
 
 export interface SessionState {
@@ -52,6 +53,8 @@ export interface SessionState {
   currentPrompt: Prompt | null;
   /** When the current topic was generated — the basis for a completed SessionRecord's startedAt. */
   topicGeneratedAt: number | null;
+  /** Transient UI-only context for the current topic — never persisted. Cleared alongside currentPrompt. */
+  currentSelectionReason: SelectionReason | null;
   shownIds: Set<string>;
   lastPromptId: string | null;
   muted: boolean;
@@ -67,6 +70,7 @@ export const initialState: SessionState = {
   speakSeconds: DEFAULT_SPEAK_SECONDS,
   currentPrompt: null,
   topicGeneratedAt: null,
+  currentSelectionReason: null,
   shownIds: new Set(),
   lastPromptId: null,
   muted: false,
@@ -84,7 +88,12 @@ export type Action =
   | { type: "SET_DIFFICULTY"; difficulty: Difficulty }
   | { type: "SET_PREP_SECONDS"; seconds: number }
   | { type: "SET_SPEAK_SECONDS"; seconds: number }
-  | { type: "PROMPT_SELECTED"; prompt: Prompt; generatedAt: number }
+  | {
+      type: "PROMPT_SELECTED";
+      prompt: Prompt;
+      generatedAt: number;
+      selectionReason: SelectionReason | null;
+    }
   | { type: "GO_TO_SETUP" }
   | { type: "GO_TO_HISTORY" }
   | { type: "START_PREPARATION" }
@@ -126,6 +135,7 @@ export function reducer(state: SessionState, action: Action): SessionState {
         screen: "topic",
         currentPrompt: action.prompt,
         topicGeneratedAt: action.generatedAt,
+        currentSelectionReason: action.selectionReason,
         shownIds,
         lastPromptId: action.prompt.id,
       };
@@ -136,6 +146,7 @@ export function reducer(state: SessionState, action: Action): SessionState {
         screen: "setup",
         currentPrompt: null,
         topicGeneratedAt: null,
+        currentSelectionReason: null,
         speakingPhase: "running",
       };
     case "GO_TO_HISTORY":
@@ -229,6 +240,10 @@ export function persistSeenPrompt(prompt: Prompt, difficulty: Difficulty) {
  * there is no second, independent repeat-avoidance system anywhere.
  * Returns null only when the underlying candidate pool is genuinely
  * empty — the same contract selectPrompt() has always had.
+ *
+ * A thin wrapper over selectTopicWithReason() below, kept for callers
+ * that only need the prompt — its own behavior/signature is unchanged
+ * by the addition of selection-reason support.
  */
 export function selectTopic(
   mode: Mode | "Random",
@@ -238,8 +253,25 @@ export function selectTopic(
   /** Defaults to Math.random in production; tests inject a deterministic function. */
   random?: () => number,
 ): Prompt | null {
+  return selectTopicWithReason(mode, difficulty, shownIds, lastPromptId, random).prompt;
+}
+
+/**
+ * Same selection as selectTopic(), returned together with the
+ * transient, factual reason (Practice Context V1) the winning prompt
+ * qualifies for — never persisted, never re-derived independently from
+ * a second pass over the candidates. See local-intelligence.ts's
+ * selectWithReason() for the actual reason logic.
+ */
+export function selectTopicWithReason(
+  mode: Mode | "Random",
+  difficulty: Difficulty,
+  shownIds: Set<string>,
+  lastPromptId: string | null,
+  random?: () => number,
+): { prompt: Prompt | null; selectionReason: SelectionReason | null } {
   const candidates = getCandidatePool(ALL_PROMPTS, mode, difficulty, shownIds, lastPromptId);
-  return selectWithLocalIntelligence(candidates, {
+  return selectWithReason(candidates, {
     seenIds: shownIds,
     sessions: persistence.getSessions(persistence.readState()),
     difficulty,
@@ -283,6 +315,7 @@ export function buildHistorySnapshot(persisted: PersistenceState): HistorySnapsh
     totalDomains: coverage.totalDomains,
     recentSessions: resolveRecentSessions(persistence.getRecentSessions(persisted, 5), ALL_PROMPTS),
     unexploredDomains: persistence.getUnexploredDomains(persisted),
+    mostPracticedDomain: persistence.getMostPracticedDomain(persisted),
   };
 }
 
@@ -341,12 +374,17 @@ export function SessionStateProvider({ children }: { children: ReactNode }) {
   }, []);
 
   const generateTopic = useCallback(() => {
-    const prompt = selectTopic(state.mode, state.difficulty, state.shownIds, state.lastPromptId);
+    const { prompt, selectionReason } = selectTopicWithReason(
+      state.mode,
+      state.difficulty,
+      state.shownIds,
+      state.lastPromptId,
+    );
     if (!prompt) return false;
 
     const generatedAt = Date.now();
     persistSeenPrompt(prompt, state.difficulty);
-    dispatch({ type: "PROMPT_SELECTED", prompt, generatedAt });
+    dispatch({ type: "PROMPT_SELECTED", prompt, generatedAt, selectionReason });
     return true;
   }, [state.mode, state.difficulty, state.shownIds, state.lastPromptId]);
 

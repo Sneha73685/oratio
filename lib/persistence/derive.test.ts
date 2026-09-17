@@ -5,6 +5,7 @@ import { DOMAINS } from "@/lib/constants";
 import {
   getDifficultyDistribution,
   getDomainCoverage,
+  getMostPracticedDomain,
   getRecentSessions,
   getTotalSessions,
   getTotalSpeakingSeconds,
@@ -142,6 +143,39 @@ describe("hasCompletedDomain", () => {
     const state = stateWith([session({ mode: "Philosophy" })]);
     expect(hasCompletedDomain(state, "Philosophy")).toBe(true);
     expect(hasCompletedDomain(state, "History")).toBe(false);
+  });
+});
+
+describe("getMostPracticedDomain", () => {
+  it("returns null for empty history — a domain tied at zero isn't meaningful", () => {
+    expect(getMostPracticedDomain(createDefaultState())).toBeNull();
+  });
+
+  it("returns the only practiced domain when just one has sessions", () => {
+    const state = stateWith([session({ mode: "Philosophy" }), session({ mode: "Philosophy" })]);
+    expect(getMostPracticedDomain(state)).toBe("Philosophy");
+  });
+
+  it("returns the domain with the strict most sessions among several", () => {
+    const state = stateWith([
+      session({ mode: "Philosophy" }),
+      ...Array.from({ length: 4 }, () => session({ mode: "History" })),
+      session({ mode: "Society & Culture" }),
+    ]);
+    expect(getMostPracticedDomain(state)).toBe("History");
+  });
+
+  it("breaks a tie deterministically using the canonical DOMAINS order", () => {
+    // Philosophy precedes History in DOMAINS (see lib/constants.ts) —
+    // both tied at 2 sessions, Philosophy must win every time.
+    const state = stateWith([
+      session({ mode: "History" }),
+      session({ mode: "History" }),
+      session({ mode: "Philosophy" }),
+      session({ mode: "Philosophy" }),
+    ]);
+    expect(DOMAINS.indexOf("Philosophy")).toBeLessThan(DOMAINS.indexOf("History"));
+    expect(getMostPracticedDomain(state)).toBe("Philosophy");
   });
 });
 
