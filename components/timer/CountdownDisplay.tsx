@@ -10,13 +10,17 @@ interface CountdownDisplayProps {
   totalSeconds: number;
   /** Shown once the countdown reaches zero, as a brief visible acknowledgment that the phase ended. */
   completeLabel?: string;
+  /** "compact" is smaller and left-aligned, for screens where the countdown must stay subordinate to other primary content. */
+  variant?: "default" | "compact";
 }
 
 export function CountdownDisplay({
   remainingSeconds,
   totalSeconds,
   completeLabel,
+  variant = "default",
 }: CountdownDisplayProps) {
+  const compact = variant === "compact";
   const display = formatMMSS(remainingSeconds);
   const [announced, setAnnounced] = useState(display);
   const lastBucketRef = useRef<number | null>(null);
@@ -41,8 +45,11 @@ export function CountdownDisplay({
   const progress = totalSeconds > 0 ? Math.max(0, Math.min(1, remainingSeconds / totalSeconds)) : 0;
 
   return (
-    <div className="flex w-full flex-col items-center gap-4">
-      <p className="text-6xl tabular-nums sm:text-7xl" aria-hidden="true">
+    <div className={cn("flex w-full flex-col gap-4", compact ? "items-start" : "items-center")}>
+      <p
+        className={cn("tabular-nums", compact ? "text-2xl sm:text-3xl" : "text-6xl sm:text-7xl")}
+        aria-hidden="true"
+      >
         {display}
       </p>
       <span className="sr-only" aria-live="polite">

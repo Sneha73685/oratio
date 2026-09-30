@@ -1,6 +1,8 @@
 "use client";
 
+import { useEffect } from "react";
 import { Button } from "@/components/ui/button";
+import { DiscussionPointList } from "@/components/topic/DiscussionPointList";
 import { useSessionState } from "@/lib/session-context";
 import { useCountdown } from "@/lib/use-countdown";
 import { useChimePlayer } from "./ChimePlayer";
@@ -10,18 +12,30 @@ export function PreparingScreen() {
   const { state, startSpeaking, goToSetup } = useSessionState();
   const playChime = useChimePlayer();
   const { remainingSeconds } = useCountdown(state.prepSeconds, playChime);
+  const prompt = state.currentPrompt;
+
+  // Topic is often scrolled to reach "Start Preparation"; without this, the countdown opens above the fold on mobile.
+  useEffect(() => {
+    window.scrollTo(0, 0);
+  }, []);
 
   return (
-    <div className="mx-auto flex w-full max-w-[640px] flex-col items-center gap-12 px-6 py-16 text-center sm:py-24">
-      <p className="text-sm text-muted">{state.currentPrompt?.title}</p>
-
+    <div className="mx-auto flex w-full max-w-[640px] flex-col gap-10 px-6 py-16 sm:py-24">
       <CountdownDisplay
         remainingSeconds={remainingSeconds}
         totalSeconds={state.prepSeconds}
         completeLabel="Preparation complete"
+        variant="compact"
       />
 
-      <div className="flex flex-col items-center gap-6">
+      {prompt && (
+        <>
+          <h1 className="text-3xl font-medium leading-snug sm:text-4xl">{prompt.title}</h1>
+          <DiscussionPointList points={prompt.points} quiet />
+        </>
+      )}
+
+      <div className="flex flex-col items-start gap-3 sm:flex-row sm:flex-wrap sm:items-center sm:gap-6">
         <Button onClick={startSpeaking} size="lg">
           Start Speaking
         </Button>
