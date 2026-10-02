@@ -1,0 +1,9 @@
+{
+  "name": "run-oratio-skill-tooling",
+  "private": true,
+  "description": "Scratch tooling for the run-oratio Claude Code skill only. Not part of the Oratio application - never imported by app source, never bundled, never referenced by the project's own package.json.",
+  "type": "module",
+  "dependencies": {
+    "playwright": "1.63.0"
+  }
+}
